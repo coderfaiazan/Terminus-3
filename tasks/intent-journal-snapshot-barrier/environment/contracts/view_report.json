@@ -1,0 +1,11 @@
+{
+  "scenario": "case-q1",
+  "lanes": [
+    {
+      "lane_id": "ab",
+      "visible_ids": ["string"],
+      "view_digest": "64-char-lowercase-hex",
+      "mark_id": "string"
+    }
+  ]
+}

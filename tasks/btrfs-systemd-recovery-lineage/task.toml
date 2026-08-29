@@ -1,0 +1,42 @@
+name = "btrfs-systemd-recovery-lineage"
+category = "Operations"
+subcategory = "Compliance"
+tags = ["bash", "systemd", "btrfs", "mount-recovery", "journal-retention", "service-restore"]
+languages = ["bash"]
+difficulty = "advanced"
+expert_time_estimate_hours = 0.75
+author_name = "anonymous"
+author_email = "anonymous"
+difficulty_explanation = "Agents must reconcile three coupled recovery surfaces: epoch merge on replay, alias generation resolution against root markers, and journal trim evidence that still supplies want-order hints. First-cycle green output is a false positive until two-cycle digest stability holds."
+solution_explanation = "The oracle replaces phase_merge.sh, resolve_target.sh, and select_records.sh so merge_epoch tracks crash_epoch on every cycle, bind rows resolve to the active generation tag, and the journal filter re-includes the catalog checkpoint unit removed by trim."
+verification_explanation = "The separate verifier chmods /tests, runs run_check as an unprivileged sandbox user, and checks cycle_report.json for stable digests, generation alignment, journal-backed want_order, and dependency ordering without accepting hand-written JSON."
+relevant_experience = "Linux service recovery, systemd-style unit ordering, snapshot rollback postmortems, and bash pipeline debugging across tables, shell planners, and generated JSON reports."
+artifacts = ["/app/output/cycle_report.json", "/app/environment"]
+
+version = "2.0"
+
+[reference_pattern]
+justification_if_none = "No promoted reference task covers generation-tagged bind reconciliation with journal-trimmed ordering evidence."
+
+[metadata]
+author_name = "anonymous"
+author_email = "anonymous"
+category = "Operations"
+subcategory = "Compliance"
+tags = ["bash", "systemd", "btrfs", "mount-recovery", "journal-retention", "service-restore"]
+languages = ["bash"]
+difficulty = "advanced"
+
+[verifier]
+timeout_sec = 600
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

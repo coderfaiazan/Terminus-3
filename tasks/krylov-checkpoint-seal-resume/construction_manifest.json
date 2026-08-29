@@ -1,0 +1,97 @@
+{
+  "symbol_table": [
+    {
+      "path": "environment/stage_p/coord/phase_roll.c",
+      "symbol": "reconcile_b",
+      "kind": "function",
+      "signature": "int reconcile_b(uint64_t tag, void *store)",
+      "purpose": "Rebinds store entries when stencil tag advances."
+    },
+    {
+      "path": "environment/stage_r/link/order_pass.c",
+      "symbol": "apply_step_c",
+      "kind": "function",
+      "signature": "int apply_step_c(const uint32_t *perm, size_t n, double *acc)",
+      "purpose": "Applies documented column walk before reduction."
+    },
+    {
+      "path": "environment/stage_c/filter/pair_tie.c",
+      "symbol": "commit_phase_d",
+      "kind": "function",
+      "signature": "int commit_phase_d(const char *path, uint64_t tag)",
+      "purpose": "Loads dump under matching seal tag."
+    }
+  ],
+  "flipping_point_contract": {
+    "locations": [
+      {
+        "id": "A",
+        "path": "environment/stage_p/coord/phase_roll.c",
+        "controls_tests": ["test_inv_q01", "test_inv_q04", "test_inv_q06"]
+      },
+      {
+        "id": "B",
+        "path": "environment/stage_r/link/order_pass.c",
+        "controls_tests": ["test_inv_q03", "test_inv_q05"]
+      },
+      {
+        "id": "C",
+        "path": "environment/stage_c/filter/pair_tie.c",
+        "controls_tests": ["test_inv_q02", "test_inv_q07", "test_inv_q08"]
+      }
+    ],
+    "no_single_location_flips_majority": true,
+    "concentration_cap": 0.5
+  },
+  "decoy_manifest": [
+    {
+      "path": "environment/stage_p/coord/legacy_roll.c",
+      "kind": "helper",
+      "rhymes_with": "reconcile_b",
+      "non_fix_purpose": "Deprecated store clear that ignores tag advances."
+    },
+    {
+      "path": "environment/stage_r/link/probe_order.c",
+      "kind": "helper",
+      "rhymes_with": "apply_step_c",
+      "non_fix_purpose": "Read-only walk inspector for diagnostics."
+    },
+    {
+      "path": "environment/stage_c/filter/archive_scan.c",
+      "kind": "helper",
+      "rhymes_with": "commit_phase_d",
+      "non_fix_purpose": "Scans archived dumps without tag binding."
+    }
+  ],
+  "code_forbidden_tokens": [
+    "krylov",
+    "solver",
+    "restarts",
+    "residual",
+    "matrix",
+    "preconditioner",
+    "cache",
+    "stencil",
+    "seal",
+    "reduction",
+    "columns",
+    "resume",
+    "writer",
+    "policy",
+    "checkpoint",
+    "loader",
+    "band",
+    "iteration",
+    "dump",
+    "sparse"
+  ],
+  "category_profile": {
+    "challenge_family": "iterative resume numeric coupling",
+    "bug_family": "iterative resume numeric coupling",
+    "profile_name": "floating_point_numeric_policy",
+    "task_shape": "repair_existing_system"
+  },
+  "reference_pattern": {
+    "justification_if_none": "No promoted reference covers sparse Krylov resume with preconditioner seal and reduction-order coupling."
+  }
+}

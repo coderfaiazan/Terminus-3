@@ -1,0 +1,8 @@
+{"outcome": "t_first_check_task_invocation_ns", "run_id": "e8ed16a0", "timestamp_ns": 1787938569026287771, "tool": "marker"}
+{"outcome": "WARN", "run_id": "e8ed16a0", "timestamp_ns": 1787938569704171381, "tool": "run_static_checks"}
+{"outcome": "t_first_check_task_invocation_ns", "run_id": "ae90a842", "timestamp_ns": 1787938593746727583, "tool": "marker"}
+{"outcome": "WARN", "run_id": "ae90a842", "timestamp_ns": 1787938594357416077, "tool": "run_static_checks"}
+{"outcome": "FAIL", "run_id": "ae90a842", "timestamp_ns": 1787938720961104557, "tool": "collapse_check"}
+{"outcome": "t_first_check_task_invocation_ns", "run_id": "2c0d8b96", "timestamp_ns": 1787938977155036083, "tool": "marker"}
+{"outcome": "WARN", "run_id": "2c0d8b96", "timestamp_ns": 1787938977587374432, "tool": "run_static_checks"}
+{"outcome": "FAIL", "run_id": "2c0d8b96", "timestamp_ns": 1787939057511180882, "tool": "collapse_check"}

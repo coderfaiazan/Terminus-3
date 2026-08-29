@@ -1,0 +1,97 @@
+{
+  "symbol_table": [
+    {
+      "path": "environment/stage_e/coord/phase_roll.java",
+      "symbol": "reconcile_b",
+      "kind": "function",
+      "signature": "static void reconcile_b(long gid, Map<String, Object> store)",
+      "purpose": "Drops stale typed store entries when gid advances."
+    },
+    {
+      "path": "environment/stage_n/link/order_pass.java",
+      "symbol": "apply_step_c",
+      "kind": "function",
+      "signature": "static List<Map<String, Object>> apply_step_c(List<Map<String, Object>> rows, long gid)",
+      "purpose": "Applies documented stage order before flatten."
+    },
+    {
+      "path": "environment/stage_k/filter/pair_tie.java",
+      "symbol": "commit_phase_d",
+      "kind": "function",
+      "signature": "static String commit_phase_d(String part, Map<String, Object> row)",
+      "purpose": "Binds row identity using per-part promo rows."
+    }
+  ],
+  "flipping_point_contract": {
+    "locations": [
+      {
+        "id": "A",
+        "path": "environment/stage_e/coord/phase_roll.java",
+        "controls_tests": ["test_inv_q01", "test_inv_q04", "test_inv_q06"]
+      },
+      {
+        "id": "B",
+        "path": "environment/stage_n/link/order_pass.java",
+        "controls_tests": ["test_inv_q03", "test_inv_q05"]
+      },
+      {
+        "id": "C",
+        "path": "environment/stage_k/filter/pair_tie.java",
+        "controls_tests": ["test_inv_q02", "test_inv_q07", "test_inv_q08"]
+      }
+    ],
+    "no_single_location_flips_majority": true,
+    "concentration_cap": 0.5
+  },
+  "decoy_manifest": [
+    {
+      "path": "environment/stage_e/coord/legacy_roll.java",
+      "kind": "helper",
+      "rhymes_with": "reconcile_b",
+      "non_fix_purpose": "Deprecated store clear that ignores gid advances."
+    },
+    {
+      "path": "environment/stage_n/link/probe_order.java",
+      "kind": "helper",
+      "rhymes_with": "apply_step_c",
+      "non_fix_purpose": "Read-only stage order inspector for diagnostics."
+    },
+    {
+      "path": "environment/stage_k/filter/archive_scan.java",
+      "kind": "helper",
+      "rhymes_with": "commit_phase_d",
+      "non_fix_purpose": "Scans archived promo rows without binding."
+    }
+  ],
+  "code_forbidden_tokens": [
+    "parquet",
+    "shards",
+    "nested",
+    "schema",
+    "evolution",
+    "partitions",
+    "fields",
+    "group",
+    "merge",
+    "flat",
+    "column",
+    "cache",
+    "validation",
+    "smoke",
+    "typed",
+    "normalization",
+    "rules",
+    "binding",
+    "ladder",
+    "batch"
+  ],
+  "category_profile": {
+    "challenge_family": "schema evolution merge coupling",
+    "bug_family": "schema evolution merge coupling",
+    "profile_name": "file_format_serialization",
+    "task_shape": "repair_existing_system"
+  },
+  "reference_pattern": {
+    "justification_if_none": "No promoted reference covers nested parquet schema evolution with typed cache invalidation across partition ladders."
+  }
+}

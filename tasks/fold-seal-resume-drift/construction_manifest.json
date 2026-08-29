@@ -1,0 +1,20 @@
+{
+  "symbol_table": [
+    {"path": "environment/src/recovery/replay.rs", "symbol": "rebuild_state", "kind": "function"},
+    {"path": "environment/src/vectors/filter.rs", "symbol": "select_rows", "kind": "function"},
+    {"path": "environment/src/metrics/aggregate.rs", "symbol": "fold_scores", "kind": "function"}
+  ],
+  "flipping_point_contract": {
+    "locations": [
+      {"id": "A", "path": "environment/src/recovery/replay.rs", "controls_tests": ["case_a_contract", "case_b_replay"]},
+      {"id": "B", "path": "environment/src/vectors/filter.rs", "controls_tests": ["case_c_agreement", "case_d_exclusion"]},
+      {"id": "C", "path": "environment/src/metrics/aggregate.rs", "controls_tests": ["case_e_agreement", "case_f_derivation"]}
+    ],
+    "no_single_location_flips_majority": true,
+    "concentration_cap": 0.5
+  },
+  "code_forbidden_tokens": ["fold_seal", "holdout_pin", "embedding_cache", "resume_state", "metric_aggregator", "cache_epoch"],
+  "category_profile": {"challenge_family": "ml_state_resume_integrity", "bug_family": "checkpoint resume and fold cache drift", "profile_name": "ml_adversarial_robustness"},
+  "task_shape": {"type": "repair_existing_system"},
+  "reference_pattern": {"justification_if_none": "No promoted reference covers stale fold-seal state and embedding-cache epoch drift during checkpoint resume in a Rust ML trainer."}
+}

@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ENV_ROOT="/app/environment"
+CLASSES="${ENV_ROOT}/classes"
+
+rebuild() {
+  mkdir -p "$CLASSES"
+  find "$ENV_ROOT" -name '*.java' -print0 | sort -z | xargs -0 javac -encoding UTF-8 -d "$CLASSES"
+}
+
+if [[ ! -d "$CLASSES" ]] || ! find "$CLASSES" -name 'Main.class' | grep -q .; then
+  rebuild
+fi
+
+exec java -cp "$CLASSES" cmd.exec.Main "$@"

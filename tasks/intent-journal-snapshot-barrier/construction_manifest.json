@@ -1,0 +1,96 @@
+{
+  "symbol_table": [
+    {
+      "path": "environment/stage_w/coord/phase_roll.rb",
+      "symbol": "reconcile_b",
+      "kind": "function",
+      "signature": "def reconcile_b(row, mark_id)",
+      "purpose": "Publishes sealed rows bound to mark_id."
+    },
+    {
+      "path": "environment/stage_b/link/order_pass.rb",
+      "symbol": "apply_step_c",
+      "kind": "function",
+      "signature": "def apply_step_c(open_ids, ranks)",
+      "purpose": "Selects active mark under overlap ranks."
+    },
+    {
+      "path": "environment/stage_v/filter/pair_tie.rb",
+      "symbol": "commit_phase_d",
+      "kind": "function",
+      "signature": "def commit_phase_d(view, mark_id, pending)",
+      "purpose": "Builds visible set pinned to mark_id."
+    }
+  ],
+  "flipping_point_contract": {
+    "locations": [
+      {
+        "id": "A",
+        "path": "environment/stage_w/coord/phase_roll.rb",
+        "controls_tests": ["test_inv_q01", "test_inv_q04", "test_inv_q06"]
+      },
+      {
+        "id": "B",
+        "path": "environment/stage_b/link/order_pass.rb",
+        "controls_tests": ["test_inv_q03", "test_inv_q05"]
+      },
+      {
+        "id": "C",
+        "path": "environment/stage_v/filter/pair_tie.rb",
+        "controls_tests": ["test_inv_q02", "test_inv_q07", "test_inv_q08"]
+      }
+    ],
+    "no_single_location_flips_majority": true,
+    "concentration_cap": 0.5
+  },
+  "decoy_manifest": [
+    {
+      "path": "environment/stage_w/coord/legacy_roll.rb",
+      "kind": "helper",
+      "rhymes_with": "reconcile_b",
+      "non_fix_purpose": "Deprecated publish that ignores mark binding."
+    },
+    {
+      "path": "environment/stage_b/link/probe_order.rb",
+      "kind": "helper",
+      "rhymes_with": "apply_step_c",
+      "non_fix_purpose": "Read-only overlap inspector for diagnostics."
+    },
+    {
+      "path": "environment/stage_v/filter/archive_scan.rb",
+      "kind": "helper",
+      "rhymes_with": "commit_phase_d",
+      "non_fix_purpose": "Scans archived views without pin logic."
+    }
+  ],
+  "code_forbidden_tokens": [
+    "snapshot",
+    "reads",
+    "intent",
+    "journal",
+    "readers",
+    "commits",
+    "barrier",
+    "resumes",
+    "intents",
+    "sealed",
+    "applied",
+    "writers",
+    "visibility",
+    "seal",
+    "watermark",
+    "reader",
+    "store",
+    "overlap",
+    "resume"
+  ],
+  "category_profile": {
+    "challenge_family": "mvcc visibility barrier design",
+    "bug_family": "mvcc visibility barrier design",
+    "profile_name": "concurrency_ordering",
+    "task_shape": "constrained_build"
+  },
+  "reference_pattern": {
+    "justification_if_none": "No promoted reference covers Ruby MVCC intent seal with overlapping barrier watermarks and resume."
+  }
+}

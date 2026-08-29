@@ -1,0 +1,16 @@
+{
+  "task_id": "match-pause-spectator-digest",
+  "construction_approach": "three default-package Java stages with independent state transitions and a generated cross-lane digest",
+  "reference_pattern": {"justification_if_none": "No promoted reference covers Java turn-based match pause tokens with turn-seal and spectator-digest commit-order coupling under disconnect restore."},
+  "fix_frontier": {
+    "symbols": ["reconcile_b", "apply_step_c", "commit_phase_d"],
+    "paths": ["environment/stage_a/coord/phase_roll.java", "environment/stage_b/link/order_pass.java", "environment/stage_c/filter/pair_tie.java"]
+  },
+  "flipping_point_contract": [
+    {"path": "stage_a/coord/phase_roll.java", "tests": ["test_inv_q04"]},
+    {"path": "stage_b/link/order_pass.java", "tests": ["test_inv_q05"]},
+    {"path": "stage_c/filter/pair_tie.java", "tests": ["test_inv_q01", "test_inv_q02", "test_inv_q06"]}
+  ],
+  "code_forbidden_tokens": ["pause", "turn", "seal", "spectator", "digest", "clock", "match", "save", "replay", "disconnect", "token", "feed", "player", "board", "resume", "reconnect", "moves", "scoring"],
+  "required_tests": ["test_inv_q01", "test_inv_q02", "test_inv_q03", "test_inv_q04", "test_inv_q05", "test_inv_q06", "test_inv_q07", "test_inv_q08"]
+}

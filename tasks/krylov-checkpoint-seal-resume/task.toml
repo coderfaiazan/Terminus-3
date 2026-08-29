@@ -1,0 +1,37 @@
+name = "krylov-checkpoint-seal-resume"
+artifacts = ["/app/output/run_report.json", "/app/environment"]
+subcategory = "Math"
+expert_time_estimate_hours = 0.92
+relevant_experience = "Numeric simulation debugging, floating-point policy in iterative solvers, C build and rebuild workflows, and checkpoint or resume correctness across coupled store, walk, and snap-load surfaces."
+
+version = "2.0"
+
+[metadata]
+author_name = "anonymous"
+author_email = "anonymous"
+difficulty = "hard"
+category = "scientific-computing"
+tags = ["c", "scientific-computing", "krylov", "sparse-matrix", "checkpoint-resume", "numeric-policy"]
+languages = ["c"]
+codebase_size = "small"
+number_of_milestones = 0
+subcategories = []
+expert_time_estimate_min = 55
+junior_time_estimate_min = 220
+difficulty_explanation = "A resumed C numeric run drifts from a fresh run because tag rebind on the store, fold walk order, and snap load disagree across mid-run continuation. Agents must align all three surfaces inside the disclosed 1e-9 band without trusting the stale operator README shortcut."
+solution_explanation = "The oracle replaces phase_roll.c, order_pass.c, and pair_tie.c so reconcile_b rebinds omega on tag advance, apply_step_c follows walk_map order and unit gains, and commit_phase_d loads the snap under the matching tag with side-map omega, then rebuilds the verify binary."
+verification_explanation = "The separate verifier rebuilds from /app/environment sources, runs tools/run_check for case-q1 modes fresh,resume, and checks run_report.json for residual bands, matching solution digests, pair_digest join formula, schema types, rebuild coupling, and identical digests on a second run."
+
+[agent]
+timeout_sec = 1800
+
+[verifier]
+timeout_sec = 900
+environment_mode = "separate"
+
+[environment]
+allow_internet = false
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

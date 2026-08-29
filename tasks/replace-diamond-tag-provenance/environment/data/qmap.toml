@@ -1,0 +1,14 @@
+# lane table: tags, priority ranks (lower earlier), excludes
+[[lane]]
+id=L1
+tags=t_net,t_fast
+exclude=tip_b
+prio.t_net=10
+prio.t_fast=20
+
+[[lane]]
+id=L2
+tags=t_net,t_slow
+exclude=tip_a
+prio.t_net=10
+prio.t_slow=5

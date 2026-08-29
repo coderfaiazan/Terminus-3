@@ -1,0 +1,7 @@
+# arm b fixture
+PART p2 20
+ROW L2 str -
+PART p3 30
+ROW L3 num n.y
+PART p3 31
+ROW L3 num n.y

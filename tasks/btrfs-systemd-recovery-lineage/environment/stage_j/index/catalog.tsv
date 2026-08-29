@@ -1,0 +1,4 @@
+txn_id	unit_id	seq	priority
+tx-090	lb-start	5	0
+tx-101	deps-online	10	1
+tx-102	data-online	20	2

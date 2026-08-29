@@ -1,0 +1,7 @@
+user_visible_outputs = ["/app/output/run_report.json", "/app/environment/tools/run_check"]
+internal_harness_files = ["/app/environment/tools/run_check"]
+
+[structured_outputs.run_report]
+target = "/app/output/run_report.json"
+format = "json"
+instruction_checks = ["case_id", "modes", "fold_id", "holdout_count", "embedding_epoch", "score_digest", "pair_digest"]

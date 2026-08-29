@@ -1,0 +1,84 @@
+{
+  "symbol_table": [
+    {
+      "path": "environment/stage_o/coord/phase_merge.sh",
+      "symbol": "reconcile_b",
+      "kind": "function",
+      "signature": "reconcile_b() {",
+      "purpose": "Merges epoch counters and emits ordered want rows."
+    },
+    {
+      "path": "environment/stage_c/link/resolve_target.sh",
+      "symbol": "apply_step_c",
+      "kind": "function",
+      "signature": "apply_step_c() {",
+      "purpose": "Maps alias rows to active generation tags."
+    },
+    {
+      "path": "environment/stage_j/filter/select_records.sh",
+      "symbol": "commit_phase_d",
+      "kind": "function",
+      "signature": "commit_phase_d() {",
+      "purpose": "Filters retained journal rows for planner consumption."
+    }
+  ],
+  "flipping_point_contract": {
+    "locations": [
+      {
+        "id": "A",
+        "path": "environment/stage_o/coord/phase_merge.sh",
+        "controls_tests": ["test_inv_q01", "test_inv_q04", "test_inv_q06"]
+      },
+      {
+        "id": "B",
+        "path": "environment/stage_c/link/resolve_target.sh",
+        "controls_tests": ["test_inv_q03", "test_inv_q05"]
+      },
+      {
+        "id": "C",
+        "path": "environment/stage_j/filter/select_records.sh",
+        "controls_tests": ["test_inv_q02", "test_inv_q07", "test_inv_q08"]
+      }
+    ],
+    "no_single_location_flips_majority": true,
+    "concentration_cap": 0.5
+  },
+  "decoy_manifest": [
+    {
+      "path": "environment/stage_o/coord/legacy_merge.sh",
+      "kind": "helper",
+      "rhymes_with": "reconcile_b",
+      "non_fix_purpose": "Deprecated single-pass merge for smoke tooling."
+    },
+    {
+      "path": "environment/stage_c/link/probe_link.sh",
+      "kind": "helper",
+      "rhymes_with": "apply_step_c",
+      "non_fix_purpose": "Read-only alias inspector for support scripts."
+    },
+    {
+      "path": "environment/stage_j/filter/archive_scan.sh",
+      "kind": "helper",
+      "rhymes_with": "commit_phase_d",
+      "non_fix_purpose": "Scans archived chunks without feeding planner."
+    }
+  ],
+  "code_forbidden_tokens": [
+    "rollback",
+    "snapshot",
+    "fleet",
+    "mount",
+    "subvolume",
+    "bind",
+    "generations",
+    "retention",
+    "vacuum",
+    "replay",
+    "crash",
+    "lineage",
+    "planner",
+    "restore",
+    "wants",
+    "markers"
+  ]
+}

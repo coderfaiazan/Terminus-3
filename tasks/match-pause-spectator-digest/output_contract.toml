@@ -1,0 +1,14 @@
+user_visible_outputs = ["/app/output/play_report.json"]
+internal_harness_files = ["/app/environment/contracts/play_report.json"]
+
+[structured_outputs.play_report]
+target = "/app/output/play_report.json"
+format = "JSON report"
+instruction_checks = ["scenario", "lanes", "lane_id", "clock_token", "turn_seal", "spectator_digest", "epoch_id"]
+scenario = "string"
+lanes = "array[3]"
+lane_id = "string"
+clock_token = "string"
+turn_seal = "string"
+spectator_digest = "64 lowercase hex characters"
+epoch_id = "string"

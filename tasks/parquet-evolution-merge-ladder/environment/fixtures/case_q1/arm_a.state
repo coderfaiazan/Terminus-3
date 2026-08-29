@@ -1,0 +1,7 @@
+# arm a fixture
+PART p1 10
+ROW L1 int -
+PART p1 11
+ROW L1 int m.x
+PART p2 20
+ROW L2 str -

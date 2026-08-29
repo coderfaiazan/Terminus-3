@@ -1,0 +1,28 @@
+name = "replace-diamond-tag-provenance"
+category = "Software"
+subcategory = "Systems"
+tags = ["cpp", "cmake", "build-tags", "lockfile", "provenance", "reproducible-builds"]
+languages = ["cpp", "bash"]
+difficulty = "advanced"
+expert_time_estimate_hours = 1.5
+author_name = "anonymous"
+author_email = "anonymous"
+difficulty_explanation = "The agent must repair a C++ hermetic packager where diamond replace/exclude edges, tag ranking, and seal order interact. Lock digests, leaf selection, and provenance hashes must stay identical across expansion orders; shallow output patching fails because the verifier rebuilds and reseals from sources."
+solution_explanation = "The oracle patches edge folding, rank walking, and bond/mix hashing in the packctl sources so exclude tips cannot become leaf_id, tags are ordered by ascending rank then name, and artifact_sha256 mixes bundle bytes with leaf_id over a 0x1e separator. It then rebuilds packctl via mk_packctl.sh."
+verification_explanation = "The separate verifier rebuilds packctl from /app/environment, seals every documented lane and perm_list.toml order, and checks that lock.digest, bundle.bin, and provenance.json stay stable and match the ranking, exclude, and mix-hash rules."
+relevant_experience = "Experience with C++/CMake build tooling, hermetic packaging, lockfile/provenance design, and offline dependency graphs with replace/exclude semantics."
+artifacts = ["/app/out", "/app/environment", "/app/bin"]
+
+[verifier]
+timeout_sec = 1800
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 1200
+cpus = 2
+memory_mb = 8192
+storage_mb = 10240

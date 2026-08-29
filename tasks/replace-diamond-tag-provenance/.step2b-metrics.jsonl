@@ -1,0 +1,2 @@
+{"outcome": "t_first_check_task_invocation_ns", "run_id": "aedbadb7", "timestamp_ns": 1787394308896110204, "tool": "marker"}
+{"outcome": "FAIL", "run_id": "aedbadb7", "timestamp_ns": 1787394309143872281, "tool": "run_static_checks"}

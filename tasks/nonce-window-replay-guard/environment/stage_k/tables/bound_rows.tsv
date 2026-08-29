@@ -1,0 +1,7 @@
+lane_id	phase_lo	phase_hi	seq_floor	seq_ceil
+k7	2	2	1000	1050
+k7	3	3	1051	2000
+m3	2	2	1000	1050
+m3	3	3	1051	2000
+r9	2	2	1000	1050
+r9	3	3	1051	2000

@@ -1,0 +1,1 @@
+The operator starts the local match process with a scenario name and a comma-separated mode list. Reports are generated after compilation and are intended for replay comparison. Keep the command deterministic so an operator can compare two reports from the same inputs.

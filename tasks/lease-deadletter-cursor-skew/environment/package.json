@@ -1,0 +1,7 @@
+{
+  "name": "runner-lineage-align",
+  "version": "1.0.0",
+  "private": true,
+  "main": "cmd/exec/main.js",
+  "description": "Offline job-runner lineage alignment harness"
+}

@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+
+/app/environment/target/release/cycle-ledger-drift "$@"

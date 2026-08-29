@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["scenario", "orders"],
+  "properties": {
+    "scenario": { "type": "string" },
+    "orders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["order_id", "lanes", "ladder_digest"],
+        "properties": {
+          "order_id": { "type": "string" },
+          "ladder_digest": { "type": "string" },
+          "lanes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["lane_id", "row_count", "shape_digest"],
+              "properties": {
+                "lane_id": { "type": "string" },
+                "row_count": { "type": "integer" },
+                "shape_digest": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

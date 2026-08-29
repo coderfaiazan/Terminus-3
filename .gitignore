@@ -2,10 +2,6 @@
 .env
 .env.*
 
-# Validation working state
-specs/.*.json
-tasks/*/.step2b-checksum
-tasks/*/.step2b-metrics.jsonl
 
 # Python
 __pycache__/
@@ -22,12 +18,7 @@ revise task/
 collapsechurn.md
 /terminal-bench-3*.zip
 
-# Excluded folders (per user request)
-sample_task/
-sample_task_2/
-Task_Ready_To_Submit/
-approved_task/
-tasks/
+
 
 
 # OS

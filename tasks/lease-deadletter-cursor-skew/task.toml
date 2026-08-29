@@ -1,0 +1,37 @@
+name = "lease-deadletter-cursor-skew"
+artifacts = ["/app/output", "/app/environment"]
+subcategory = "Systems"
+expert_time_estimate_hours = 0.83
+relevant_experience = "JavaScript service debugging, lease and claim-cursor recovery after crash replay, dead-letter requeue lineage, and multi-worker epoch ownership conflicts."
+
+version = "2.0"
+
+[metadata]
+author_name = "anonymous"
+author_email = "anonymous"
+difficulty = "hard"
+category = "debugging"
+tags = ["javascript", "debugging", "leases", "dead-letter", "crash-replay", "claim-cursor"]
+languages = ["javascript"]
+codebase_size = "small"
+number_of_milestones = 0
+subcategories = []
+expert_time_estimate_min = 50
+junior_time_estimate_min = 200
+difficulty_explanation = "Lease renew, claim cursor advance, and dead-letter append diverge after crash replay. One worker looks healthy while peer cursors and requeue journals disagree, and clearing the requeue once looks fixed until the second replay cycle."
+solution_explanation = "The oracle replaces phase_roll.js, order_pass.js, and pair_tie.js so epoch write, position advance under matching epoch, and late-band requeue append share one post-crash lineage story, then reruns the verify CLI."
+verification_explanation = "The verifier seals /tests, runs tools/run_check as an unprivileged sandbox user with two replay cycles, and checks work_report.json for grace_width 3, matching live_ids and lineage digests across cycles, no live id in requeue rows, owner epoch on contested rows, schema types, and identical digests on a second run."
+
+[agent]
+timeout_sec = 1800
+
+[verifier]
+timeout_sec = 900
+environment_mode = "separate"
+
+[environment]
+allow_internet = false
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

@@ -1,0 +1,95 @@
+{
+  "symbol_table": [
+    {
+      "path": "environment/stage_l/coord/phase_roll.js",
+      "symbol": "reconcile_b",
+      "kind": "function",
+      "signature": "function reconcile_b(id, epoch, store)",
+      "purpose": "Writes live-row epoch before allowing advance."
+    },
+    {
+      "path": "environment/stage_k/link/order_pass.js",
+      "symbol": "apply_step_c",
+      "kind": "function",
+      "signature": "function apply_step_c(id, pos, store)",
+      "purpose": "Advances stream position under matching epoch."
+    },
+    {
+      "path": "environment/stage_d/filter/pair_tie.js",
+      "symbol": "commit_phase_d",
+      "kind": "function",
+      "signature": "function commit_phase_d(id, rows, late)",
+      "purpose": "Appends requeue rows only after expiry including late band."
+    }
+  ],
+  "flipping_point_contract": {
+    "locations": [
+      {
+        "id": "A",
+        "path": "environment/stage_l/coord/phase_roll.js",
+        "controls_tests": ["test_inv_q01", "test_inv_q04", "test_inv_q06"]
+      },
+      {
+        "id": "B",
+        "path": "environment/stage_k/link/order_pass.js",
+        "controls_tests": ["test_inv_q03", "test_inv_q05"]
+      },
+      {
+        "id": "C",
+        "path": "environment/stage_d/filter/pair_tie.js",
+        "controls_tests": ["test_inv_q02", "test_inv_q07", "test_inv_q08"]
+      }
+    ],
+    "no_single_location_flips_majority": true,
+    "concentration_cap": 0.5
+  },
+  "decoy_manifest": [
+    {
+      "path": "environment/stage_l/coord/legacy_roll.js",
+      "kind": "helper",
+      "rhymes_with": "reconcile_b",
+      "non_fix_purpose": "Deprecated renew that skips epoch write."
+    },
+    {
+      "path": "environment/stage_k/link/probe_order.js",
+      "kind": "helper",
+      "rhymes_with": "apply_step_c",
+      "non_fix_purpose": "Read-only position inspector for diagnostics."
+    },
+    {
+      "path": "environment/stage_d/filter/archive_scan.js",
+      "kind": "helper",
+      "rhymes_with": "commit_phase_d",
+      "non_fix_purpose": "Scans archived requeue rows without append logic."
+    }
+  ],
+  "code_forbidden_tokens": [
+    "lease",
+    "renew",
+    "worker",
+    "cursor",
+    "claim",
+    "stream",
+    "crash",
+    "replay",
+    "dead",
+    "letter",
+    "journal",
+    "table",
+    "resume",
+    "append",
+    "bouncing",
+    "done",
+    "expiry",
+    "grace"
+  ],
+  "category_profile": {
+    "challenge_family": "lease journal cursor skew",
+    "bug_family": "lease journal cursor skew",
+    "profile_name": "state_recovery_crash_consistency",
+    "task_shape": "repair_existing_system"
+  },
+  "reference_pattern": {
+    "justification_if_none": "No promoted reference covers lease renew skew with claim cursor and dead-letter journal after crash replay."
+  }
+}

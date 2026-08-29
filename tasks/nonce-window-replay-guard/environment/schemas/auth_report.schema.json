@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["scenario", "epoch", "grace_width", "shards", "pair_digest"],
+  "properties": {
+    "scenario": { "type": "string" },
+    "epoch": { "type": "string" },
+    "grace_width": { "type": "integer" },
+    "shards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "shard_id",
+          "decrypt_verdict",
+          "audit_verdict",
+          "stamp_digest"
+        ],
+        "properties": {
+          "shard_id": { "type": "string" },
+          "decrypt_verdict": { "type": "string", "enum": ["accept", "reject"] },
+          "audit_verdict": { "type": "string", "enum": ["accept", "reject"] },
+          "stamp_digest": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "pair_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}

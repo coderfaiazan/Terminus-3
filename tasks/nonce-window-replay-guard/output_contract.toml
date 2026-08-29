@@ -1,0 +1,21 @@
+user_visible_outputs = ["/app/output/auth_report.json"]
+internal_harness_files = [
+  "/app/environment/schemas/auth_report.schema.json",
+  "/app/environment/tools/hash_rows.go",
+  "/app/environment/stage_d/harness/run_sequence.go",
+]
+
+[structured_outputs.auth_report]
+target = "/app/output/auth_report.json"
+format = "json"
+instruction_checks = [
+  "scenario",
+  "epoch",
+  "grace_width",
+  "shards",
+  "shard_id",
+  "decrypt_verdict",
+  "audit_verdict",
+  "stamp_digest",
+  "pair_digest",
+]

@@ -1,0 +1,18 @@
+user_visible_outputs = ["/app/output/view_report.json", "/app/output/.state/body_rows.json"]
+internal_harness_files = [
+  "/app/environment/contracts/view_report.json",
+  "/app/environment/tools/hash_rows.rb",
+  "/app/environment/stage_b/harness/run_sequence.rb",
+]
+
+[structured_outputs.view_report]
+target = "/app/output/view_report.json"
+format = "json"
+instruction_checks = [
+  "scenario",
+  "lanes",
+  "lane_id",
+  "visible_ids",
+  "view_digest",
+  "mark_id",
+]

@@ -1,0 +1,6 @@
+lane=L1
+perm=t_fast,t_net
+perm=t_net,t_fast
+lane=L2
+perm=t_slow,t_net
+perm=t_net,t_slow

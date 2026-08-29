@@ -1,0 +1,36 @@
+version = "2.0"
+
+[metadata]
+name = "cycle-ledger-drift"
+category = "machine-learning"
+subcategory = ""
+subcategories = []
+tags = ["rust", "machine-learning", "cross-validation", "holdout", "checkpoint-cycle"]
+languages = ["rust"]
+difficulty = "hard"
+codebase_size = "small"
+number_of_milestones = 0
+expert_time_estimate_min = 180
+junior_time_estimate_min = 300
+author_name = "anonymous"
+author_email = "anonymous"
+difficulty_explanation = "A resumed offline training path must reconcile checkpoint state, cached feature rows, and evaluation membership across several Rust modules."
+solution_explanation = "The reference repair restores the active state coherently, filters cache rows by the active epoch, and computes the final digest from the reconciled evaluation set."
+verification_explanation = "The runner rebuilds the Rust source and compares fresh and resumed reports, including fold identity, holdout count, epoch, score digest, and the derived pair digest."
+relevant_experience = "Rust state recovery and offline machine-learning evaluation pipelines."
+artifacts = ["/app/output/run_report.json"]
+
+[agent]
+timeout_sec = 1800
+
+[verifier]
+timeout_sec = 1800
+environment_mode = "separate"
+
+[environment]
+allow_internet = false
+network_mode = "no-network"
+build_timeout_sec = 600
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

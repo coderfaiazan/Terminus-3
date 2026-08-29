@@ -1,0 +1,18 @@
+user_visible_outputs = ["/app/output/run_report.json"]
+internal_harness_files = [
+  "/app/environment/contracts/run_report.json",
+  "/app/environment/tools/hash_rows.c",
+  "/app/environment/stage_r/harness/run_sequence.c",
+]
+
+[structured_outputs.run_report]
+target = "/app/output/run_report.json"
+format = "json"
+instruction_checks = [
+  "scenario",
+  "modes",
+  "mode_id",
+  "residual_abs",
+  "solution_digest",
+  "pair_digest",
+]

@@ -1,0 +1,20 @@
+user_visible_outputs = ["/app/output/lane_report.json"]
+internal_harness_files = [
+  "/app/environment/contracts/lane_report.json",
+  "/app/environment/tools/hash_rows.java",
+  "/app/environment/stage_n/harness/run_sequence.java",
+]
+
+[structured_outputs.lane_report]
+target = "/app/output/lane_report.json"
+format = "json"
+instruction_checks = [
+  "scenario",
+  "orders",
+  "order_id",
+  "lanes",
+  "lane_id",
+  "row_count",
+  "shape_digest",
+  "ladder_digest",
+]

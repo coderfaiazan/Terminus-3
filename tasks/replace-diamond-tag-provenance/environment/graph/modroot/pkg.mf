@@ -1,0 +1,3 @@
+name=modroot
+requires=mid_x,mid_y
+replace=tip_b>tip_a

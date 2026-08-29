@@ -1,0 +1,21 @@
+user_visible_outputs = ["/app/output/work_report.json"]
+internal_harness_files = [
+  "/app/environment/contracts/work_report.json",
+  "/app/environment/tools/hash_rows.js",
+  "/app/environment/stage_k/harness/run_sequence.js",
+]
+
+[structured_outputs.work_report]
+target = "/app/output/work_report.json"
+format = "json"
+instruction_checks = [
+  "scenario",
+  "cycles",
+  "cycle_index",
+  "live_ids",
+  "lineage_digest",
+  "grace_width",
+  "body_ok",
+  "requeue_tail",
+  "contested_epochs",
+]

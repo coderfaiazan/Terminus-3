@@ -1,0 +1,19 @@
+user_visible_outputs = ["/app/output/cycle_report.json"]
+internal_harness_files = [
+  "/app/environment/schemas/cycle_report.schema.json",
+  "/app/environment/tools/hash_report.sh",
+  "/app/environment/stage_d/harness/run_sequence.sh",
+]
+
+[structured_outputs.cycle_report]
+target = "/app/output/cycle_report.json"
+format = "json"
+instruction_checks = [
+  "scenario",
+  "cycles",
+  "cycle_index",
+  "active_generation",
+  "bind_rows",
+  "want_order",
+  "mount_tree_digest",
+]

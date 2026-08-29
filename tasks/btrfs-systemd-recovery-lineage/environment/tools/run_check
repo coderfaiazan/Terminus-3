@@ -1,0 +1,111 @@
+#!/usr/bin/env bash
+# Public CLI wrapper for cycle replay checks.
+
+set -euo pipefail
+
+ENV_ROOT="/app/environment"
+OUT="/app/output/cycle_report.json"
+
+source "$ENV_ROOT/lib/common.sh"
+source "$ENV_ROOT/lib/json.sh"
+source "$ENV_ROOT/stage_d/harness/run_sequence.sh"
+source "$ENV_ROOT/stage_j/filter/select_records.sh"
+source "$ENV_ROOT/stage_c/link/resolve_target.sh"
+source "$ENV_ROOT/stage_u/graph/build_edges.sh"
+source "$ENV_ROOT/stage_o/coord/phase_merge.sh"
+
+usage() {
+  echo "usage: run_check --scenario <id> --cycles <n>" >&2
+  exit 2
+}
+
+SCENARIO=""
+CYCLES=1
+
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --scenario)
+      SCENARIO="${2:-}"
+      shift 2
+      ;;
+    --cycles)
+      CYCLES="${2:-1}"
+      shift 2
+      ;;
+    -h|--help)
+      usage
+      ;;
+    *)
+      usage
+      ;;
+  esac
+done
+
+if [[ -z "$SCENARIO" ]]; then
+  usage
+fi
+
+scenario_key="${SCENARIO//-/_}"
+scenario_env="$ENV_ROOT/stage_d/scenarios/${scenario_key}.env"
+if [[ ! -f "$scenario_env" ]]; then
+  echo "unknown scenario: $SCENARIO" >&2
+  exit 1
+fi
+
+fixture_rel="$(read_kv_file "$scenario_env" FIXTURE_DIR)"
+fixture_dir="$ENV_ROOT/$fixture_rel"
+checkpoint_txn="$(read_kv_file "$scenario_env" CHECKPOINT_TXN)"
+root_tag="$(read_kv_file "$scenario_env" ROOT_TAG)"
+scenario_id="$(read_kv_file "$scenario_env" SCENARIO_ID)"
+
+mkdir -p /app/output
+ensure_state_dir
+
+tmp_cycles="$(mktemp)"
+: >"$tmp_cycles"
+
+for ((cycle = 1; cycle <= CYCLES; cycle++)); do
+  run_sequence "$cycle" "$scenario_env"
+
+  journal_units="$(commit_phase_d \
+    "$fixture_dir/index_slice.tsv" \
+    "$ENV_ROOT/stage_j/index/catalog.tsv" \
+    "$checkpoint_txn")"
+
+  prep_merge_epoch "$cycle"
+
+  bind_tsv="$(apply_step_c \
+    "$ENV_ROOT/stage_c/tables/link_rows.tsv" \
+    "$ENV_ROOT/stage_c/tables/tag_table.tsv" \
+    "$root_tag")"
+
+  active_generation="$(tsv_lookup "$ENV_ROOT/stage_c/tables/tag_table.tsv" node_tag "$root_tag" active_gen)"
+
+  edges_file="$fixture_dir/unit_edges.seed"
+  build_edges "$edges_file" >/dev/null
+
+  want_json="$(reconcile_b "$cycle" "$journal_units" "$edges_file")"
+  bind_json="$(printf '%s\n' "$bind_tsv" | json_bind_rows)"
+  digest="$(printf '%s\n' "$bind_tsv" | bash "$ENV_ROOT/tools/hash_report.sh")"
+
+  python3 - <<PY >>"$tmp_cycles"
+import json
+print(json.dumps({
+  "cycle_index": $cycle,
+  "active_generation": "$active_generation",
+  "bind_rows": json.loads("""$bind_json"""),
+  "want_order": json.loads("""$want_json"""),
+  "mount_tree_digest": "$digest",
+}, separators=(",", ":")))
+PY
+done
+
+python3 - <<PY >"$OUT"
+import json
+from pathlib import Path
+cycles = [json.loads(line) for line in Path("$tmp_cycles").read_text(encoding="utf-8").splitlines() if line.strip()]
+print(json.dumps({"scenario": "$scenario_id", "cycles": cycles}, indent=2))
+PY
+
+rm -f "$tmp_cycles"
+exit 0

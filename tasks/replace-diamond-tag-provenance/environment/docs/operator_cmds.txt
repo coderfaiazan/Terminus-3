@@ -1,0 +1,5 @@
+packctl seal --lane L1
+packctl seal --lane L2
+packctl seal --lane L1 --tag-order t_fast,t_net
+packctl health --lane L1
+bash /app/environment/scripts/mk_packctl.sh

@@ -1,0 +1,7 @@
+[Unit]
+Description=Sample backing volume template
+After=network.target
+
+[Mount]
+What=/dev/disk/by-label/sample
+Where=/var/lib/sample

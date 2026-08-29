@@ -1,0 +1,7 @@
+#!/bin/bash
+set -eu
+ROOT=/app/environment
+rm -rf /app/build
+mkdir -p /app/build
+find "$ROOT" -name '*.java' -print0 | xargs -0 javac -d /app/build
+java -cp /app/build Main "$@"

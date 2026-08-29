@@ -1,0 +1,16 @@
+{
+  "scenario": "case-q1",
+  "modes": [
+    {
+      "mode_id": "fresh",
+      "residual_abs": 0.0,
+      "solution_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    },
+    {
+      "mode_id": "resume",
+      "residual_abs": 0.0,
+      "solution_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    }
+  ],
+  "pair_digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+}

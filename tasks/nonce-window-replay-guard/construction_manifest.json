@@ -1,0 +1,94 @@
+{
+  "symbol_table": [
+    {
+      "path": "environment/stage_k/coord/phase_merge.go",
+      "symbol": "reconcile_b",
+      "kind": "function",
+      "signature": "func reconcile_b(phase uint64, hi uint64) error",
+      "purpose": "Seeds bound rows after phase transition."
+    },
+    {
+      "path": "environment/stage_d/link/check_bounds.go",
+      "symbol": "apply_step_c",
+      "kind": "function",
+      "signature": "func apply_step_c(seq uint64, phase uint64) bool",
+      "purpose": "Applies sliding bound check on decrypt path."
+    },
+    {
+      "path": "environment/stage_a/filter/stamp_match.go",
+      "symbol": "commit_phase_d",
+      "kind": "function",
+      "signature": "func commit_phase_d(stamp string, phase uint64) bool",
+      "purpose": "Derives audit acceptance from bound tuple."
+    }
+  ],
+  "flipping_point_contract": {
+    "locations": [
+      {
+        "id": "A",
+        "path": "environment/stage_k/coord/phase_merge.go",
+        "controls_tests": ["test_inv_q01", "test_inv_q04", "test_inv_q06"]
+      },
+      {
+        "id": "B",
+        "path": "environment/stage_d/link/check_bounds.go",
+        "controls_tests": ["test_inv_q03", "test_inv_q05"]
+      },
+      {
+        "id": "C",
+        "path": "environment/stage_a/filter/stamp_match.go",
+        "controls_tests": ["test_inv_q02", "test_inv_q07", "test_inv_q08"]
+      }
+    ],
+    "no_single_location_flips_majority": true,
+    "concentration_cap": 0.5
+  },
+  "decoy_manifest": [
+    {
+      "path": "environment/stage_k/coord/legacy_merge.go",
+      "kind": "helper",
+      "rhymes_with": "reconcile_b",
+      "non_fix_purpose": "Deprecated phase bump without bound carryover."
+    },
+    {
+      "path": "environment/stage_d/link/probe_bounds.go",
+      "kind": "helper",
+      "rhymes_with": "apply_step_c",
+      "non_fix_purpose": "Read-only bound inspector for diagnostics."
+    },
+    {
+      "path": "environment/stage_a/filter/archive_scan.go",
+      "kind": "helper",
+      "rhymes_with": "commit_phase_d",
+      "non_fix_purpose": "Scans archived stamps without acceptance logic."
+    }
+  ],
+  "code_forbidden_tokens": [
+    "rotation",
+    "nonce",
+    "counter",
+    "sliding",
+    "window",
+    "epoch",
+    "boundary",
+    "ciphertext",
+    "shard",
+    "audit",
+    "rotator",
+    "ledger",
+    "policy",
+    "resume",
+    "replays",
+    "decrypt",
+    "stale"
+  ],
+  "category_profile": {
+    "challenge_family": "authority split window enforcement",
+    "bug_family": "authority split window enforcement",
+    "profile_name": "security_authority_split",
+    "task_shape": "repair_existing_system"
+  },
+  "reference_pattern": {
+    "justification_if_none": "No promoted reference covers AEAD window skew across rotator decrypt and audit authorities."
+  }
+}
