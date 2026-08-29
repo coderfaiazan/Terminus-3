@@ -1,0 +1,5 @@
+id	pair_arm	note
+job-a	arm-a	primary
+job-b	arm-b	contested
+job-c	arm-a	primary
+job-d	arm-b	contested

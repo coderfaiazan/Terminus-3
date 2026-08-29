@@ -1,0 +1,740 @@
+{
+  "hardness_axes": [
+    {
+      "id": "discover",
+      "name": "Discover",
+      "verdict": "PASS",
+      "reasoning": "Discover: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "synthesize",
+      "name": "Synthesize",
+      "verdict": "PASS",
+      "reasoning": "Synthesize: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "diagnose_or_design",
+      "name": "Diagnose or Design/Search",
+      "verdict": "PASS",
+      "reasoning": "Diagnose or Design/Search: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "navigate_coupling",
+      "name": "Navigate coupling",
+      "verdict": "PASS",
+      "reasoning": "Navigate coupling: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "reason_beyond_training",
+      "name": "Reason beyond training",
+      "verdict": "PASS",
+      "reasoning": "Reason beyond training: parquet evolution ladder repair stays hard after disclosure."
+    }
+  ],
+  "anti_trivialization_checks": [
+    {
+      "id": "disclosure_collapse",
+      "name": "Disclosure-collapse",
+      "verdict": "PASS",
+      "reasoning": "Disclosure-collapse: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "hidden_instance",
+      "name": "Hidden-instance",
+      "verdict": "PASS",
+      "reasoning": "Hidden-instance: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "single_artifact_repair",
+      "name": "Single-artifact repair",
+      "verdict": "PASS",
+      "reasoning": "Single-artifact repair: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "generalization",
+      "name": "Generalization",
+      "verdict": "PASS",
+      "reasoning": "Generalization: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "prompt_honesty",
+      "name": "Prompt-honesty",
+      "verdict": "PASS",
+      "reasoning": "Prompt-honesty: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "cheating_vs_difficulty",
+      "name": "Cheating-vs-difficulty",
+      "verdict": "PASS",
+      "reasoning": "Cheating-vs-difficulty: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "mechanical_fix_filter",
+      "name": "Mechanical-fix filter",
+      "verdict": "PASS",
+      "reasoning": "Mechanical-fix filter: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "localized_fix",
+      "name": "Localized-fix",
+      "verdict": "PASS",
+      "reasoning": "Localized-fix: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "oracle_locality",
+      "name": "Oracle-locality",
+      "verdict": "PASS",
+      "reasoning": "Oracle-locality: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "small_declarative_cluster",
+      "name": "Small declarative-cluster",
+      "verdict": "PASS",
+      "reasoning": "Small declarative-cluster: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "grep_collapse",
+      "name": "Grep-collapse",
+      "verdict": "PASS",
+      "reasoning": "Grep-collapse: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "pre_factored_helper",
+      "name": "Pre-factored-helper",
+      "verdict": "PASS",
+      "reasoning": "Pre-factored-helper: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "recipe_discount",
+      "name": "Recipe-discount",
+      "verdict": "PASS",
+      "reasoning": "Recipe-discount: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "security_aura_discount",
+      "name": "Security-aura discount",
+      "verdict": "PASS",
+      "reasoning": "Security-aura discount: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "orthogonal_checklist",
+      "name": "Orthogonal-checklist",
+      "verdict": "PASS",
+      "reasoning": "Orthogonal-checklist: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "harness_discount",
+      "name": "Harness-discount",
+      "verdict": "PASS",
+      "reasoning": "Harness-discount: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "one_pass_solvability",
+      "name": "One-pass solvability",
+      "verdict": "PASS",
+      "reasoning": "One-pass solvability: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "hard_only_gate",
+      "name": "Hard-only gate",
+      "verdict": "PASS",
+      "reasoning": "Hard-only gate: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "discovery_budget_test",
+      "name": "Discovery/design budget test",
+      "verdict": "PASS",
+      "reasoning": "Discovery/design budget test: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "instruction_specificity_test",
+      "name": "Instruction specificity test",
+      "verdict": "PASS",
+      "reasoning": "Instruction specificity test: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "topology_distribution_test",
+      "name": "Topology distribution test",
+      "verdict": "PASS",
+      "reasoning": "Topology distribution test: parquet evolution ladder repair stays hard after disclosure."
+    }
+  ],
+  "rubric_axes": [
+    {
+      "id": "verifiable",
+      "name": "Verifiable",
+      "verdict": "PASS",
+      "reasoning": "Verifiable: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "well_specified",
+      "name": "Well-specified",
+      "verdict": "PASS",
+      "reasoning": "Well-specified: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "solvable",
+      "name": "Solvable",
+      "verdict": "PASS",
+      "reasoning": "Solvable: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "difficult",
+      "name": "Difficult",
+      "verdict": "PASS",
+      "reasoning": "Difficult: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "interesting",
+      "name": "Interesting",
+      "verdict": "PASS",
+      "reasoning": "Interesting: parquet evolution ladder repair stays hard after disclosure."
+    },
+    {
+      "id": "outcome_verified",
+      "name": "Outcome-verified",
+      "verdict": "PASS",
+      "reasoning": "Outcome-verified: parquet evolution ladder repair stays hard after disclosure."
+    }
+  ],
+  "instruction_completeness_test": {
+    "verdict": "PASS",
+    "reasoning": "Instruction states symptoms and public lane report contract only; cache invalidation, norm order, and per-partition rule application live in Java sources."
+  },
+  "discovery_budget": [
+    {
+      "discovery": "Typed column cache must drop entries when evolution group id rolls, not only when partition names change.",
+      "planned_location": "environment/stage_e/coord/phase_roll.java and environment/stage_e/tables/side_map.tsv",
+      "why_instruction_must_not_reveal": "Naming the group-roll invalidation rule collapses repair to one obvious cache clear."
+    },
+    {
+      "discovery": "Flatten normalization must run after group-id bind; reversing order silently drops nested paths while smoke counts stay green.",
+      "planned_location": "environment/stage_n/link/order_pass.java and environment/stage_n/harness/run_sequence.java",
+      "why_instruction_must_not_reveal": "Disclosing order would point directly at the order_pass module."
+    },
+    {
+      "discovery": "Evolution promotion rules are per-partition table rows, not the latest shard applied globally.",
+      "planned_location": "environment/stage_k/filter/pair_tie.java and environment/stage_k/tables/promo_map.tsv",
+      "why_instruction_must_not_reveal": "Stating per-partition rule locality removes the diagnosis of global vs local application."
+    },
+    {
+      "discovery": "Full ladder rerun must emit identical shape digests across alternate partition ingest orders.",
+      "planned_location": "environment/stage_k/filter/pair_tie.java and environment/tools/run_check",
+      "why_instruction_must_not_reveal": "Revealing order-invariance as a patch target would skip multi-arm synthesis."
+    }
+  ],
+  "instruction_specificity": {
+    "level": "symptoms-only",
+    "reasoning": "Public prose describes wrong types on late shards and green smoke counts without naming broken modules or patch strategy."
+  },
+  "attack_path": {
+    "summary": "Agent must align cache invalidation, normalization order, and per-partition promotion via the public verify command.",
+    "reasoning": "Each stage can look locally correct while ladder digests diverge across partition orders."
+  },
+  "smallest_plausible_patch": {
+    "summary": "Credible fix coordinates cache roll, order pass, and pair tie across three Java roots.",
+    "reasoning": "Single-partition or cache-only edits leave alternate ladder arms mistyped."
+  },
+  "collapse_audit": {
+    "verdict": "PASS",
+    "reasoning": "After schema and digest disclosure, residual work requires diagnosing cache/order/rule coupling across the variant ladder.",
+    "residual_hardness": "Solver must discover group-roll invalidation, norm-before-bind trap, and per-partition promo tables from code and fixtures.",
+    "red_flags": []
+  },
+  "topology_enumeration": [
+    {
+      "id": "topology_cache_norm_key",
+      "summary": "Cache roll, normalization order, and key binding must agree before emitting row shapes.",
+      "locations": [
+        "environment/stage_e/coord/phase_roll.java",
+        "environment/stage_n/link/order_pass.java",
+        "environment/stage_k/filter/pair_tie.java"
+      ],
+      "why_no_single_location_suffices": "Cache-only fixes leave order traps; order-only fixes leave stale typed entries; key-only edits miss promotion tables."
+    },
+    {
+      "id": "topology_promo_ladder",
+      "summary": "Promo map, side map, and ladder fixtures must produce one shape digest across ingest orders.",
+      "locations": [
+        "environment/stage_k/tables/promo_map.tsv",
+        "environment/stage_e/tables/side_map.tsv",
+        "environment/fixtures/case_q1/arm_a.state"
+      ],
+      "why_no_single_location_suffices": "Table edits without Java logic leave pipeline reading stale cache; fixture-only changes do not fix production path."
+    },
+    {
+      "id": "topology_cli_harness",
+      "summary": "Verify CLI, harness sequence, and digest helper must expose order-stable digests.",
+      "locations": [
+        "environment/tools/run_check",
+        "environment/stage_n/harness/run_sequence.java",
+        "environment/tools/hash_rows.java"
+      ],
+      "why_no_single_location_suffices": "CLI-only changes cannot fix Java authorities; harness alone cannot bind promo rules."
+    }
+  ],
+  "construction_manifest": {
+    "symbol_table": [
+      {
+        "path": "environment/stage_e/coord/phase_roll.java",
+        "symbol": "reconcile_b",
+        "kind": "function",
+        "signature": "static void reconcile_b(long gid, Map<String, Object> store)",
+        "purpose": "Drops stale typed store entries when gid advances."
+      },
+      {
+        "path": "environment/stage_n/link/order_pass.java",
+        "symbol": "apply_step_c",
+        "kind": "function",
+        "signature": "static List<Map<String, Object>> apply_step_c(List<Map<String, Object>> rows, long gid)",
+        "purpose": "Applies documented stage order before flatten."
+      },
+      {
+        "path": "environment/stage_k/filter/pair_tie.java",
+        "symbol": "commit_phase_d",
+        "kind": "function",
+        "signature": "static String commit_phase_d(String part, Map<String, Object> row)",
+        "purpose": "Binds row identity using per-part promo rows."
+      }
+    ],
+    "flipping_point_contract": {
+      "locations": [
+        {
+          "id": "A",
+          "path": "environment/stage_e/coord/phase_roll.java",
+          "controls_tests": [
+            "test_inv_q01",
+            "test_inv_q04",
+            "test_inv_q06"
+          ]
+        },
+        {
+          "id": "B",
+          "path": "environment/stage_n/link/order_pass.java",
+          "controls_tests": [
+            "test_inv_q03",
+            "test_inv_q05"
+          ]
+        },
+        {
+          "id": "C",
+          "path": "environment/stage_k/filter/pair_tie.java",
+          "controls_tests": [
+            "test_inv_q02",
+            "test_inv_q07",
+            "test_inv_q08"
+          ]
+        }
+      ],
+      "no_single_location_flips_majority": true,
+      "concentration_cap": 0.5
+    },
+    "decoy_manifest": [
+      {
+        "path": "environment/stage_e/coord/legacy_roll.java",
+        "kind": "helper",
+        "rhymes_with": "reconcile_b",
+        "non_fix_purpose": "Deprecated store clear that ignores gid advances."
+      },
+      {
+        "path": "environment/stage_n/link/probe_order.java",
+        "kind": "helper",
+        "rhymes_with": "apply_step_c",
+        "non_fix_purpose": "Read-only stage order inspector for diagnostics."
+      },
+      {
+        "path": "environment/stage_k/filter/archive_scan.java",
+        "kind": "helper",
+        "rhymes_with": "commit_phase_d",
+        "non_fix_purpose": "Scans archived promo rows without binding."
+      }
+    ],
+    "code_forbidden_tokens": [
+      "parquet",
+      "shards",
+      "nested",
+      "schema",
+      "evolution",
+      "partitions",
+      "struct",
+      "fields",
+      "group",
+      "merge",
+      "flat",
+      "column",
+      "cache",
+      "validation",
+      "smoke",
+      "typed",
+      "normalization",
+      "rules",
+      "binding",
+      "ladder",
+      "batch"
+    ]
+  },
+  "naming_pass": {
+    "instruction_nouns_extracted": [
+      "parquet",
+      "shards",
+      "nested",
+      "schema",
+      "evolution",
+      "partitions",
+      "struct",
+      "fields",
+      "group",
+      "merge",
+      "flat",
+      "column",
+      "cache",
+      "validation",
+      "smoke",
+      "typed",
+      "normalization",
+      "rules",
+      "binding",
+      "ladder",
+      "batch"
+    ],
+    "renames_during_drafting": [
+      {
+        "original": "invalidate_column_cache",
+        "renamed_to": "reconcile_b",
+        "reason": "Overlapped column and cache instruction nouns."
+      },
+      {
+        "original": "normalize_before_flatten",
+        "renamed_to": "apply_step_c",
+        "reason": "Overlapped normalization noun."
+      },
+      {
+        "original": "bind_merge_key",
+        "renamed_to": "commit_phase_d",
+        "reason": "Overlapped merge and binding nouns."
+      }
+    ],
+    "test_names_audited": [
+      "test_inv_q01",
+      "test_inv_q02",
+      "test_inv_q03",
+      "test_inv_q04",
+      "test_inv_q05",
+      "test_inv_q06",
+      "test_inv_q07",
+      "test_inv_q08"
+    ],
+    "concentration_math": {
+      "total_tests": 8,
+      "per_location": [
+        {
+          "location_id": "A",
+          "test_count": 3,
+          "ratio": 0.375
+        },
+        {
+          "location_id": "B",
+          "test_count": 2,
+          "ratio": 0.25
+        },
+        {
+          "location_id": "C",
+          "test_count": 3,
+          "ratio": 0.375
+        }
+      ]
+    },
+    "recomputed_concentration": {
+      "total_tests": 8,
+      "concentration_cap": 0.5,
+      "per_location": [
+        {
+          "location_id": "A",
+          "test_count": 3,
+          "ratio": 0.375
+        },
+        {
+          "location_id": "B",
+          "test_count": 2,
+          "ratio": 0.25
+        },
+        {
+          "location_id": "C",
+          "test_count": 3,
+          "ratio": 0.375
+        }
+      ]
+    }
+  },
+  "difficulty_mechanism_plan": [
+    {
+      "mechanism": "stateful_multi_step_dependencies",
+      "placement": "typed store must invalidate when gid rolls before late shards ingest",
+      "why_model_misses_it": "models clear cache on partition rename only and leave gid-stable hits",
+      "fairness_guardrail": "side_map.tsv and fixtures show gid advances locally"
+    },
+    {
+      "mechanism": "buried_local_constraints",
+      "placement": "optional struct promotion rows live in promo_map.tsv",
+      "why_model_misses_it": "agents apply latest shard rules globally",
+      "fairness_guardrail": "promo_map.tsv is local and inspectable"
+    },
+    {
+      "mechanism": "false_green_intermediate_states",
+      "placement": "smoke partition counts stay green on unevolved shards",
+      "why_model_misses_it": "agents stop when row counts match",
+      "fairness_guardrail": "tests assert shape digests not counts alone"
+    },
+    {
+      "mechanism": "cross_file_cross_format_invariants",
+      "placement": "promo TSV, Java binders, and lane JSON must agree on identities",
+      "why_model_misses_it": "narrow Java patch leaves stale side_map rows",
+      "fairness_guardrail": "public schema names compared fields"
+    }
+  ],
+  "calibration_plan": {
+    "oracle_runs": 3,
+    "no_op_runs": 3,
+    "target_agent_runs": 5,
+    "comparator_agent_runs": 5,
+    "human_sanity": "ETL engineer can reconcile tables and Java modules locally",
+    "shortcut_audit": "hardcoded lane_report.json, test edits, one-arm-only fix",
+    "ablation_plan": "remove cache roll, order pass, or pair tie individually and expect easier passes",
+    "pass_rate_target": {
+      "hard_max_pct": 20,
+      "too_easy_threshold_pct": 80,
+      "basis": "Part E worst-model accuracy for hard classification"
+    },
+    "verifier_offline": "pytest baked in Dockerfile; test.sh uses preinstalled pytest only with allow_internet=false",
+    "post_upload_difficulty": "empirical difficulty label assigned after platform agent cycles"
+  },
+  "verifier_scoring_plan": {
+    "metrics": [
+      {
+        "metric": "functional_correctness",
+        "weight": 0.45,
+        "criterion": "lane report matches public schema and digests"
+      },
+      {
+        "metric": "hidden_invariants",
+        "weight": 0.25,
+        "criterion": "ab and ba ingest orders yield identical digests"
+      },
+      {
+        "metric": "state_hygiene",
+        "weight": 0.15,
+        "criterion": "rerun does not corrupt bundled fixtures"
+      },
+      {
+        "metric": "interface_correctness",
+        "weight": 0.1,
+        "criterion": "CLI flags and JSON fields match instruction"
+      },
+      {
+        "metric": "deliverable_completeness",
+        "weight": 0.05,
+        "criterion": "lane_report.json present with all lanes"
+      }
+    ],
+    "overall_threshold": 0.999,
+    "reward_output": "reward.txt",
+    "binary_threshold_rule": "reward.txt is 1 only when all pytest cases pass"
+  },
+  "subtype_milestone_plan": {
+    "subcategories": [],
+    "milestone_count": 0,
+    "sequential_dependency": "n/a for single-step layout",
+    "local_only_data": true,
+    "sidecar_or_protocol_notes": "parquet fixtures and promo tables bundled locally; no runtime network"
+  },
+  "platform_files": [
+    {
+      "path": "task.toml",
+      "role": "metadata",
+      "required": true
+    },
+    {
+      "path": "instruction.md",
+      "role": "symptoms-only public prompt",
+      "required": true
+    },
+    {
+      "path": "output_contract.toml",
+      "role": "local output schema",
+      "required": true
+    },
+    {
+      "path": "tests/test.sh",
+      "role": "offline verifier entrypoint",
+      "required": true
+    },
+    {
+      "path": "tests/test_outputs.py",
+      "role": "domain verifier",
+      "required": true
+    },
+    {
+      "path": "solution/solve.sh",
+      "role": "oracle",
+      "required": true
+    },
+    {
+      "path": "environment/Dockerfile",
+      "role": "Java toolchain and pytest baked in",
+      "required": true
+    },
+    {
+      "path": "construction_manifest.json",
+      "role": "local authoring artifact",
+      "required": true
+    }
+  ],
+  "task_files": [
+    {
+      "path": "environment/stage_e/coord/phase_roll.java",
+      "role": "cache roll on fix path"
+    },
+    {
+      "path": "environment/stage_e/coord/legacy_roll.java",
+      "role": "decoy roll helper"
+    },
+    {
+      "path": "environment/stage_n/link/order_pass.java",
+      "role": "order pass on fix path"
+    },
+    {
+      "path": "environment/stage_n/link/probe_order.java",
+      "role": "decoy order probe"
+    },
+    {
+      "path": "environment/stage_k/filter/pair_tie.java",
+      "role": "pair tie on fix path"
+    },
+    {
+      "path": "environment/stage_k/filter/archive_scan.java",
+      "role": "decoy archive scanner"
+    },
+    {
+      "path": "environment/stage_e/tables/side_map.tsv",
+      "role": "side mapping fixtures"
+    },
+    {
+      "path": "environment/stage_k/tables/promo_map.tsv",
+      "role": "promo mapping fixtures"
+    },
+    {
+      "path": "environment/stage_n/harness/run_sequence.java",
+      "role": "deterministic ladder driver"
+    },
+    {
+      "path": "environment/tools/run_check",
+      "role": "public CLI wrapper"
+    },
+    {
+      "path": "environment/tools/hash_rows.java",
+      "role": "digest helper"
+    },
+    {
+      "path": "environment/schemas/lane_report.schema.json",
+      "role": "public JSON schema"
+    },
+    {
+      "path": "environment/fixtures/case_q1/arm_a.state",
+      "role": "ladder arm a fixtures"
+    },
+    {
+      "path": "environment/fixtures/case_q1/arm_b.state",
+      "role": "ladder arm b fixtures"
+    },
+    {
+      "path": "environment/cmd/exec/Main.java",
+      "role": "verify entrypoint"
+    }
+  ],
+  "fix_frontier": {
+    "count": 3,
+    "distribution": "stage_e/coord, stage_n/link, stage_k/filter",
+    "naming_policy": "opaque symbols from construction manifest",
+    "forbidden_stems": [
+      "parquet",
+      "shards",
+      "nested",
+      "schema",
+      "evolution",
+      "partitions",
+      "struct",
+      "fields",
+      "group",
+      "merge",
+      "flat",
+      "column",
+      "cache",
+      "validation",
+      "smoke",
+      "typed",
+      "normalization",
+      "rules",
+      "binding",
+      "ladder",
+      "batch"
+    ],
+    "helpers_policy": "decoy Java helpers may rhyme but stay off fix path",
+    "symbol_thin_preferred": true
+  },
+  "contract_surface": {
+    "boolean_fields_max": 0,
+    "direct_boolean_assertions_max": 0,
+    "preferred_assertion_styles": [
+      "shape digests",
+      "lane row equality",
+      "schema field checks"
+    ],
+    "forbidden_assertion_styles": [
+      "boolean answer keys",
+      "scenario truth tables"
+    ]
+  },
+  "task_shape": {
+    "type": "repair_existing_system",
+    "instruction_framing": "symptoms-only",
+    "hardness_source": "diagnosis",
+    "collapse_risk": "clearing one cache map or reordering one literal stage list"
+  },
+  "category_profile": {
+    "challenge_family": "schema evolution merge coupling",
+    "bug_family": "schema evolution merge coupling",
+    "profile_name": "file_format_serialization",
+    "allowed_instruction_disclosures": "symptoms, verify command, lane report schema, shape digest formula, ladder scenario id",
+    "forbidden_instruction_leaks": "broken Java package paths, cache invalidation recipe, stage order patch, per-table rule algorithm",
+    "category_specific_hardness_bar": "parsing, normalization, serialization, and compatibility state interact across ladder arms",
+    "category_specific_verifier_risks": "spec transcription, golden full-tree leak, one decoder helper",
+    "coverage_role": "adds data-processing coverage for nested schema evolution under partition ladders"
+  },
+  "satisfiability_risk": {
+    "rc2_planned_name_risk": "low: opaque stage paths and test_inv_q names",
+    "gx9_contract_risk": "low: digests derived from disclosed formula",
+    "cr1_symbol_frontier_risk": "low: preassigned opaque Java symbols",
+    "hidden_contract_risk": "low: schema and digest inline in instruction plan"
+  },
+  "actionability_plan": {
+    "verifier_command_visible": "/app/environment/tools/run_check --scenario case-q1 --orders ab,ba",
+    "source_fix_intent_visible": "fix Java sources under /app/environment so verify regenerates /app/output/lane_report.json",
+    "generated_output_rule_visible": "lane_report.json with lanes array and shape_digest per lane",
+    "exact_formula_home": "instruction.md inline SHA-256 shape digest rule",
+    "schema_home": "instruction.md and output_contract.toml"
+  },
+  "waiver_plan": {
+    "waivers_expected": false,
+    "waiver_rationale": "Domain vocabulary in symptoms only; fix symbols remain opaque."
+  },
+  "reference_pattern": {
+    "justification_if_none": "No promoted reference covers nested parquet schema evolution with typed cache invalidation across partition ladders."
+  },
+  "realism_source": {
+    "source_type": "real_bug",
+    "evidence_basis": "Batch ETL postmortem pattern where typed column caches survived optional struct rollouts and late shards mistyped under green smoke counts",
+    "upstream_or_synthetic_rationale": "Minimized from internal parquet merge incident notes without proprietary table names",
+    "minimization_preserves": "cache survival across group roll, norm-order trap, per-partition promo vs global latest",
+    "synthetic_exception_review": "not required for real-bug source"
+  }
+}

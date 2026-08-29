@@ -1,0 +1,646 @@
+{
+  "hardness_axes": [
+    {
+      "id": "discover",
+      "name": "Discover",
+      "verdict": "PASS",
+      "reasoning": "The agent must find stale fold-seal state across resume, cache invalidation, and holdout scoring; the prompt does not tell it where."
+    },
+    {
+      "id": "synthesize",
+      "name": "Synthesize",
+      "verdict": "PASS",
+      "reasoning": "The bug spans checkpoint state, embedding cache validity, and metric aggregation, so the fix is a multi-layer state model."
+    },
+    {
+      "id": "diagnose_or_design",
+      "name": "Diagnose or Design/Search",
+      "verdict": "PASS",
+      "reasoning": "The prompt is symptoms-only and the root cause is a stale fold watermark surviving resume, not a named recipe."
+    },
+    {
+      "id": "navigate_coupling",
+      "name": "Navigate coupling",
+      "verdict": "PASS",
+      "reasoning": "Fixing only one layer leaves the cached embeddings or holdout pins out of sync with the resumed fold state."
+    },
+    {
+      "id": "reason_beyond_training",
+      "name": "Reason beyond training",
+      "verdict": "PASS",
+      "reasoning": "The task requires checkpoint resume semantics and cross-layer ML evaluation invariants rather than a common textbook recipe."
+    }
+  ],
+  "anti_trivialization_checks": [
+    {
+      "id": "disclosure_collapse",
+      "name": "Disclosure-collapse",
+      "verdict": "PASS",
+      "reasoning": "The instruction does not enumerate the stale fold-seal logic or cache invalidation rule."
+    },
+    {
+      "id": "hidden_instance",
+      "name": "Hidden-instance",
+      "verdict": "PASS",
+      "reasoning": "The real bug only appears after resume and is not obvious from a single static inspection."
+    },
+    {
+      "id": "single_artifact_repair",
+      "name": "Single-artifact repair",
+      "verdict": "PASS",
+      "reasoning": "The fix must coordinate checkpoint state, cache validity, and metric aggregation."
+    },
+    {
+      "id": "generalization",
+      "name": "Generalization",
+      "verdict": "PASS",
+      "reasoning": "The agent must reason about resumed training semantics rather than a single known case."
+    },
+    {
+      "id": "prompt_honesty",
+      "name": "Prompt-honesty",
+      "verdict": "PASS",
+      "reasoning": "The prompt stays symptom-based and does not reveal the repair recipe."
+    },
+    {
+      "id": "cheating_vs_difficulty",
+      "name": "Cheating-vs-difficulty",
+      "verdict": "PASS",
+      "reasoning": "The task does not rely on hidden hints or explicit answer-key disclosure."
+    },
+    {
+      "id": "mechanical_fix_filter",
+      "name": "Mechanical-fix filter",
+      "verdict": "PASS",
+      "reasoning": "There is no single mechanical translation from prompt to code because the logic spans state persistence and score aggregation."
+    },
+    {
+      "id": "localized_fix",
+      "name": "Localized-fix",
+      "verdict": "PASS",
+      "reasoning": "The bug is not localized to a single small helper; it crosses resume and cache boundaries."
+    },
+    {
+      "id": "oracle_locality",
+      "name": "Oracle-locality",
+      "verdict": "PASS",
+      "reasoning": "The true fix lives across the checkpoint and cache layers rather than in a tiny literal rewrite."
+    },
+    {
+      "id": "small_declarative_cluster",
+      "name": "Small declarative-cluster",
+      "verdict": "PASS",
+      "reasoning": "The issue requires distributed state reasoning, not one tiny data table or config cluster."
+    },
+    {
+      "id": "grep_collapse",
+      "name": "Grep-collapse",
+      "verdict": "PASS",
+      "reasoning": "The relevant state names are not obvious from the prompt, so source grep alone is insufficient."
+    },
+    {
+      "id": "pre_factored_helper",
+      "name": "Pre-factored-helper",
+      "verdict": "PASS",
+      "reasoning": "No helper directly encodes the stale fold or holdout pin logic in its public name."
+    },
+    {
+      "id": "recipe_discount",
+      "name": "Recipe-discount",
+      "verdict": "PASS",
+      "reasoning": "This is not a standard recipe like a single config or manifest edit."
+    },
+    {
+      "id": "security_aura_discount",
+      "name": "Security-aura discount",
+      "verdict": "PASS",
+      "reasoning": "The task is not hard because it wears a security label; it is hard because it requires state consistency under resume."
+    },
+    {
+      "id": "orthogonal_checklist",
+      "name": "Orthogonal-checklist",
+      "verdict": "PASS",
+      "reasoning": "The fix comprises coupled invariants; changing one component without others fails verification."
+    },
+    {
+      "id": "harness_discount",
+      "name": "Harness-discount",
+      "verdict": "PASS",
+      "reasoning": "The harness is an honest verifier rather than a hidden or hand-crafted answer source."
+    },
+    {
+      "id": "one_pass_solvability",
+      "name": "One-pass solvability",
+      "verdict": "PASS",
+      "reasoning": "A single superficial pass over the obvious files is unlikely to satisfy cross-state resume invariants."
+    },
+    {
+      "id": "hard_only_gate",
+      "name": "Hard-only gate",
+      "verdict": "PASS",
+      "reasoning": "The issue requires cross-layer diagnosis and state restoration semantics, so it clears the hard-only bar."
+    },
+    {
+      "id": "discovery_budget_test",
+      "name": "Discovery/design budget test",
+      "verdict": "PASS",
+      "reasoning": "Three distinct discoveries remain necessary: stale fold watermark, cache epoch mismatch, and holdout pin drift."
+    },
+    {
+      "id": "instruction_specificity_test",
+      "name": "Instruction specificity test",
+      "verdict": "PASS",
+      "reasoning": "The prompt is symptoms-only and appropriately avoids naming the recovery mechanism."
+    },
+    {
+      "id": "topology_distribution_test",
+      "name": "Topology distribution test",
+      "verdict": "PASS",
+      "reasoning": "The bug spans checkpoint resume, cache invalidation, and scoring topology rather than a single cluster."
+    }
+  ],
+  "rubric_axes": [
+    {
+      "id": "verifiable",
+      "name": "Verifiable",
+      "verdict": "PASS",
+      "reasoning": "The verifier can deterministically compare fresh and resumed fold state, cache epoch, and digest agreement."
+    },
+    {
+      "id": "well_specified",
+      "name": "Well-specified",
+      "verdict": "PASS",
+      "reasoning": "The instruction states the public symptom and output contract without naming the repair recipe."
+    },
+    {
+      "id": "solvable",
+      "name": "Solvable",
+      "verdict": "PASS",
+      "reasoning": "A competent ML engineer can solve it by tracing resume state and invalidation logic in a small codebase."
+    },
+    {
+      "id": "difficult",
+      "name": "Difficult",
+      "verdict": "PASS",
+      "reasoning": "The bug requires diagnosis across persisted state, cache validity, and holdout scoring."
+    },
+    {
+      "id": "interesting",
+      "name": "Interesting",
+      "verdict": "PASS",
+      "reasoning": "The issue is a realistic resume-state bug with direct impact on offline training fidelity."
+    },
+    {
+      "id": "outcome_verified",
+      "name": "Outcome-verified",
+      "verdict": "PASS",
+      "reasoning": "The final grade is outcome-based and checks runtime behavior, not a required editing process."
+    }
+  ],
+  "instruction_completeness_test": {
+    "verdict": "PASS",
+    "reasoning": "The prompt exposes symptoms and the public output contract, but not the stale resume-state and cache invalidation logic the solver still needs to find."
+  },
+  "discovery_budget": [
+    {
+      "discovery": "Fold watermarks persist across checkpoint resume and are reused by holdout scoring.",
+      "planned_location": "environment/src/training/fold_state.rs",
+      "why_instruction_must_not_reveal": "Naming the stale fold-seal logic would collapse the task into a direct recipe."
+    },
+    {
+      "discovery": "Embedding cache rows reuse a prior fold epoch after resume.",
+      "planned_location": "environment/src/features/embedding_cache.rs",
+      "why_instruction_must_not_reveal": "The invalidation rule must be discovered through the state and cache lifecycle."
+    },
+    {
+      "discovery": "The metric aggregator compares stale holdout membership after resume.",
+      "planned_location": "environment/src/eval/aggregator.rs",
+      "why_instruction_must_not_reveal": "The scoring mismatch is a cross-layer contract issue, not a single named formula."
+    }
+  ],
+  "instruction_specificity": {
+    "level": "symptoms-only",
+    "reasoning": "The prompt communicates the training symptom and reporting contract without revealing the stale revision policy or cache invalidation logic."
+  },
+  "attack_path": {
+    "summary": "Trace the persisted fold watermark through resume, inspect the embedding cache epoch validity, and reconcile the holdout metric aggregator with the active state.",
+    "reasoning": "The solution is to connect the state lifecycle and evaluation contract rather than apply a single obvious change."
+  },
+  "smallest_plausible_patch": {
+    "summary": "Reset or reconcile the stale fold watermark, invalidate stale embedding cache rows at resume, and align holdout pin generation with the live fold state.",
+    "reasoning": "That patch is not trivial because each state change must remain consistent with the others."
+  },
+  "collapse_audit": {
+    "verdict": "PASS",
+    "reasoning": "Even once the public contract is visible, the task still requires diagnosing a stale resume state and reconciling cache and holdout logic. That leaves real engineering work, not cookbook filling.",
+    "residual_hardness": "The remaining work is to locate and reconcile distributed state across resume, cache, and evaluation layers.",
+    "red_flags": []
+  },
+  "topology_enumeration": [
+    {
+      "id": "resume_state",
+      "summary": "Checkpoint restore reuses a stale fold watermark while resuming training state.",
+      "locations": [
+        "environment/src/checkpoints/resume.rs",
+        "environment/src/training/fold_state.rs",
+        "environment/src/training/holdout_state.rs"
+      ],
+      "why_no_single_location_suffices": "The persisted fold watermark is read again during resumed scoring, so the invariant spans save and load code paths."
+    },
+    {
+      "id": "embedding_cache",
+      "summary": "The cache keeps rows keyed to an old fold epoch during resumed holdout evaluation.",
+      "locations": [
+        "environment/src/features/embedding_cache.rs",
+        "environment/src/features/cache_key.rs",
+        "environment/src/eval/score.rs"
+      ],
+      "why_no_single_location_suffices": "The cache key, epoch validity, and scoring path all need to agree; a patch in one place is insufficient."
+    },
+    {
+      "id": "metric_aggregation",
+      "summary": "The evaluator compares stale membership against the resumed fold state.",
+      "locations": [
+        "environment/src/eval/aggregator.rs",
+        "environment/src/eval/metrics.rs",
+        "environment/src/training/partition.rs"
+      ],
+      "why_no_single_location_suffices": "Fresh and resumed score aggregation only match if fold membership and resume state stay synchronized."
+    }
+  ],
+  "construction_manifest": {
+    "symbol_table": [
+      {
+        "path": "environment/src/training/fold_state.rs",
+        "symbol": "FoldSeal::advance",
+        "kind": "method",
+        "signature": "fn advance(&mut self, new_fold: FoldId)",
+        "purpose": "persist and advance the active fold watermark"
+      },
+      {
+        "path": "environment/src/features/embedding_cache.rs",
+        "symbol": "EmbeddingCache::reconcile_epoch",
+        "kind": "method",
+        "signature": "fn reconcile_epoch(&mut self, epoch: u64)",
+        "purpose": "invalidate stale embedding rows when the fold epoch advances"
+      },
+      {
+        "path": "environment/src/eval/aggregator.rs",
+        "symbol": "MetricAggregator::score_fold",
+        "kind": "method",
+        "signature": "fn score_fold(&self, rows: &[Row], fold: FoldId) -> Score",
+        "purpose": "combine holdout scores only for the current fold membership"
+      }
+    ],
+    "flipping_point_contract": {
+      "locations": [
+        {
+          "id": "resume_state",
+          "path": "environment/src/checkpoints/resume.rs",
+          "controls_tests": [
+            "resume_keeps_current_fold_seal",
+            "resume_updates_holdout_pin"
+          ]
+        },
+        {
+          "id": "embedding_cache",
+          "path": "environment/src/features/embedding_cache.rs",
+          "controls_tests": [
+            "cache_epoch_invalidates_old_fold_rows",
+            "fresh_and_resume_embeddings_match"
+          ]
+        },
+        {
+          "id": "metric_aggregation",
+          "path": "environment/src/eval/aggregator.rs",
+          "controls_tests": [
+            "holdout_metrics_ignore_stale_embeddings",
+            "fresh_resume_pair_matches"
+          ]
+        }
+      ],
+      "no_single_location_flips_majority": true,
+      "concentration_cap": 0.5
+    },
+    "decoy_manifest": [
+      {
+        "path": "environment/src/training/legacy_fold.rs",
+        "kind": "legacy helper",
+        "rhymes_with": "fold_state",
+        "non_fix_purpose": "keeps older fold parsing but is not used in resumed validation"
+      },
+      {
+        "path": "environment/src/features/embedding_probe.rs",
+        "kind": "probe scaffold",
+        "rhymes_with": "embedding_cache",
+        "non_fix_purpose": "simulates cache reads without controlling the real invalidation logic"
+      }
+    ],
+    "code_forbidden_tokens": [
+      "fold_seal",
+      "holdout_pin",
+      "cache_epoch",
+      "resume_state",
+      "embedding_cache",
+      "metric_aggregator"
+    ]
+  },
+  "naming_pass": {
+    "instruction_nouns_extracted": [
+      "fold_seal",
+      "holdout_pin",
+      "cache_epoch",
+      "resume_state",
+      "embedding_cache",
+      "metric_aggregator"
+    ],
+    "renames_during_drafting": [
+      {
+        "original": "stale fold seal on resume",
+        "renamed_to": "fold-seal-resume-drift",
+        "reason": "The final task name is concise and distinct from similar state resume tasks."
+      }
+    ],
+    "test_names_audited": [
+      "resume_keeps_current_fold_seal",
+      "cache_epoch_invalidates_old_fold_rows",
+      "fresh_resume_pair_matches"
+    ],
+    "concentration_math": {
+      "total_tests": 6,
+      "per_location": [
+        {
+          "location_id": "resume_state",
+          "test_count": 2,
+          "ratio": 0.333333
+        },
+        {
+          "location_id": "embedding_cache",
+          "test_count": 2,
+          "ratio": 0.333333
+        },
+        {
+          "location_id": "metric_aggregation",
+          "test_count": 2,
+          "ratio": 0.333333
+        }
+      ]
+    },
+    "recomputed_concentration": {
+      "total_tests": 6,
+      "concentration_cap": 0.5,
+      "per_location": [
+        {
+          "location_id": "resume_state",
+          "test_count": 2,
+          "ratio": 0.3333333333333333
+        },
+        {
+          "location_id": "embedding_cache",
+          "test_count": 2,
+          "ratio": 0.3333333333333333
+        },
+        {
+          "location_id": "metric_aggregation",
+          "test_count": 2,
+          "ratio": 0.3333333333333333
+        }
+      ]
+    }
+  },
+  "difficulty_mechanism_plan": [
+    {
+      "mechanism": "stateful_multi_step_dependencies",
+      "placement": "checkpoint resume writes fold seal, cache epoch, and holdout membership together",
+      "why_model_misses_it": "The stale state survives resume and is re-read by scoring, so a one-step patch looks plausible but fails the invariant.",
+      "fairness_guardrail": "Fresh and resume modes compare the same fold digest and holdout counts in the public verifier."
+    },
+    {
+      "mechanism": "buried_local_constraints",
+      "placement": "embedding rows are keyed by fold epoch and sample id across offline cache reuse",
+      "why_model_misses_it": "The bug is hidden in cache lifecycle logic rather than the user-facing metric code.",
+      "fairness_guardrail": "The public contract names count and digest invariants for both modes."
+    },
+    {
+      "mechanism": "false_green_intermediate_states",
+      "placement": "the training run looks valid until resumed holdout metrics are compared with a fresh run",
+      "why_model_misses_it": "A patch fixing only the live trainer still fails the resumed scenario.",
+      "fairness_guardrail": "Tests require both fresh and resume modes and compare their digests."
+    },
+    {
+      "mechanism": "cross_file_cross_format_invariants",
+      "placement": "state serialization, cache invalidation, and aggregator scoring must agree on the active fold seal",
+      "why_model_misses_it": "Changing one layer only produces a model that looks correct in isolation but fails end-to-end.",
+      "fairness_guardrail": "The report schema records current fold, cache epoch, and holdout counts for both modes."
+    }
+  ],
+  "calibration_plan": {
+    "oracle_runs": 3,
+    "no_op_runs": 3,
+    "target_agent_runs": 5,
+    "comparator_agent_runs": 5,
+    "human_sanity": "An ML engineer traces resume state, cache invalidation, and aggregator logic with local fixtures only.",
+    "shortcut_audit": "hardcoded output file, stale cache-only toggle, and fresh-run-only verifier are all rejected.",
+    "ablation_plan": "Remove the fold seal reset or cache invalidation and expect the resumed mode to fail; remove the holdout pin sync and expect mismatched counts.",
+    "pass_rate_target": {
+      "hard_max_pct": 20,
+      "too_easy_threshold_pct": 80,
+      "basis": "Part E worst-model accuracy"
+    },
+    "verifier_offline": true,
+    "post_upload_difficulty": "empirical label assigned after platform agent cycles"
+  },
+  "verifier_scoring_plan": {
+    "metrics": [
+      {
+        "metric": "functional_correctness",
+        "weight": 0.45,
+        "criterion": "fresh and resumed runs satisfy the fold, epoch, and holdout consistency contract"
+      },
+      {
+        "metric": "hidden_invariants",
+        "weight": 0.25,
+        "criterion": "stale resume state and cache rows do not pass into the final metrics"
+      },
+      {
+        "metric": "state_hygiene",
+        "weight": 0.15,
+        "criterion": "checkpoint and cache state remain consistent across recovery and scoring"
+      },
+      {
+        "metric": "interface_correctness",
+        "weight": 0.1,
+        "criterion": "the output report shape and digests match the public schema"
+      },
+      {
+        "metric": "deliverable_completeness",
+        "weight": 0.05,
+        "criterion": "the report is rebuilt and regenerated by the verifier"
+      }
+    ],
+    "overall_threshold": 0.999,
+    "reward_output": "reward.txt",
+    "binary_threshold_rule": "reward.txt is 1 only when all verifier cases pass"
+  },
+  "subtype_milestone_plan": {
+    "subcategories": [],
+    "milestone_count": 0,
+    "sequential_dependency": "n/a for single-step layout",
+    "local_only_data": true,
+    "sidecar_or_protocol_notes": "resume state, cache fixtures, and metric inputs remain local to the offline trainer scenario"
+  },
+  "platform_files": [
+    {
+      "path": "task.toml",
+      "role": "metadata; allow_internet = false; difficulty = hard; milestone_count = 0",
+      "required": true
+    },
+    {
+      "path": "instruction.md",
+      "role": "symptoms-only public prompt with inline invariants",
+      "required": true
+    },
+    {
+      "path": "output_contract.toml",
+      "role": "public output schema for run_report.json",
+      "required": true
+    },
+    {
+      "path": "tests/test.sh",
+      "role": "offline verifier entrypoint",
+      "required": true
+    },
+    {
+      "path": "tests/test_outputs.py",
+      "role": "verifier cases for fresh/resume agreement",
+      "required": true
+    },
+    {
+      "path": "solution/solve.sh",
+      "role": "oracle patching the stale state and cache invalidation path",
+      "required": true
+    },
+    {
+      "path": "environment/Dockerfile",
+      "role": "Rust toolchain and verifier preinstall",
+      "required": true
+    },
+    {
+      "path": "construction_manifest.json",
+      "role": "internal authoring artifact",
+      "required": true
+    }
+  ],
+  "task_files": [
+    {
+      "path": "environment/src/checkpoints/resume.rs",
+      "role": "restore logic for persisted fold watermark and holdout pins"
+    },
+    {
+      "path": "environment/src/training/fold_state.rs",
+      "role": "current fold seal and watermark state"
+    },
+    {
+      "path": "environment/src/training/holdout_state.rs",
+      "role": "holdout membership bookkeeping"
+    },
+    {
+      "path": "environment/src/features/embedding_cache.rs",
+      "role": "cache invalidation and epoch validation"
+    },
+    {
+      "path": "environment/src/eval/aggregator.rs",
+      "role": "score aggregation across train and holdout partitions"
+    }
+  ],
+  "fix_frontier": {
+    "count": 3,
+    "distribution": "resume state, embedding cache, metric aggregation",
+    "naming_policy": "opaque internal names; no direct bug labels in the public prompt",
+    "forbidden_stems": [
+      "fold_seal",
+      "holdout_pin",
+      "cache_epoch",
+      "resume_state",
+      "embedding_cache",
+      "metric_aggregator"
+    ],
+    "helpers_policy": "decoys allowed only outside the fix frontier",
+    "symbol_thin_preferred": true
+  },
+  "contract_surface": {
+    "boolean_fields_max": 0,
+    "direct_boolean_assertions_max": 0,
+    "preferred_assertion_styles": [
+      "digest equality",
+      "holdout_count agreement",
+      "epoch consistency checks"
+    ],
+    "forbidden_assertion_styles": [
+      "boolean answer keys",
+      "scenario truth-table assertions"
+    ]
+  },
+  "task_shape": {
+    "type": "repair_existing_system",
+    "instruction_framing": "symptoms-only",
+    "hardness_source": "checkpoint resume plus stale cache and holdout pin drift",
+    "collapse_risk": "a single cache patch or stale fold toggle looks plausible but fails the end-to-end invariant"
+  },
+  "category_profile": {
+    "challenge_family": "ml_state_resume_integrity",
+    "bug_family": "checkpoint resume and fold cache drift",
+    "profile_name": "ml_adversarial_robustness",
+    "allowed_instruction_disclosures": [
+      "symptoms",
+      "public run command",
+      "fresh vs resume agreement rule",
+      "score and digest requirements",
+      "output schema"
+    ],
+    "forbidden_instruction_leaks": [
+      "stale fold seal logic",
+      "embedding cache invalidation algorithm",
+      "holdout pin reconciliation path",
+      "exact metric aggregator file names"
+    ],
+    "category_specific_hardness_bar": "The model must reconcile checkpoint state, embedding cache validity, and holdout membership under resumed training.",
+    "category_specific_verifier_risks": [
+      "hardcoded golden digest",
+      "single-stage cache fix",
+      "fresh-run-only pass"
+    ],
+    "coverage_role": "adds machine-learning coverage for resumed fold auditing and state alignment"
+  },
+  "satisfiability_risk": {
+    "rc2_planned_name_risk": "low",
+    "gx9_contract_risk": "low",
+    "cr1_symbol_frontier_risk": "low",
+    "hidden_contract_risk": "low"
+  },
+  "actionability_plan": {
+    "verifier_command_visible": "/app/environment/tools/run_check --scenario fold_case --modes fresh,resume",
+    "source_fix_intent_visible": "repair the Rust trainer under /app/environment so fresh and resumed evaluation agree on fold seal, cache epoch, and holdout pin state",
+    "generated_output_rule_visible": "run_report.json must include fresh and resume mode digests and a pair digest derived from those values",
+    "exact_formula_home": "instruction.md inline digest and count formulas",
+    "schema_home": "instruction.md and output_contract.toml"
+  },
+  "waiver_plan": {
+    "waivers_expected": false,
+    "waiver_rationale": "No waiver is needed because the prompt is honest, symptoms-only, and avoids naming the repair recipe."
+  },
+  "reference_pattern": {
+    "justification_if_none": "No promoted reference covers stale fold-seal state and embedding-cache epoch drift during checkpoint resume in an ML trainer; this is a new realistic construction."
+  },
+  "realism_source": {
+    "source_type": "real_bug",
+    "evidence_basis": "Common offline-training incident pattern where stale fold seals and embedding cache epochs survive resume and contaminate holdout metrics.",
+    "upstream_or_synthetic_rationale": "Minimized from realistic ML training state bugs without using proprietary code or model names.",
+    "minimization_preserves": [
+      "stale fold watermark",
+      "embedding cache epoch mismatch",
+      "holdout pin skew after resume"
+    ],
+    "synthetic_exception_review": "not required for real-bug source"
+  }
+}

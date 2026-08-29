@@ -1,0 +1,732 @@
+{
+  "hardness_axes": [
+    {
+      "id": "discover",
+      "name": "Discover",
+      "verdict": "PASS",
+      "reasoning": "Discover: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "synthesize",
+      "name": "Synthesize",
+      "verdict": "PASS",
+      "reasoning": "Synthesize: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "diagnose_or_design",
+      "name": "Diagnose or Design/Search",
+      "verdict": "PASS",
+      "reasoning": "Diagnose or Design/Search: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "navigate_coupling",
+      "name": "Navigate coupling",
+      "verdict": "PASS",
+      "reasoning": "Navigate coupling: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "reason_beyond_training",
+      "name": "Reason beyond training",
+      "verdict": "PASS",
+      "reasoning": "Reason beyond training: MVCC visibility constrained-build stays hard after disclosure."
+    }
+  ],
+  "anti_trivialization_checks": [
+    {
+      "id": "disclosure_collapse",
+      "name": "Disclosure-collapse",
+      "verdict": "PASS",
+      "reasoning": "Disclosure-collapse: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "hidden_instance",
+      "name": "Hidden-instance",
+      "verdict": "PASS",
+      "reasoning": "Hidden-instance: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "single_artifact_repair",
+      "name": "Single-artifact repair",
+      "verdict": "PASS",
+      "reasoning": "Single-artifact repair: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "generalization",
+      "name": "Generalization",
+      "verdict": "PASS",
+      "reasoning": "Generalization: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "prompt_honesty",
+      "name": "Prompt-honesty",
+      "verdict": "PASS",
+      "reasoning": "Prompt-honesty: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "cheating_vs_difficulty",
+      "name": "Cheating-vs-difficulty",
+      "verdict": "PASS",
+      "reasoning": "Cheating-vs-difficulty: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "mechanical_fix_filter",
+      "name": "Mechanical-fix filter",
+      "verdict": "PASS",
+      "reasoning": "Mechanical-fix filter: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "localized_fix",
+      "name": "Localized-fix",
+      "verdict": "PASS",
+      "reasoning": "Localized-fix: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "oracle_locality",
+      "name": "Oracle-locality",
+      "verdict": "PASS",
+      "reasoning": "Oracle-locality: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "small_declarative_cluster",
+      "name": "Small declarative-cluster",
+      "verdict": "PASS",
+      "reasoning": "Small declarative-cluster: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "grep_collapse",
+      "name": "Grep-collapse",
+      "verdict": "PASS",
+      "reasoning": "Grep-collapse: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "pre_factored_helper",
+      "name": "Pre-factored-helper",
+      "verdict": "PASS",
+      "reasoning": "Pre-factored-helper: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "recipe_discount",
+      "name": "Recipe-discount",
+      "verdict": "PASS",
+      "reasoning": "Recipe-discount: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "security_aura_discount",
+      "name": "Security-aura discount",
+      "verdict": "PASS",
+      "reasoning": "Security-aura discount: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "orthogonal_checklist",
+      "name": "Orthogonal-checklist",
+      "verdict": "PASS",
+      "reasoning": "Orthogonal-checklist: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "harness_discount",
+      "name": "Harness-discount",
+      "verdict": "PASS",
+      "reasoning": "Harness-discount: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "one_pass_solvability",
+      "name": "One-pass solvability",
+      "verdict": "PASS",
+      "reasoning": "One-pass solvability: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "hard_only_gate",
+      "name": "Hard-only gate",
+      "verdict": "PASS",
+      "reasoning": "Hard-only gate: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "discovery_budget_test",
+      "name": "Discovery/design budget test",
+      "verdict": "PASS",
+      "reasoning": "Discovery/design budget test: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "instruction_specificity_test",
+      "name": "Instruction specificity test",
+      "verdict": "PASS",
+      "reasoning": "Instruction specificity test: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "topology_distribution_test",
+      "name": "Topology distribution test",
+      "verdict": "PASS",
+      "reasoning": "Topology distribution test: MVCC visibility constrained-build stays hard after disclosure."
+    }
+  ],
+  "rubric_axes": [
+    {
+      "id": "verifiable",
+      "name": "Verifiable",
+      "verdict": "PASS",
+      "reasoning": "Verifiable: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "well_specified",
+      "name": "Well-specified",
+      "verdict": "PASS",
+      "reasoning": "Well-specified: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "solvable",
+      "name": "Solvable",
+      "verdict": "PASS",
+      "reasoning": "Solvable: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "difficult",
+      "name": "Difficult",
+      "verdict": "PASS",
+      "reasoning": "Difficult: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "interesting",
+      "name": "Interesting",
+      "verdict": "PASS",
+      "reasoning": "Interesting: MVCC visibility constrained-build stays hard after disclosure."
+    },
+    {
+      "id": "outcome_verified",
+      "name": "Outcome-verified",
+      "verdict": "PASS",
+      "reasoning": "Outcome-verified: MVCC visibility constrained-build stays hard after disclosure."
+    }
+  ],
+  "instruction_completeness_test": {
+    "verdict": "PASS",
+    "reasoning": "Instruction is constraint-complete on visibility rules and digests but does not prescribe the Ruby design across seal, watermark, and view modules."
+  },
+  "discovery_budget": [
+    {
+      "discovery": "Open view must pin the active watermark id before any sealed-but-unapplied rows may enter the visible set.",
+      "planned_location": "environment/stage_v/filter/pair_tie.rb and environment/stage_w/tables/side_map.tsv",
+      "why_instruction_must_not_reveal": "Naming pin-before-apply as a single call site collapses design search to one obvious guard."
+    },
+    {
+      "discovery": "Overlapping barriers resolve by documented rank in late_map, not wall-clock open time.",
+      "planned_location": "environment/stage_b/link/order_pass.rb and environment/stage_b/tables/late_map.tsv",
+      "why_instruction_must_not_reveal": "Disclosing rank-table lookup points directly at order_pass."
+    },
+    {
+      "discovery": "Resume must rehydrate sealed-unapplied rows from journal body, not last byte offset tip alone.",
+      "planned_location": "environment/stage_w/coord/phase_roll.rb and environment/fixtures/case_q1/arm_a.state",
+      "why_instruction_must_not_reveal": "Stating tip-vs-body rehydrate removes journal design burden."
+    },
+    {
+      "discovery": "Seal publication and view digest must bind the same watermark id across the ab/ba overlap ladder.",
+      "planned_location": "environment/stage_w/coord/phase_roll.rb and environment/tools/hash_rows.rb",
+      "why_instruction_must_not_reveal": "Revealing the bind site as a one-function cheat skips multi-surface synthesis."
+    }
+  ],
+  "instruction_specificity": {
+    "level": "constraint-complete",
+    "reasoning": "Public visibility rules, digest formulas, and overlap cases are fully stated; implementation strategy across modules remains open."
+  },
+  "attack_path": {
+    "summary": "Agent must design seal, watermark, and view modules to satisfy disclosed visibility under overlap and resume ladders.",
+    "reasoning": "Single-writer paths pass easily; overlapping barriers and resume expose incomplete designs."
+  },
+  "smallest_plausible_patch": {
+    "summary": "Credible build coordinates phase_roll, order_pass, and pair_tie across three Ruby roots.",
+    "reasoning": "View-only or seal-only modules leave early visibility or lost sealed rows on resume."
+  },
+  "collapse_audit": {
+    "verdict": "PASS",
+    "reasoning": "After rule disclosure, residual work is design search across three coordinating surfaces under overlap/resume.",
+    "residual_hardness": "Solver must invent pin-before-apply, rank-based overlap, and body rehydrate without a one-function visibility cheat.",
+    "red_flags": []
+  },
+  "topology_enumeration": [
+    {
+      "id": "topology_seal_mark_view",
+      "summary": "Seal publish, watermark advance, and view open must agree on visible rows.",
+      "locations": [
+        "environment/stage_w/coord/phase_roll.rb",
+        "environment/stage_b/link/order_pass.rb",
+        "environment/stage_v/filter/pair_tie.rb"
+      ],
+      "why_no_single_location_suffices": "Seal-only designs publish early; watermark-only designs lose sealed rows; view-only filters leave seal still early."
+    },
+    {
+      "id": "topology_tables_fixtures",
+      "summary": "side_map, late_map, and arm fixtures must stabilize digests across overlap orders.",
+      "locations": [
+        "environment/stage_w/tables/side_map.tsv",
+        "environment/stage_b/tables/late_map.tsv",
+        "environment/fixtures/case_q1/arm_a.state"
+      ],
+      "why_no_single_location_suffices": "Table edits without Ruby logic leave harness ignoring ranks; fixture-only changes do not implement rules."
+    },
+    {
+      "id": "topology_cli_harness",
+      "summary": "Verify CLI, harness, and digest helper must exercise overlap and resume ladders.",
+      "locations": [
+        "environment/tools/run_check",
+        "environment/stage_b/harness/run_sequence.rb",
+        "environment/tools/hash_rows.rb"
+      ],
+      "why_no_single_location_suffices": "CLI-only changes cannot implement authorities; harness alone cannot pin watermarks."
+    }
+  ],
+  "construction_manifest": {
+    "symbol_table": [
+      {
+        "path": "environment/stage_w/coord/phase_roll.rb",
+        "symbol": "reconcile_b",
+        "kind": "function",
+        "signature": "def reconcile_b(row, mark_id)",
+        "purpose": "Publishes sealed rows bound to mark_id."
+      },
+      {
+        "path": "environment/stage_b/link/order_pass.rb",
+        "symbol": "apply_step_c",
+        "kind": "function",
+        "signature": "def apply_step_c(open_ids, ranks)",
+        "purpose": "Selects active mark under overlap ranks."
+      },
+      {
+        "path": "environment/stage_v/filter/pair_tie.rb",
+        "symbol": "commit_phase_d",
+        "kind": "function",
+        "signature": "def commit_phase_d(view, mark_id, pending)",
+        "purpose": "Builds visible set pinned to mark_id."
+      }
+    ],
+    "flipping_point_contract": {
+      "locations": [
+        {
+          "id": "A",
+          "path": "environment/stage_w/coord/phase_roll.rb",
+          "controls_tests": [
+            "test_inv_q01",
+            "test_inv_q04",
+            "test_inv_q06"
+          ]
+        },
+        {
+          "id": "B",
+          "path": "environment/stage_b/link/order_pass.rb",
+          "controls_tests": [
+            "test_inv_q03",
+            "test_inv_q05"
+          ]
+        },
+        {
+          "id": "C",
+          "path": "environment/stage_v/filter/pair_tie.rb",
+          "controls_tests": [
+            "test_inv_q02",
+            "test_inv_q07",
+            "test_inv_q08"
+          ]
+        }
+      ],
+      "no_single_location_flips_majority": true,
+      "concentration_cap": 0.5
+    },
+    "decoy_manifest": [
+      {
+        "path": "environment/stage_w/coord/legacy_roll.rb",
+        "kind": "helper",
+        "rhymes_with": "reconcile_b",
+        "non_fix_purpose": "Deprecated publish that ignores mark binding."
+      },
+      {
+        "path": "environment/stage_b/link/probe_order.rb",
+        "kind": "helper",
+        "rhymes_with": "apply_step_c",
+        "non_fix_purpose": "Read-only overlap inspector for diagnostics."
+      },
+      {
+        "path": "environment/stage_v/filter/archive_scan.rb",
+        "kind": "helper",
+        "rhymes_with": "commit_phase_d",
+        "non_fix_purpose": "Scans archived views without pin logic."
+      }
+    ],
+    "code_forbidden_tokens": [
+      "snapshot",
+      "reads",
+      "write",
+      "intent",
+      "journal",
+      "readers",
+      "commits",
+      "barrier",
+      "resumes",
+      "intents",
+      "sealed",
+      "applied",
+      "writers",
+      "visibility",
+      "seal",
+      "watermark",
+      "reader",
+      "store",
+      "overlap",
+      "resume"
+    ]
+  },
+  "naming_pass": {
+    "instruction_nouns_extracted": [
+      "snapshot",
+      "reads",
+      "write",
+      "intent",
+      "journal",
+      "readers",
+      "commits",
+      "barrier",
+      "resumes",
+      "intents",
+      "sealed",
+      "applied",
+      "writers",
+      "visibility",
+      "seal",
+      "watermark",
+      "reader",
+      "store",
+      "overlap",
+      "resume"
+    ],
+    "renames_during_drafting": [
+      {
+        "original": "seal_intent",
+        "renamed_to": "reconcile_b",
+        "reason": "Overlapped seal and intent instruction nouns."
+      },
+      {
+        "original": "advance_barrier_watermark",
+        "renamed_to": "apply_step_c",
+        "reason": "Overlapped barrier and watermark nouns."
+      },
+      {
+        "original": "snapshot_visible_set",
+        "renamed_to": "commit_phase_d",
+        "reason": "Overlapped snapshot and visibility nouns."
+      }
+    ],
+    "test_names_audited": [
+      "test_inv_q01",
+      "test_inv_q02",
+      "test_inv_q03",
+      "test_inv_q04",
+      "test_inv_q05",
+      "test_inv_q06",
+      "test_inv_q07",
+      "test_inv_q08"
+    ],
+    "concentration_math": {
+      "total_tests": 8,
+      "per_location": [
+        {
+          "location_id": "A",
+          "test_count": 3,
+          "ratio": 0.375
+        },
+        {
+          "location_id": "B",
+          "test_count": 2,
+          "ratio": 0.25
+        },
+        {
+          "location_id": "C",
+          "test_count": 3,
+          "ratio": 0.375
+        }
+      ]
+    },
+    "recomputed_concentration": {
+      "total_tests": 8,
+      "concentration_cap": 0.5,
+      "per_location": [
+        {
+          "location_id": "A",
+          "test_count": 3,
+          "ratio": 0.375
+        },
+        {
+          "location_id": "B",
+          "test_count": 2,
+          "ratio": 0.25
+        },
+        {
+          "location_id": "C",
+          "test_count": 3,
+          "ratio": 0.375
+        }
+      ]
+    }
+  },
+  "difficulty_mechanism_plan": [
+    {
+      "mechanism": "stateful_multi_step_dependencies",
+      "placement": "view open must pin watermark before sealed rows apply",
+      "why_model_misses_it": "models apply sealed rows as soon as seal completes",
+      "fairness_guardrail": "visibility rules state pin-before-apply outcome without naming modules"
+    },
+    {
+      "mechanism": "buried_local_constraints",
+      "placement": "overlapping barrier ranks live in late_map.tsv",
+      "why_model_misses_it": "agents break ties by wall clock",
+      "fairness_guardrail": "late_map.tsv is local; precedence rule disclosed"
+    },
+    {
+      "mechanism": "false_green_intermediate_states",
+      "placement": "single-writer paths pass while overlap ladder digests flip",
+      "why_model_misses_it": "agents stop after single-writer unit checks",
+      "fairness_guardrail": "tests require ab/ba overlap lanes"
+    },
+    {
+      "mechanism": "cross_file_cross_format_invariants",
+      "placement": "journal rows, mark tables, and view JSON must bind one mark id",
+      "why_model_misses_it": "narrow view filter leaves seal publishing early",
+      "fairness_guardrail": "public schema names compared fields"
+    }
+  ],
+  "calibration_plan": {
+    "oracle_runs": 3,
+    "no_op_runs": 3,
+    "target_agent_runs": 5,
+    "comparator_agent_runs": 5,
+    "human_sanity": "systems engineer designs three modules against local fixtures",
+    "shortcut_audit": "hardcoded view_report.json, wall-clock overlap, tip-only resume, one-function visibility cheat",
+    "ablation_plan": "remove pin, rank, or rehydrate layer and expect easier passes",
+    "pass_rate_target": {
+      "hard_max_pct": 20,
+      "too_easy_threshold_pct": 80,
+      "basis": "Part E worst-model accuracy for hard classification"
+    },
+    "verifier_offline": "pytest baked in Dockerfile; test.sh uses preinstalled pytest only with allow_internet=false",
+    "post_upload_difficulty": "empirical difficulty label assigned after platform agent cycles"
+  },
+  "verifier_scoring_plan": {
+    "metrics": [
+      {
+        "metric": "functional_correctness",
+        "weight": 0.45,
+        "criterion": "view report matches public schema and digests"
+      },
+      {
+        "metric": "hidden_invariants",
+        "weight": 0.25,
+        "criterion": "ab/ba overlap digests agree; resume keeps sealed rows"
+      },
+      {
+        "metric": "state_hygiene",
+        "weight": 0.15,
+        "criterion": "rerun does not corrupt bundled fixtures"
+      },
+      {
+        "metric": "interface_correctness",
+        "weight": 0.1,
+        "criterion": "CLI flags and JSON fields match instruction"
+      },
+      {
+        "metric": "deliverable_completeness",
+        "weight": 0.05,
+        "criterion": "view_report.json present with all lanes"
+      }
+    ],
+    "overall_threshold": 0.999,
+    "reward_output": "reward.txt",
+    "binary_threshold_rule": "reward.txt is 1 only when all pytest cases pass"
+  },
+  "subtype_milestone_plan": {
+    "subcategories": [],
+    "milestone_count": 0,
+    "sequential_dependency": "n/a for single-step layout",
+    "local_only_data": true,
+    "sidecar_or_protocol_notes": "overlap and resume fixtures bundled locally; no runtime network"
+  },
+  "platform_files": [
+    {
+      "path": "task.toml",
+      "role": "metadata",
+      "required": true
+    },
+    {
+      "path": "instruction.md",
+      "role": "constraint-complete public design brief",
+      "required": true
+    },
+    {
+      "path": "output_contract.toml",
+      "role": "local output schema",
+      "required": true
+    },
+    {
+      "path": "tests/test.sh",
+      "role": "offline verifier entrypoint",
+      "required": true
+    },
+    {
+      "path": "tests/test_outputs.py",
+      "role": "domain verifier",
+      "required": true
+    },
+    {
+      "path": "solution/solve.sh",
+      "role": "oracle",
+      "required": true
+    },
+    {
+      "path": "environment/Dockerfile",
+      "role": "ruby toolchain and pytest baked in",
+      "required": true
+    },
+    {
+      "path": "construction_manifest.json",
+      "role": "local authoring artifact",
+      "required": true
+    }
+  ],
+  "task_files": [
+    {
+      "path": "environment/stage_w/coord/phase_roll.rb",
+      "role": "seal publish on fix path"
+    },
+    {
+      "path": "environment/stage_w/coord/legacy_roll.rb",
+      "role": "decoy publish helper"
+    },
+    {
+      "path": "environment/stage_b/link/order_pass.rb",
+      "role": "overlap rank select on fix path"
+    },
+    {
+      "path": "environment/stage_b/link/probe_order.rb",
+      "role": "decoy overlap probe"
+    },
+    {
+      "path": "environment/stage_v/filter/pair_tie.rb",
+      "role": "view pin on fix path"
+    },
+    {
+      "path": "environment/stage_v/filter/archive_scan.rb",
+      "role": "decoy archive scanner"
+    },
+    {
+      "path": "environment/stage_w/tables/side_map.tsv",
+      "role": "mark mapping fixtures"
+    },
+    {
+      "path": "environment/stage_b/tables/late_map.tsv",
+      "role": "overlap rank fixtures"
+    },
+    {
+      "path": "environment/stage_b/harness/run_sequence.rb",
+      "role": "overlap and resume driver"
+    },
+    {
+      "path": "environment/tools/run_check",
+      "role": "public CLI wrapper"
+    },
+    {
+      "path": "environment/tools/hash_rows.rb",
+      "role": "digest helper"
+    },
+    {
+      "path": "environment/contracts/view_report.json",
+      "role": "public JSON contract"
+    },
+    {
+      "path": "environment/fixtures/case_q1/arm_a.state",
+      "role": "overlap ladder fixtures"
+    },
+    {
+      "path": "environment/cmd/exec/main.rb",
+      "role": "verify entrypoint"
+    }
+  ],
+  "fix_frontier": {
+    "count": 3,
+    "distribution": "stage_w/coord, stage_b/link, stage_v/filter",
+    "naming_policy": "opaque symbols from construction manifest",
+    "forbidden_stems": [
+      "snapshot",
+      "reads",
+      "write",
+      "intent",
+      "journal",
+      "readers",
+      "commits",
+      "barrier",
+      "resumes",
+      "intents",
+      "sealed",
+      "applied",
+      "writers",
+      "visibility",
+      "seal",
+      "watermark",
+      "reader",
+      "store",
+      "overlap",
+      "resume"
+    ],
+    "helpers_policy": "decoy Ruby helpers may rhyme but stay off fix path",
+    "symbol_thin_preferred": true
+  },
+  "contract_surface": {
+    "boolean_fields_max": 0,
+    "direct_boolean_assertions_max": 0,
+    "preferred_assertion_styles": [
+      "view digests",
+      "visible-id set equality",
+      "schema field checks"
+    ],
+    "forbidden_assertion_styles": [
+      "boolean answer keys",
+      "scenario truth tables"
+    ]
+  },
+  "task_shape": {
+    "type": "constrained_build",
+    "instruction_framing": "constraint-complete",
+    "hardness_source": "design search",
+    "collapse_risk": "one-function visibility filter or wall-clock barrier pick"
+  },
+  "category_profile": {
+    "challenge_family": "mvcc visibility barrier design",
+    "profile_name": "concurrency_ordering",
+    "allowed_instruction_disclosures": "visibility rules, overlap cases, resume requirements, verify command, view report schema, digest formulas",
+    "forbidden_instruction_leaks": "exact module layout, pin-before-apply call recipe, rank lookup algorithm location, tip-vs-body patch site",
+    "category_specific_hardness_bar": "at least two schedulers/queues plus persistence or cancellation-like resume state must coordinate",
+    "category_specific_verifier_risks": "flaky sleeps, single-trace assertions, serialization shortcuts",
+    "coverage_role": "adds software-engineering constrained-build coverage for MVCC visibility under overlap"
+  },
+  "satisfiability_risk": {
+    "rc2_planned_name_risk": "low: opaque stage paths and test_inv_q names",
+    "gx9_contract_risk": "low: digests derived from disclosed formula",
+    "cr1_symbol_frontier_risk": "low: preassigned opaque Ruby symbols",
+    "hidden_contract_risk": "low: visibility rules and digests inline"
+  },
+  "actionability_plan": {
+    "verifier_command_visible": "/app/environment/tools/run_check --scenario case-q1 --orders ab,ba --resume 1",
+    "source_fix_intent_visible": "implement Ruby sources under /app/environment so verify regenerates /app/output/view_report.json",
+    "generated_output_rule_visible": "view_report.json with visible_ids and view_digest per lane",
+    "exact_formula_home": "instruction.md inline SHA-256 view digest and overlap precedence rule",
+    "schema_home": "instruction.md and output_contract.toml"
+  },
+  "waiver_plan": {
+    "waivers_expected": false,
+    "waiver_rationale": "Domain vocabulary in instruction only; fix symbols remain opaque."
+  },
+  "reference_pattern": {
+    "justification_if_none": "No promoted reference covers Ruby MVCC intent seal with overlapping barrier watermarks and resume."
+  },
+  "realism_source": {
+    "source_type": "real_system",
+    "evidence_basis": "MVCC store design pattern requiring sealed write intents behind barrier watermarks for snapshot isolation",
+    "upstream_or_synthetic_rationale": "Minimized from realistic internal KV visibility workflows without proprietary schema names",
+    "minimization_preserves": "pin-before-apply, rank-based overlap, sealed-unapplied resume",
+    "synthetic_exception_review": "not required for real-system source"
+  }
+}

@@ -1,0 +1,4 @@
+row_id	mark_id	state	clock
+n11	k3	live	100
+n22	k7	live	50
+n33	k9	live	200

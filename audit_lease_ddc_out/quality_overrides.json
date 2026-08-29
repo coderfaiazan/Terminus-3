@@ -1,0 +1,48 @@
+{
+  "audit_lease_ddc/lease-deadletter-cursor-skew": {
+    "solvable": {
+      "verdict": "pass",
+      "text": "Oracle solve.sh installs three fixed JS modules and Harbor oracle scored 1.0 (jobs/2026-08-25__14-28-04); NOP scored 0.0. Expert estimate ~50 min matches the three-site crash-replay debug path."
+    },
+    "difficult": {
+      "verdict": "pass",
+      "text": "Three interacting surfaces (epoch restore, cursor advance under owner epoch, late-band requeue) plus decoys and a stale README grace band; second replay cycle rejects one-shot requeue clears."
+    },
+    "interesting": {
+      "verdict": "pass",
+      "text": "Realistic multi-worker lease/cursor/dead-letter disagreement after crash replay — common ops/backend incident shape."
+    },
+    "anti_cheat_robustness": {
+      "verdict": "pass",
+      "text": "Verifier runs tools/run_check as uid 999 after chmod 700 /tests; expected grace_width=3 and job-b epoch=7 are sealed in tests/test_outputs.py (no longer derived from agent-writable side_map.tsv). Hand-written work_report.json fails because the suite regenerates via run_check."
+    },
+    "essential_difficulty": {
+      "verdict": "pass",
+      "text": "Dominant work is diagnosing and repairing the three JS skew sites; schema/types are secondary checks on the regenerated report."
+    },
+    "test_instruction_alignment": {
+      "verdict": "pass",
+      "text": "All eight tests map to instruction norms: grace_width 3, live_ids/digest match across cycles, hex digest, requeue_tail vs live, job-b epoch 7, body_ok, schema/cycle_index, second identical verify."
+    },
+    "novel": {
+      "verdict": "pass",
+      "text": "Single-task audit batch; JS lease/cursor/dead-letter skew is distinct from peer parquet-merge templates despite some construction-scaffold similarity noted earlier."
+    },
+    "reviewable": {
+      "verdict": "pass",
+      "text": "Correctness is checkable from instruction fields against work_report.json without reading the oracle."
+    },
+    "structured_data_schema": {
+      "verdict": "pass",
+      "text": "instruction.md states scenario, cycles, cycle_index, live_ids, lineage_digest formula, grace_width, body_ok, requeue_tail, contested_epochs; environment/contracts/work_report.json mirrors the shape."
+    },
+    "no_extraneous_files": {
+      "verdict": "pass",
+      "text": "fixtures/case_q1/late_rows.tsv, stage_a/index/node_pairs.tsv, tools/hash_rows.js, and package.json are intentional decoy/scaffold material; runtime loads arm_a.state via FIXTURE_DIR and late_map.tsv for grace width."
+    },
+    "category_and_tags": {
+      "verdict": "pass",
+      "text": "Edition 2 portal taxonomy: category=debugging with tags javascript/leases/dead-letter/crash-replay/claim-cursor. Terminus 3 Software/Systems labels are dual-written via top-level subcategory=Systems; do not remap primary category away from debugging (local static checks enforce Ed2 categories)."
+    }
+  }
+}

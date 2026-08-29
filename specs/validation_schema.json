@@ -1,0 +1,563 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "hardness_axes",
+    "anti_trivialization_checks",
+    "rubric_axes",
+    "instruction_completeness_test",
+    "discovery_budget",
+    "instruction_specificity",
+    "attack_path",
+    "smallest_plausible_patch",
+    "collapse_audit",
+    "topology_enumeration",
+    "construction_manifest",
+    "naming_pass",
+    "platform_files",
+    "task_files",
+    "fix_frontier",
+    "contract_surface",
+    "task_shape",
+    "category_profile",
+    "satisfiability_risk",
+    "actionability_plan",
+    "waiver_plan",
+    "reference_pattern",
+    "realism_source",
+    "difficulty_mechanism_plan",
+    "calibration_plan",
+    "verifier_scoring_plan",
+    "subtype_milestone_plan"
+  ],
+  "properties": {
+    "hardness_axes": {
+      "$ref": "#/definitions/named_verdict_list"
+    },
+    "anti_trivialization_checks": {
+      "$ref": "#/definitions/named_verdict_list"
+    },
+    "rubric_axes": {
+      "$ref": "#/definitions/named_verdict_list"
+    },
+    "instruction_completeness_test": {
+      "$ref": "#/definitions/verdict_block"
+    },
+    "discovery_budget": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "$ref": "#/definitions/discovery_item"
+      }
+    },
+    "instruction_specificity": {
+      "type": "object",
+      "required": [
+        "level",
+        "reasoning"
+      ],
+      "properties": {
+        "level": {
+          "type": "string"
+        },
+        "reasoning": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "attack_path": {
+      "$ref": "#/definitions/analysis_block"
+    },
+    "smallest_plausible_patch": {
+      "$ref": "#/definitions/analysis_block"
+    },
+    "collapse_audit": {
+      "type": "object",
+      "required": [
+        "verdict",
+        "reasoning",
+        "residual_hardness",
+        "red_flags"
+      ],
+      "properties": {
+        "verdict": {
+          "enum": [
+            "PASS",
+            "WARN",
+            "FAIL"
+          ]
+        },
+        "reasoning": {
+          "type": "string"
+        },
+        "residual_hardness": {
+          "type": "string"
+        },
+        "red_flags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "topology_enumeration": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "summary",
+          "locations",
+          "why_no_single_location_suffices"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "locations": {
+            "type": "array",
+            "minItems": 3,
+            "items": {
+              "type": "string"
+            }
+          },
+          "why_no_single_location_suffices": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "construction_manifest": {
+      "type": "object",
+      "required": [
+        "symbol_table",
+        "flipping_point_contract",
+        "decoy_manifest",
+        "code_forbidden_tokens"
+      ],
+      "properties": {
+        "symbol_table": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "$ref": "#/definitions/symbol_entry"
+          }
+        },
+        "flipping_point_contract": {
+          "$ref": "#/definitions/flipping_contract"
+        },
+        "decoy_manifest": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/definitions/decoy_entry"
+          }
+        },
+        "code_forbidden_tokens": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "naming_pass": {
+      "type": "object",
+      "required": [
+        "instruction_nouns_extracted",
+        "renames_during_drafting",
+        "test_names_audited",
+        "concentration_math"
+      ],
+      "properties": {
+        "instruction_nouns_extracted": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "renames_during_drafting": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "original",
+              "renamed_to",
+              "reason"
+            ],
+            "properties": {
+              "original": {
+                "type": "string"
+              },
+              "renamed_to": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "test_names_audited": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "string"
+          }
+        },
+        "concentration_math": {
+          "type": "object",
+          "required": [
+            "total_tests",
+            "per_location"
+          ],
+          "properties": {
+            "total_tests": {
+              "type": "integer"
+            },
+            "per_location": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "location_id",
+                  "test_count",
+                  "ratio"
+                ],
+                "properties": {
+                  "location_id": {
+                    "type": "string"
+                  },
+                  "test_count": {
+                    "type": "integer"
+                  },
+                  "ratio": {
+                    "type": "number"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "platform_files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "role"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "task_files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "role"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "fix_frontier": {
+      "type": "object"
+    },
+    "contract_surface": {
+      "type": "object"
+    },
+    "task_shape": {
+      "type": "object"
+    },
+    "category_profile": {
+      "type": "object"
+    },
+    "satisfiability_risk": {
+      "type": "object"
+    },
+    "actionability_plan": {
+      "type": "object"
+    },
+    "waiver_plan": {
+      "type": "object"
+    },
+    "reference_pattern": {
+      "type": "object"
+    },
+    "realism_source": {
+      "type": "object"
+    },
+    "difficulty_mechanism_plan": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "$ref": "#/definitions/mechanism_entry"
+      }
+    },
+    "calibration_plan": {
+      "type": "object"
+    },
+    "verifier_scoring_plan": {
+      "type": "object"
+    },
+    "subtype_milestone_plan": {
+      "type": "object"
+    },
+    "waivers": {
+      "type": "array"
+    }
+  },
+  "definitions": {
+    "named_verdict_list": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "verdict",
+          "reasoning"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "verdict": {
+            "enum": [
+              "PASS",
+              "WARN",
+              "FAIL"
+            ]
+          },
+          "reasoning": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "verdict_block": {
+      "type": "object",
+      "required": [
+        "verdict",
+        "reasoning"
+      ],
+      "properties": {
+        "verdict": {
+          "enum": [
+            "PASS",
+            "WARN",
+            "FAIL"
+          ]
+        },
+        "reasoning": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "analysis_block": {
+      "type": "object",
+      "required": [
+        "summary",
+        "reasoning"
+      ],
+      "properties": {
+        "summary": {
+          "type": "string"
+        },
+        "reasoning": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "discovery_item": {
+      "type": "object",
+      "required": [
+        "discovery",
+        "planned_location",
+        "why_instruction_must_not_reveal"
+      ],
+      "properties": {
+        "discovery": {
+          "type": "string"
+        },
+        "planned_location": {
+          "type": "string"
+        },
+        "why_instruction_must_not_reveal": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "symbol_entry": {
+      "type": "object",
+      "required": [
+        "path",
+        "symbol",
+        "kind",
+        "signature",
+        "purpose"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "symbol": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "signature": {
+          "type": "string"
+        },
+        "purpose": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "flipping_contract": {
+      "type": "object",
+      "required": [
+        "locations",
+        "no_single_location_flips_majority",
+        "concentration_cap"
+      ],
+      "properties": {
+        "locations": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "path",
+              "controls_tests"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "path": {
+                "type": "string"
+              },
+              "controls_tests": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "no_single_location_flips_majority": {
+          "type": "boolean"
+        },
+        "concentration_cap": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "decoy_entry": {
+      "type": "object",
+      "required": [
+        "path",
+        "kind",
+        "rhymes_with",
+        "non_fix_purpose"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "rhymes_with": {
+          "type": "string"
+        },
+        "non_fix_purpose": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "mechanism_entry": {
+      "type": "object",
+      "required": [
+        "mechanism",
+        "placement",
+        "why_model_misses_it",
+        "fairness_guardrail"
+      ],
+      "properties": {
+        "mechanism": {
+          "type": "string",
+          "not": {
+            "enum": [
+              "timing_latency_thresholds"
+            ]
+          }
+        },
+        "placement": {
+          "type": "string"
+        },
+        "why_model_misses_it": {
+          "type": "string"
+        },
+        "fairness_guardrail": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

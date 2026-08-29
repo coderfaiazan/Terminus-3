@@ -1,0 +1,733 @@
+{
+  "hardness_axes": [
+    {
+      "id": "discover",
+      "name": "Discover",
+      "verdict": "PASS",
+      "reasoning": "Discover: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "synthesize",
+      "name": "Synthesize",
+      "verdict": "PASS",
+      "reasoning": "Synthesize: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "diagnose_or_design",
+      "name": "Diagnose or Design/Search",
+      "verdict": "PASS",
+      "reasoning": "Diagnose or Design/Search: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "navigate_coupling",
+      "name": "Navigate coupling",
+      "verdict": "PASS",
+      "reasoning": "Navigate coupling: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "reason_beyond_training",
+      "name": "Reason beyond training",
+      "verdict": "PASS",
+      "reasoning": "Reason beyond training: Krylov resume seal/reduction coupling stays hard after disclosure."
+    }
+  ],
+  "anti_trivialization_checks": [
+    {
+      "id": "disclosure_collapse",
+      "name": "Disclosure-collapse",
+      "verdict": "PASS",
+      "reasoning": "Disclosure-collapse: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "hidden_instance",
+      "name": "Hidden-instance",
+      "verdict": "PASS",
+      "reasoning": "Hidden-instance: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "single_artifact_repair",
+      "name": "Single-artifact repair",
+      "verdict": "PASS",
+      "reasoning": "Single-artifact repair: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "generalization",
+      "name": "Generalization",
+      "verdict": "PASS",
+      "reasoning": "Generalization: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "prompt_honesty",
+      "name": "Prompt-honesty",
+      "verdict": "PASS",
+      "reasoning": "Prompt-honesty: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "cheating_vs_difficulty",
+      "name": "Cheating-vs-difficulty",
+      "verdict": "PASS",
+      "reasoning": "Cheating-vs-difficulty: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "mechanical_fix_filter",
+      "name": "Mechanical-fix filter",
+      "verdict": "PASS",
+      "reasoning": "Mechanical-fix filter: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "localized_fix",
+      "name": "Localized-fix",
+      "verdict": "PASS",
+      "reasoning": "Localized-fix: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "oracle_locality",
+      "name": "Oracle-locality",
+      "verdict": "PASS",
+      "reasoning": "Oracle-locality: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "small_declarative_cluster",
+      "name": "Small declarative-cluster",
+      "verdict": "PASS",
+      "reasoning": "Small declarative-cluster: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "grep_collapse",
+      "name": "Grep-collapse",
+      "verdict": "PASS",
+      "reasoning": "Grep-collapse: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "pre_factored_helper",
+      "name": "Pre-factored-helper",
+      "verdict": "PASS",
+      "reasoning": "Pre-factored-helper: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "recipe_discount",
+      "name": "Recipe-discount",
+      "verdict": "PASS",
+      "reasoning": "Recipe-discount: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "security_aura_discount",
+      "name": "Security-aura discount",
+      "verdict": "PASS",
+      "reasoning": "Security-aura discount: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "orthogonal_checklist",
+      "name": "Orthogonal-checklist",
+      "verdict": "PASS",
+      "reasoning": "Orthogonal-checklist: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "harness_discount",
+      "name": "Harness-discount",
+      "verdict": "PASS",
+      "reasoning": "Harness-discount: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "one_pass_solvability",
+      "name": "One-pass solvability",
+      "verdict": "PASS",
+      "reasoning": "One-pass solvability: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "hard_only_gate",
+      "name": "Hard-only gate",
+      "verdict": "PASS",
+      "reasoning": "Hard-only gate: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "discovery_budget_test",
+      "name": "Discovery/design budget test",
+      "verdict": "PASS",
+      "reasoning": "Discovery/design budget test: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "instruction_specificity_test",
+      "name": "Instruction specificity test",
+      "verdict": "PASS",
+      "reasoning": "Instruction specificity test: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "topology_distribution_test",
+      "name": "Topology distribution test",
+      "verdict": "PASS",
+      "reasoning": "Topology distribution test: Krylov resume seal/reduction coupling stays hard after disclosure."
+    }
+  ],
+  "rubric_axes": [
+    {
+      "id": "verifiable",
+      "name": "Verifiable",
+      "verdict": "PASS",
+      "reasoning": "Verifiable: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "well_specified",
+      "name": "Well-specified",
+      "verdict": "PASS",
+      "reasoning": "Well-specified: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "solvable",
+      "name": "Solvable",
+      "verdict": "PASS",
+      "reasoning": "Solvable: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "difficult",
+      "name": "Difficult",
+      "verdict": "PASS",
+      "reasoning": "Difficult: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "interesting",
+      "name": "Interesting",
+      "verdict": "PASS",
+      "reasoning": "Interesting: Krylov resume seal/reduction coupling stays hard after disclosure."
+    },
+    {
+      "id": "outcome_verified",
+      "name": "Outcome-verified",
+      "verdict": "PASS",
+      "reasoning": "Outcome-verified: Krylov resume seal/reduction coupling stays hard after disclosure."
+    }
+  ],
+  "instruction_completeness_test": {
+    "verdict": "PASS",
+    "reasoning": "Instruction states resume drift symptoms and numeric band/digest contract only; seal write, reduction walk, and dump load live in C sources."
+  },
+  "discovery_budget": [
+    {
+      "discovery": "Preconditioner store must rebind when stencil tag advances, not only when dump iteration index changes.",
+      "planned_location": "environment/stage_p/coord/phase_roll.c and environment/stage_p/tables/side_map.tsv",
+      "why_instruction_must_not_reveal": "Naming tag-advance invalidation collapses repair to one obvious store clear."
+    },
+    {
+      "discovery": "Reduction walk must use the documented column permutation from walk_map, not filesystem encounter order after resume.",
+      "planned_location": "environment/stage_r/link/order_pass.c and environment/stage_r/tables/walk_map.tsv",
+      "why_instruction_must_not_reveal": "Disclosing the walk source points directly at order_pass."
+    },
+    {
+      "discovery": "Dump loader must restore working vectors under the same seal tag the live path would have written at that iteration.",
+      "planned_location": "environment/stage_c/filter/pair_tie.c and environment/fixtures/case_q1/arm_a.state",
+      "why_instruction_must_not_reveal": "Stating seal-tag restore coupling removes diagnosis across writer and loader."
+    },
+    {
+      "discovery": "Fresh and resumed runs must agree within the disclosed abs residual band and share solution digests after rebuild.",
+      "planned_location": "environment/tools/run_check and environment/stage_r/harness/run_sequence.c",
+      "why_instruction_must_not_reveal": "Revealing rebuild requirement as a patch recipe skips multi-component synthesis."
+    }
+  ],
+  "instruction_specificity": {
+    "level": "symptoms-only",
+    "reasoning": "Public prose describes residual drift after resume without naming broken modules or patch strategy."
+  },
+  "attack_path": {
+    "summary": "Agent must align seal write, reduction walk, and dump load via the public verify command.",
+    "reasoning": "Each layer can look locally correct while fresh vs resumed digests diverge."
+  },
+  "smallest_plausible_patch": {
+    "summary": "Credible fix coordinates phase_roll, order_pass, and pair_tie across three C roots.",
+    "reasoning": "Seal-only or walk-only edits leave resume drift outside the numeric band."
+  },
+  "collapse_audit": {
+    "verdict": "PASS",
+    "reasoning": "After band and digest disclosure, residual work requires diagnosing seal/walk/loader coupling.",
+    "residual_hardness": "Solver must discover tag-advance invalidation, walk_map permutation, and dump seal restore from code and fixtures.",
+    "red_flags": []
+  },
+  "topology_enumeration": [
+    {
+      "id": "topology_seal_walk_load",
+      "summary": "Seal write, reduction walk, and dump load must agree before resumed solve matches fresh.",
+      "locations": [
+        "environment/stage_p/coord/phase_roll.c",
+        "environment/stage_r/link/order_pass.c",
+        "environment/stage_c/filter/pair_tie.c"
+      ],
+      "why_no_single_location_suffices": "Seal-only fixes leave walk drift; walk-only fixes leave stale store; load-only edits miss tag write."
+    },
+    {
+      "id": "topology_tables_fixtures",
+      "summary": "side_map, walk_map, and arm fixtures must produce one digest pair across fresh and resumed paths.",
+      "locations": [
+        "environment/stage_p/tables/side_map.tsv",
+        "environment/stage_r/tables/walk_map.tsv",
+        "environment/fixtures/case_q1/arm_a.state"
+      ],
+      "why_no_single_location_suffices": "Table edits without C logic leave pipeline reading stale store; fixture-only changes do not fix production path."
+    },
+    {
+      "id": "topology_cli_harness",
+      "summary": "Verify CLI, harness, and digest helper must expose fresh/resume agreement within band.",
+      "locations": [
+        "environment/tools/run_check",
+        "environment/stage_r/harness/run_sequence.c",
+        "environment/tools/hash_rows.c"
+      ],
+      "why_no_single_location_suffices": "CLI-only changes cannot fix C authorities; harness alone cannot rebind seal tags."
+    }
+  ],
+  "construction_manifest": {
+    "symbol_table": [
+      {
+        "path": "environment/stage_p/coord/phase_roll.c",
+        "symbol": "reconcile_b",
+        "kind": "function",
+        "signature": "int reconcile_b(uint64_t tag, void *store)",
+        "purpose": "Rebinds store entries when stencil tag advances."
+      },
+      {
+        "path": "environment/stage_r/link/order_pass.c",
+        "symbol": "apply_step_c",
+        "kind": "function",
+        "signature": "int apply_step_c(const uint32_t *perm, size_t n, double *acc)",
+        "purpose": "Applies documented column walk before reduction."
+      },
+      {
+        "path": "environment/stage_c/filter/pair_tie.c",
+        "symbol": "commit_phase_d",
+        "kind": "function",
+        "signature": "int commit_phase_d(const char *path, uint64_t tag)",
+        "purpose": "Loads dump under matching seal tag."
+      }
+    ],
+    "flipping_point_contract": {
+      "locations": [
+        {
+          "id": "A",
+          "path": "environment/stage_p/coord/phase_roll.c",
+          "controls_tests": [
+            "test_inv_q01",
+            "test_inv_q04",
+            "test_inv_q06"
+          ]
+        },
+        {
+          "id": "B",
+          "path": "environment/stage_r/link/order_pass.c",
+          "controls_tests": [
+            "test_inv_q03",
+            "test_inv_q05"
+          ]
+        },
+        {
+          "id": "C",
+          "path": "environment/stage_c/filter/pair_tie.c",
+          "controls_tests": [
+            "test_inv_q02",
+            "test_inv_q07",
+            "test_inv_q08"
+          ]
+        }
+      ],
+      "no_single_location_flips_majority": true,
+      "concentration_cap": 0.5
+    },
+    "decoy_manifest": [
+      {
+        "path": "environment/stage_p/coord/legacy_roll.c",
+        "kind": "helper",
+        "rhymes_with": "reconcile_b",
+        "non_fix_purpose": "Deprecated store clear that ignores tag advances."
+      },
+      {
+        "path": "environment/stage_r/link/probe_order.c",
+        "kind": "helper",
+        "rhymes_with": "apply_step_c",
+        "non_fix_purpose": "Read-only walk inspector for diagnostics."
+      },
+      {
+        "path": "environment/stage_c/filter/archive_scan.c",
+        "kind": "helper",
+        "rhymes_with": "commit_phase_d",
+        "non_fix_purpose": "Scans archived dumps without tag binding."
+      }
+    ],
+    "code_forbidden_tokens": [
+      "krylov",
+      "solver",
+      "restarts",
+      "residual",
+      "matrix",
+      "preconditioner",
+      "cache",
+      "stencil",
+      "seal",
+      "reduction",
+      "columns",
+      "resume",
+      "writer",
+      "policy",
+      "checkpoint",
+      "loader",
+      "band",
+      "iteration",
+      "dump",
+      "sparse"
+    ]
+  },
+  "naming_pass": {
+    "instruction_nouns_extracted": [
+      "krylov",
+      "solver",
+      "restarts",
+      "residual",
+      "matrix",
+      "preconditioner",
+      "cache",
+      "stencil",
+      "seal",
+      "reduction",
+      "columns",
+      "resume",
+      "writer",
+      "policy",
+      "checkpoint",
+      "loader",
+      "band",
+      "iteration",
+      "dump",
+      "sparse"
+    ],
+    "renames_during_drafting": [
+      {
+        "original": "write_stencil_seal",
+        "renamed_to": "reconcile_b",
+        "reason": "Overlapped stencil and seal instruction nouns."
+      },
+      {
+        "original": "reduce_column_order",
+        "renamed_to": "apply_step_c",
+        "reason": "Overlapped reduction and columns nouns."
+      },
+      {
+        "original": "load_checkpoint",
+        "renamed_to": "commit_phase_d",
+        "reason": "Overlapped checkpoint noun."
+      }
+    ],
+    "test_names_audited": [
+      "test_inv_q01",
+      "test_inv_q02",
+      "test_inv_q03",
+      "test_inv_q04",
+      "test_inv_q05",
+      "test_inv_q06",
+      "test_inv_q07",
+      "test_inv_q08"
+    ],
+    "concentration_math": {
+      "total_tests": 8,
+      "per_location": [
+        {
+          "location_id": "A",
+          "test_count": 3,
+          "ratio": 0.375
+        },
+        {
+          "location_id": "B",
+          "test_count": 2,
+          "ratio": 0.25
+        },
+        {
+          "location_id": "C",
+          "test_count": 3,
+          "ratio": 0.375
+        }
+      ]
+    },
+    "recomputed_concentration": {
+      "total_tests": 8,
+      "concentration_cap": 0.5,
+      "per_location": [
+        {
+          "location_id": "A",
+          "test_count": 3,
+          "ratio": 0.375
+        },
+        {
+          "location_id": "B",
+          "test_count": 2,
+          "ratio": 0.25
+        },
+        {
+          "location_id": "C",
+          "test_count": 3,
+          "ratio": 0.375
+        }
+      ]
+    }
+  },
+  "difficulty_mechanism_plan": [
+    {
+      "mechanism": "stateful_multi_step_dependencies",
+      "placement": "store must rebind when stencil tag advances before resume continues",
+      "why_model_misses_it": "models clear store on iteration index only",
+      "fairness_guardrail": "side_map.tsv shows tag advances locally"
+    },
+    {
+      "mechanism": "buried_local_constraints",
+      "placement": "column walk permutation lives in walk_map.tsv",
+      "why_model_misses_it": "agents reduce in filesystem encounter order after resume",
+      "fairness_guardrail": "walk_map.tsv is local and inspectable"
+    },
+    {
+      "mechanism": "false_green_intermediate_states",
+      "placement": "fresh run alone stays within band while resume drifts",
+      "why_model_misses_it": "agents stop when fresh residual looks fine",
+      "fairness_guardrail": "tests require fresh vs resume agreement"
+    },
+    {
+      "mechanism": "cross_file_cross_format_invariants",
+      "placement": "side_map TSV, C walk, and dump bytes must agree on tags",
+      "why_model_misses_it": "narrow C patch leaves stale walk_map rows",
+      "fairness_guardrail": "public report names compared fields"
+    }
+  ],
+  "calibration_plan": {
+    "oracle_runs": 3,
+    "no_op_runs": 3,
+    "target_agent_runs": 5,
+    "comparator_agent_runs": 5,
+    "human_sanity": "numeric engineer reconciles tables and C modules locally",
+    "shortcut_audit": "hardcoded run_report.json, test mutation, epsilon-only tweak, unrebuilt binary",
+    "ablation_plan": "remove seal write, walk pass, or dump load and expect easier passes",
+    "pass_rate_target": {
+      "hard_max_pct": 20,
+      "too_easy_threshold_pct": 80,
+      "basis": "Part E worst-model accuracy for hard classification"
+    },
+    "verifier_offline": "pytest baked in Dockerfile; test.sh uses preinstalled pytest only with allow_internet=false",
+    "post_upload_difficulty": "empirical difficulty label assigned after platform agent cycles"
+  },
+  "verifier_scoring_plan": {
+    "metrics": [
+      {
+        "metric": "functional_correctness",
+        "weight": 0.45,
+        "criterion": "run report matches public schema and band"
+      },
+      {
+        "metric": "hidden_invariants",
+        "weight": 0.25,
+        "criterion": "fresh and resume digests agree after rebuild"
+      },
+      {
+        "metric": "state_hygiene",
+        "weight": 0.15,
+        "criterion": "rerun does not corrupt bundled fixtures"
+      },
+      {
+        "metric": "interface_correctness",
+        "weight": 0.1,
+        "criterion": "CLI flags and JSON fields match instruction"
+      },
+      {
+        "metric": "deliverable_completeness",
+        "weight": 0.05,
+        "criterion": "run_report.json present with both modes"
+      }
+    ],
+    "overall_threshold": 0.999,
+    "reward_output": "reward.txt",
+    "binary_threshold_rule": "reward.txt is 1 only when all pytest cases pass"
+  },
+  "subtype_milestone_plan": {
+    "subcategories": [],
+    "milestone_count": 0,
+    "sequential_dependency": "n/a for single-step layout",
+    "local_only_data": true,
+    "sidecar_or_protocol_notes": "matrix and dump fixtures bundled locally; CPU-only; no runtime network"
+  },
+  "platform_files": [
+    {
+      "path": "task.toml",
+      "role": "metadata",
+      "required": true
+    },
+    {
+      "path": "instruction.md",
+      "role": "symptoms-only public prompt",
+      "required": true
+    },
+    {
+      "path": "output_contract.toml",
+      "role": "local output schema",
+      "required": true
+    },
+    {
+      "path": "tests/test.sh",
+      "role": "offline verifier entrypoint",
+      "required": true
+    },
+    {
+      "path": "tests/test_outputs.py",
+      "role": "domain verifier",
+      "required": true
+    },
+    {
+      "path": "solution/solve.sh",
+      "role": "oracle",
+      "required": true
+    },
+    {
+      "path": "environment/Dockerfile",
+      "role": "gcc toolchain and pytest baked in",
+      "required": true
+    },
+    {
+      "path": "construction_manifest.json",
+      "role": "local authoring artifact",
+      "required": true
+    }
+  ],
+  "task_files": [
+    {
+      "path": "environment/stage_p/coord/phase_roll.c",
+      "role": "seal write on fix path"
+    },
+    {
+      "path": "environment/stage_p/coord/legacy_roll.c",
+      "role": "decoy roll helper"
+    },
+    {
+      "path": "environment/stage_r/link/order_pass.c",
+      "role": "reduction walk on fix path"
+    },
+    {
+      "path": "environment/stage_r/link/probe_order.c",
+      "role": "decoy walk probe"
+    },
+    {
+      "path": "environment/stage_c/filter/pair_tie.c",
+      "role": "dump load on fix path"
+    },
+    {
+      "path": "environment/stage_c/filter/archive_scan.c",
+      "role": "decoy archive scanner"
+    },
+    {
+      "path": "environment/stage_p/tables/side_map.tsv",
+      "role": "tag mapping fixtures"
+    },
+    {
+      "path": "environment/stage_r/tables/walk_map.tsv",
+      "role": "column walk fixtures"
+    },
+    {
+      "path": "environment/stage_r/harness/run_sequence.c",
+      "role": "fresh vs resume driver"
+    },
+    {
+      "path": "environment/tools/run_check",
+      "role": "public CLI wrapper"
+    },
+    {
+      "path": "environment/tools/hash_rows.c",
+      "role": "digest helper"
+    },
+    {
+      "path": "environment/contracts/run_report.json",
+      "role": "public JSON contract"
+    },
+    {
+      "path": "environment/fixtures/case_q1/arm_a.state",
+      "role": "matrix and dump fixtures"
+    },
+    {
+      "path": "environment/cmd/exec/main.c",
+      "role": "verify entrypoint"
+    }
+  ],
+  "fix_frontier": {
+    "count": 3,
+    "distribution": "stage_p/coord, stage_r/link, stage_c/filter",
+    "naming_policy": "opaque symbols from construction manifest",
+    "forbidden_stems": [
+      "krylov",
+      "solver",
+      "restarts",
+      "residual",
+      "matrix",
+      "preconditioner",
+      "cache",
+      "stencil",
+      "seal",
+      "reduction",
+      "columns",
+      "resume",
+      "writer",
+      "policy",
+      "checkpoint",
+      "loader",
+      "band",
+      "iteration",
+      "dump",
+      "sparse"
+    ],
+    "helpers_policy": "decoy C helpers may rhyme but stay off fix path",
+    "symbol_thin_preferred": true
+  },
+  "contract_surface": {
+    "boolean_fields_max": 0,
+    "direct_boolean_assertions_max": 0,
+    "preferred_assertion_styles": [
+      "residual values",
+      "solution digests",
+      "band comparisons"
+    ],
+    "forbidden_assertion_styles": [
+      "boolean answer keys",
+      "scenario truth tables"
+    ]
+  },
+  "task_shape": {
+    "type": "repair_existing_system",
+    "instruction_framing": "symptoms-only",
+    "hardness_source": "diagnosis",
+    "collapse_risk": "tweaking one epsilon or clearing one store map"
+  },
+  "category_profile": {
+    "challenge_family": "iterative resume numeric coupling",
+    "bug_family": "iterative resume numeric coupling",
+    "profile_name": "floating_point_numeric_policy",
+    "allowed_instruction_disclosures": "symptoms, verify command, run report schema, abs residual band, digest formula, scenario id",
+    "forbidden_instruction_leaks": "broken C file paths, seal write recipe, walk permutation algorithm, dump load patch",
+    "category_specific_hardness_bar": "computation, caching, comparison, and policy precedence coordinate across fresh and resumed paths",
+    "category_specific_verifier_risks": "brittle tolerance, formula as patch recipe, one epsilon tweak",
+    "coverage_role": "adds scientific-computing coverage for Krylov resume under seal and reduction policy"
+  },
+  "satisfiability_risk": {
+    "rc2_planned_name_risk": "low: opaque stage paths and test_inv_q names",
+    "gx9_contract_risk": "low: digests and band derived from disclosed contract",
+    "cr1_symbol_frontier_risk": "low: preassigned opaque C symbols",
+    "hidden_contract_risk": "low: band and digests inline in instruction plan"
+  },
+  "actionability_plan": {
+    "verifier_command_visible": "/app/environment/tools/run_check --scenario case-q1 --modes fresh,resume",
+    "source_fix_intent_visible": "fix C sources under /app/environment so verify regenerates /app/output/run_report.json after rebuild",
+    "generated_output_rule_visible": "run_report.json with fresh and resume residual and solution digests",
+    "exact_formula_home": "instruction.md inline abs residual band 1e-9 and SHA-256 digest rule",
+    "schema_home": "instruction.md and output_contract.toml"
+  },
+  "waiver_plan": {
+    "waivers_expected": false,
+    "waiver_rationale": "Domain vocabulary in symptoms only; fix symbols remain opaque."
+  },
+  "reference_pattern": {
+    "justification_if_none": "No promoted reference covers sparse Krylov resume with preconditioner seal and reduction-order coupling."
+  },
+  "realism_source": {
+    "source_type": "real_bug",
+    "evidence_basis": "Numeric lab postmortem pattern where preconditioner caches survived stencil tag changes and reduction walked columns in dump-order after resume",
+    "upstream_or_synthetic_rationale": "Minimized from internal sparse solver incident notes without proprietary matrix names",
+    "minimization_preserves": "seal/store skew, reduction walk drift, dump load tag mismatch",
+    "synthetic_exception_review": "not required for real-bug source"
+  }
+}

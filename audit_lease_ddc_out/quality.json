@@ -1,0 +1,32 @@
+[
+{
+"tasker": "audit_lease_ddc",
+"task_id": "lease-deadletter-cursor-skew",
+"verdict": "BLOCK",
+"verdict_reason": "1 HIGH severity failure(s) \u2014 a High criterion must always pass",
+"flags": [
+{
+"code": "TOML-06",
+"sev": "HIGH",
+"msg": "difficulty = \"hard\" is a retired Terminus 2nd Edition tier",
+"hint": "Valid tiers: frontier, advanced, core, base. The measured value itself is re-measured after acceptance and is not a revision trigger \u2014 only the retired name is."
+},
+{
+"code": "TOML-07",
+"sev": "MEDIUM",
+"msg": "category \"debugging\" is not in the taxonomy",
+"hint": ""
+},
+{
+"code": "TOML-14",
+"sev": "MEDIUM",
+"msg": "task.toml sets key(s) removed from the Terminus 3 schema: allow_internet, codebase_size, number_of_milestones, junior_time_estimate_min, expert_time_estimate_min",
+"hint": "allow_internet was superseded by [environment].network_mode; the *_min time fields by expert_time_estimate_hours. Their presence means a Terminus 2 skeleton was reused \u2014 delete them and re-check the whole manifest against the current schema."
+}
+],
+"n_high": 1,
+"n_medium": 2,
+"n_low": 0,
+"rubric_present": false
+}
+]

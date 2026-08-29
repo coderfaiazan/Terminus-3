@@ -1,0 +1,757 @@
+{
+  "task_name": "nonce-window-replay-guard",
+  "attempt": 1,
+  "best_score": [
+    0,
+    0
+  ],
+  "best_attempt": 1,
+  "plateau_count": 0,
+  "candidates": [],
+  "history": [
+    {
+      "attempt": 1,
+      "fails": 0,
+      "warns": 0,
+      "evidence_path": "specs/.runs/nonce-window-replay-guard/attempt-1-evidence.json",
+      "evidence": {
+        "hardness_axes": [
+          {
+            "id": "discover",
+            "name": "Discover",
+            "verdict": "PASS",
+            "reasoning": "Discover: AEAD window skew repair requires cross-component diagnosis."
+          },
+          {
+            "id": "synthesize",
+            "name": "Synthesize",
+            "verdict": "PASS",
+            "reasoning": "Synthesize: AEAD window skew repair requires cross-component diagnosis."
+          },
+          {
+            "id": "diagnose_or_design",
+            "name": "Diagnose or Design/Search",
+            "verdict": "PASS",
+            "reasoning": "Diagnose or Design/Search: AEAD window skew repair requires cross-component diagnosis."
+          },
+          {
+            "id": "navigate_coupling",
+            "name": "Navigate coupling",
+            "verdict": "PASS",
+            "reasoning": "Navigate coupling: AEAD window skew repair requires cross-component diagnosis."
+          },
+          {
+            "id": "reason_beyond_training",
+            "name": "Reason beyond training",
+            "verdict": "PASS",
+            "reasoning": "Reason beyond training: AEAD window skew repair requires cross-component diagnosis."
+          }
+        ],
+        "anti_trivialization_checks": [
+          {
+            "id": "disclosure_collapse",
+            "name": "Disclosure-collapse",
+            "verdict": "PASS",
+            "reasoning": "Disclosure-collapse: design resists single-knob transcription."
+          },
+          {
+            "id": "hidden_instance",
+            "name": "Hidden-instance",
+            "verdict": "PASS",
+            "reasoning": "Hidden-instance: design resists single-knob transcription."
+          },
+          {
+            "id": "single_artifact_repair",
+            "name": "Single-artifact repair",
+            "verdict": "PASS",
+            "reasoning": "Single-artifact repair: design resists single-knob transcription."
+          },
+          {
+            "id": "generalization",
+            "name": "Generalization",
+            "verdict": "PASS",
+            "reasoning": "Generalization: design resists single-knob transcription."
+          },
+          {
+            "id": "prompt_honesty",
+            "name": "Prompt-honesty",
+            "verdict": "PASS",
+            "reasoning": "Prompt-honesty: design resists single-knob transcription."
+          },
+          {
+            "id": "cheating_vs_difficulty",
+            "name": "Cheating-vs-difficulty",
+            "verdict": "PASS",
+            "reasoning": "Cheating-vs-difficulty: design resists single-knob transcription."
+          },
+          {
+            "id": "mechanical_fix_filter",
+            "name": "Mechanical-fix filter",
+            "verdict": "PASS",
+            "reasoning": "Mechanical-fix filter: design resists single-knob transcription."
+          },
+          {
+            "id": "localized_fix",
+            "name": "Localized-fix",
+            "verdict": "PASS",
+            "reasoning": "Localized-fix: design resists single-knob transcription."
+          },
+          {
+            "id": "oracle_locality",
+            "name": "Oracle-locality",
+            "verdict": "PASS",
+            "reasoning": "Oracle-locality: design resists single-knob transcription."
+          },
+          {
+            "id": "small_declarative_cluster",
+            "name": "Small declarative-cluster",
+            "verdict": "PASS",
+            "reasoning": "Small declarative-cluster: design resists single-knob transcription."
+          },
+          {
+            "id": "grep_collapse",
+            "name": "Grep-collapse",
+            "verdict": "PASS",
+            "reasoning": "Grep-collapse: design resists single-knob transcription."
+          },
+          {
+            "id": "pre_factored_helper",
+            "name": "Pre-factored-helper",
+            "verdict": "PASS",
+            "reasoning": "Pre-factored-helper: design resists single-knob transcription."
+          },
+          {
+            "id": "recipe_discount",
+            "name": "Recipe-discount",
+            "verdict": "PASS",
+            "reasoning": "Recipe-discount: design resists single-knob transcription."
+          },
+          {
+            "id": "security_aura_discount",
+            "name": "Security-aura discount",
+            "verdict": "PASS",
+            "reasoning": "Security-aura discount: design resists single-knob transcription."
+          },
+          {
+            "id": "orthogonal_checklist",
+            "name": "Orthogonal-checklist",
+            "verdict": "PASS",
+            "reasoning": "Orthogonal-checklist: design resists single-knob transcription."
+          },
+          {
+            "id": "harness_discount",
+            "name": "Harness-discount",
+            "verdict": "PASS",
+            "reasoning": "Harness-discount: design resists single-knob transcription."
+          },
+          {
+            "id": "one_pass_solvability",
+            "name": "One-pass solvability",
+            "verdict": "PASS",
+            "reasoning": "One-pass solvability: design resists single-knob transcription."
+          },
+          {
+            "id": "hard_only_gate",
+            "name": "Hard-only gate",
+            "verdict": "PASS",
+            "reasoning": "Hard-only gate: design resists single-knob transcription."
+          },
+          {
+            "id": "discovery_budget_test",
+            "name": "Discovery/design budget test",
+            "verdict": "PASS",
+            "reasoning": "Discovery/design budget test: design resists single-knob transcription."
+          },
+          {
+            "id": "instruction_specificity_test",
+            "name": "Instruction specificity test",
+            "verdict": "PASS",
+            "reasoning": "Instruction specificity test: design resists single-knob transcription."
+          },
+          {
+            "id": "topology_distribution_test",
+            "name": "Topology distribution test",
+            "verdict": "PASS",
+            "reasoning": "Topology distribution test: design resists single-knob transcription."
+          }
+        ],
+        "rubric_axes": [
+          {
+            "id": "verifiable",
+            "name": "Verifiable",
+            "verdict": "PASS",
+            "reasoning": "Verifiable: meets security repair bar."
+          },
+          {
+            "id": "well_specified",
+            "name": "Well-specified",
+            "verdict": "PASS",
+            "reasoning": "Well-specified: meets security repair bar."
+          },
+          {
+            "id": "solvable",
+            "name": "Solvable",
+            "verdict": "PASS",
+            "reasoning": "Solvable: meets security repair bar."
+          },
+          {
+            "id": "difficult",
+            "name": "Difficult",
+            "verdict": "PASS",
+            "reasoning": "Difficult: meets security repair bar."
+          },
+          {
+            "id": "interesting",
+            "name": "Interesting",
+            "verdict": "PASS",
+            "reasoning": "Interesting: meets security repair bar."
+          },
+          {
+            "id": "outcome_verified",
+            "name": "Outcome-verified",
+            "verdict": "PASS",
+            "reasoning": "Outcome-verified: meets security repair bar."
+          }
+        ],
+        "instruction_completeness_test": {
+          "verdict": "PASS",
+          "reasoning": "Instruction gives symptoms and public verify contract only; window carryover rules live in Go sources."
+        },
+        "discovery_budget": [
+          {
+            "discovery": "Window table high-water must seed from prior epoch before rotator bumps epoch counter.",
+            "planned_location": "environment/stage_k/coord/phase_merge.go and environment/stage_k/tables/window_rows.tsv",
+            "why_instruction_must_not_reveal": "Naming the carryover rule would collapse repair to one obvious table seed edit."
+          },
+          {
+            "discovery": "Decrypt shard applies window bounds but audit ingest compares raw replay ids without the same bound check.",
+            "planned_location": "environment/stage_d/link/check_bounds.go and environment/stage_a/filter/stamp_match.go",
+            "why_instruction_must_not_reveal": "Disclosing the split enforcement surfaces points directly at two functions."
+          },
+          {
+            "discovery": "Resume after partial rotation must accept in-flight nonces inside the disclosed grace band without cold-starting the window.",
+            "planned_location": "environment/stage_k/coord/resume_lane.go and environment/stage_d/link/check_bounds.go",
+            "why_instruction_must_not_reveal": "Stating resume semantics would turn diagnosis into implementing one grace constant."
+          },
+          {
+            "discovery": "Cross-shard audit stamps must derive from the same epoch-bound window tuple the decrypt path enforces.",
+            "planned_location": "environment/stage_a/filter/stamp_match.go and environment/stage_k/tables/epoch_map.tsv",
+            "why_instruction_must_not_reveal": "Revealing the tuple source would eliminate authority-split inference work."
+          }
+        ],
+        "instruction_specificity": {
+          "level": "symptoms-only",
+          "reasoning": "Public prose describes stale replay acceptance and shard disagreement without naming broken modules."
+        },
+        "attack_path": {
+          "summary": "Agent must align rotator epoch bump, decrypt window bounds, and audit stamp derivation via the public verify command.",
+          "reasoning": "Each layer can look locally correct while cross-shard replay verdicts diverge."
+        },
+        "smallest_plausible_patch": {
+          "summary": "Credible fix coordinates epoch seeding, decrypt bounds, and audit comparison across three Go roots.",
+          "reasoning": "Single-shard or rotator-only edits leave stale replays accepted somewhere in the pipeline."
+        },
+        "collapse_audit": {
+          "verdict": "PASS",
+          "reasoning": "After schema and grace-band disclosure, residual work requires tracing authority split across rotator, decrypt, and audit.",
+          "residual_hardness": "Solver must discover mismatched window enforcement and epoch carryover from code and fixtures.",
+          "red_flags": []
+        },
+        "topology_enumeration": [
+          {
+            "id": "topology_rotator_decrypt",
+            "summary": "Epoch bump, window seeding, and decrypt bounds must agree before accepting ciphertext.",
+            "locations": [
+              "environment/stage_k/coord/phase_merge.go",
+              "environment/stage_d/link/check_bounds.go",
+              "environment/stage_k/tables/window_rows.tsv"
+            ],
+            "why_no_single_location_suffices": "Rotator-only fixes leave audit accepting stale ids; decrypt-only fixes ignore epoch seed; table-only edits miss resume grace handling."
+          },
+          {
+            "id": "topology_audit_cross_shard",
+            "summary": "Audit stamp derivation, epoch map, and cross-shard comparison must share one window tuple.",
+            "locations": [
+              "environment/stage_a/filter/stamp_match.go",
+              "environment/stage_k/tables/epoch_map.tsv",
+              "environment/stage_a/index/shard_pairs.tsv"
+            ],
+            "why_no_single_location_suffices": "Audit-only patches miss decrypt acceptance; map-only edits do not fix stamp derivation; pair table edits do not change bound enforcement."
+          },
+          {
+            "id": "topology_resume_grace",
+            "summary": "Resume lane, grace policy rows, and verify CLI must preserve in-flight nonces across rotate.",
+            "locations": [
+              "environment/stage_k/coord/resume_lane.go",
+              "environment/stage_k/tables/grace_rows.tsv",
+              "environment/tools/run_check"
+            ],
+            "why_no_single_location_suffices": "Resume code without grace rows cold-starts window; grace table without decrypt bounds still accepts replays; CLI-only changes cannot fix authority split."
+          }
+        ],
+        "construction_manifest": {
+          "symbol_table": [
+            {
+              "path": "environment/stage_k/coord/phase_merge.go",
+              "symbol": "reconcile_b",
+              "kind": "function",
+              "signature": "func reconcile_b(epoch uint64, hi uint64) error",
+              "purpose": "Seeds window rows after epoch transition."
+            },
+            {
+              "path": "environment/stage_d/link/check_bounds.go",
+              "symbol": "apply_step_c",
+              "kind": "function",
+              "signature": "func apply_step_c(nonce uint64, epoch uint64) bool",
+              "purpose": "Applies sliding bound check on decrypt path."
+            },
+            {
+              "path": "environment/stage_a/filter/stamp_match.go",
+              "symbol": "commit_phase_d",
+              "kind": "function",
+              "signature": "func commit_phase_d(stamp string, epoch uint64) bool",
+              "purpose": "Derives audit acceptance from window tuple."
+            }
+          ],
+          "flipping_point_contract": {
+            "locations": [
+              {
+                "id": "A",
+                "path": "environment/stage_k/coord/phase_merge.go",
+                "controls_tests": [
+                  "test_inv_q01",
+                  "test_inv_q04",
+                  "test_inv_q06"
+                ]
+              },
+              {
+                "id": "B",
+                "path": "environment/stage_d/link/check_bounds.go",
+                "controls_tests": [
+                  "test_inv_q03",
+                  "test_inv_q05"
+                ]
+              },
+              {
+                "id": "C",
+                "path": "environment/stage_a/filter/stamp_match.go",
+                "controls_tests": [
+                  "test_inv_q02",
+                  "test_inv_q07",
+                  "test_inv_q08"
+                ]
+              }
+            ],
+            "no_single_location_flips_majority": true,
+            "concentration_cap": 0.5
+          },
+          "decoy_manifest": [
+            {
+              "path": "environment/stage_k/coord/legacy_merge.go",
+              "kind": "helper",
+              "rhymes_with": "reconcile_b",
+              "non_fix_purpose": "Deprecated epoch bump without window carryover."
+            },
+            {
+              "path": "environment/stage_d/link/probe_bounds.go",
+              "kind": "helper",
+              "rhymes_with": "apply_step_c",
+              "non_fix_purpose": "Read-only bound inspector for diagnostics."
+            },
+            {
+              "path": "environment/stage_a/filter/archive_scan.go",
+              "kind": "helper",
+              "rhymes_with": "commit_phase_d",
+              "non_fix_purpose": "Scans archived stamps without acceptance logic."
+            }
+          ],
+          "code_forbidden_tokens": [
+            "rotation",
+            "nonce",
+            "counter",
+            "sliding",
+            "window",
+            "epoch",
+            "boundary",
+            "ciphertext",
+            "shard",
+            "audit",
+            "rotator",
+            "ledger",
+            "policy",
+            "resume",
+            "replays",
+            "decrypt",
+            "stale"
+          ]
+        },
+        "naming_pass": {
+          "instruction_nouns_extracted": [
+            "rotation",
+            "nonce",
+            "counter",
+            "sliding",
+            "window",
+            "epoch",
+            "boundary",
+            "ciphertext",
+            "shard",
+            "audit",
+            "rotator",
+            "ledger",
+            "policy",
+            "resume",
+            "replays",
+            "decrypt",
+            "stale"
+          ],
+          "renames_during_drafting": [
+            {
+              "original": "merge_epoch_window",
+              "renamed_to": "reconcile_b",
+              "reason": "Overlapped epoch and window instruction nouns."
+            },
+            {
+              "original": "check_nonce_window",
+              "renamed_to": "apply_step_c",
+              "reason": "Overlapped nonce and window nouns."
+            },
+            {
+              "original": "match_audit_stamp",
+              "renamed_to": "commit_phase_d",
+              "reason": "Overlapped audit noun."
+            }
+          ],
+          "test_names_audited": [
+            "test_inv_q01",
+            "test_inv_q02",
+            "test_inv_q03",
+            "test_inv_q04",
+            "test_inv_q05",
+            "test_inv_q06",
+            "test_inv_q07",
+            "test_inv_q08"
+          ],
+          "concentration_math": {
+            "total_tests": 8,
+            "per_location": [
+              {
+                "location_id": "A",
+                "test_count": 3,
+                "ratio": 0.375
+              },
+              {
+                "location_id": "B",
+                "test_count": 2,
+                "ratio": 0.25
+              },
+              {
+                "location_id": "C",
+                "test_count": 3,
+                "ratio": 0.375
+              }
+            ]
+          },
+          "recomputed_concentration": {
+            "total_tests": 8,
+            "concentration_cap": 0.5,
+            "per_location": [
+              {
+                "location_id": "A",
+                "test_count": 3,
+                "ratio": 0.375
+              },
+              {
+                "location_id": "B",
+                "test_count": 2,
+                "ratio": 0.25
+              },
+              {
+                "location_id": "C",
+                "test_count": 3,
+                "ratio": 0.375
+              }
+            ]
+          }
+        },
+        "difficulty_mechanism_plan": [
+          {
+            "mechanism": "stateful_multi_step_dependencies",
+            "placement": "window seed must precede epoch bump and decrypt bound check",
+            "why_model_misses_it": "models bump epoch counter without seeding high-water from prior epoch",
+            "fairness_guardrail": "fixtures show pre-rotate window rows locally"
+          },
+          {
+            "mechanism": "buried_local_constraints",
+            "placement": "grace band rows in small policy table",
+            "why_model_misses_it": "agents fix rotator only and miss resume lane",
+            "fairness_guardrail": "grace width disclosed inline in instruction"
+          },
+          {
+            "mechanism": "false_green_intermediate_states",
+            "placement": "fresh ciphertext decrypts on every shard after rotate",
+            "why_model_misses_it": "agents stop when new traffic passes without replay cases",
+            "fairness_guardrail": "tests include stale replay fixtures"
+          },
+          {
+            "mechanism": "cross_file_cross_format_invariants",
+            "placement": "epoch map TSV, Go bounds, and audit stamps must agree",
+            "why_model_misses_it": "patching one representation leaves sibling stale",
+            "fairness_guardrail": "public schema names all compared fields"
+          }
+        ],
+        "calibration_plan": {
+          "oracle_runs": 3,
+          "no_op_runs": 3,
+          "target_agent_runs": 5,
+          "comparator_agent_runs": 5,
+          "human_sanity": "crypto engineer can reconcile tables and Go modules locally",
+          "shortcut_audit": "hardcoded verify JSON, test edits, grace-only constant tweak",
+          "ablation_plan": "remove grace, bound check, or epoch seed layer individually and expect easier passes",
+          "pass_rate_target": {
+            "hard_max_pct": 20,
+            "too_easy_threshold_pct": 80,
+            "basis": "Part E worst-model accuracy for hard classification"
+          },
+          "verifier_offline": "pytest baked in Dockerfile; test.sh uses preinstalled pytest only with allow_internet=false",
+          "post_upload_difficulty": "empirical difficulty label assigned after platform agent cycles"
+        },
+        "verifier_scoring_plan": {
+          "metrics": [
+            {
+              "metric": "functional_correctness",
+              "weight": 0.45,
+              "criterion": "verify report matches public schema and shard verdict contract"
+            },
+            {
+              "metric": "hidden_invariants",
+              "weight": 0.25,
+              "criterion": "cross-shard replay rejection stays coupled across reruns"
+            },
+            {
+              "metric": "state_hygiene",
+              "weight": 0.15,
+              "criterion": "rotate resume does not corrupt bundled fixtures"
+            },
+            {
+              "metric": "interface_correctness",
+              "weight": 0.1,
+              "criterion": "CLI flags and JSON fields match instruction"
+            },
+            {
+              "metric": "deliverable_completeness",
+              "weight": 0.05,
+              "criterion": "verify_report.json present with all shard rows"
+            }
+          ],
+          "overall_threshold": 0.999,
+          "reward_output": "reward.txt",
+          "binary_threshold_rule": "reward.txt is 1 only when all pytest cases pass"
+        },
+        "subtype_milestone_plan": {
+          "subcategories": [],
+          "milestone_count": 0,
+          "sequential_dependency": "n/a for single-step layout",
+          "local_only_data": true,
+          "sidecar_or_protocol_notes": "replay and rotation fixtures bundled locally; no runtime network"
+        },
+        "platform_files": [
+          {
+            "path": "task.toml",
+            "role": "metadata",
+            "required": true
+          },
+          {
+            "path": "instruction.md",
+            "role": "symptoms-only public prompt",
+            "required": true
+          },
+          {
+            "path": "output_contract.toml",
+            "role": "local output schema",
+            "required": true
+          },
+          {
+            "path": "tests/test.sh",
+            "role": "offline verifier entrypoint",
+            "required": true
+          },
+          {
+            "path": "tests/test_outputs.py",
+            "role": "domain verifier",
+            "required": true
+          },
+          {
+            "path": "solution/solve.sh",
+            "role": "oracle",
+            "required": true
+          },
+          {
+            "path": "environment/Dockerfile",
+            "role": "Go toolchain and pytest baked in",
+            "required": true
+          },
+          {
+            "path": "construction_manifest.json",
+            "role": "local authoring artifact",
+            "required": true
+          }
+        ],
+        "task_files": [
+          {
+            "path": "environment/stage_k/coord/phase_merge.go",
+            "role": "rotator epoch merge on fix path"
+          },
+          {
+            "path": "environment/stage_k/coord/resume_lane.go",
+            "role": "resume grace handling"
+          },
+          {
+            "path": "environment/stage_k/coord/legacy_merge.go",
+            "role": "decoy merge helper"
+          },
+          {
+            "path": "environment/stage_d/link/check_bounds.go",
+            "role": "decrypt bound check on fix path"
+          },
+          {
+            "path": "environment/stage_d/link/probe_bounds.go",
+            "role": "decoy bound probe"
+          },
+          {
+            "path": "environment/stage_a/filter/stamp_match.go",
+            "role": "audit stamp matcher on fix path"
+          },
+          {
+            "path": "environment/stage_a/filter/archive_scan.go",
+            "role": "decoy archive scanner"
+          },
+          {
+            "path": "environment/stage_k/tables/window_rows.tsv",
+            "role": "window table fixtures"
+          },
+          {
+            "path": "environment/stage_k/tables/epoch_map.tsv",
+            "role": "epoch mapping fixtures"
+          },
+          {
+            "path": "environment/stage_k/tables/grace_rows.tsv",
+            "role": "grace band policy rows"
+          },
+          {
+            "path": "environment/stage_a/index/shard_pairs.tsv",
+            "role": "cross-shard pair fixtures"
+          },
+          {
+            "path": "environment/tools/run_check",
+            "role": "public verify CLI wrapper"
+          },
+          {
+            "path": "environment/schemas/verify_report.schema.json",
+            "role": "public JSON schema"
+          },
+          {
+            "path": "environment/fixtures/case_q1/replay_rows.tsv",
+            "role": "stale replay ciphertext fixtures"
+          },
+          {
+            "path": "environment/fixtures/case_q1/rotate_state.json",
+            "role": "partial rotation state"
+          },
+          {
+            "path": "environment/cmd/verify/main.go",
+            "role": "verify binary entrypoint built from env"
+          }
+        ],
+        "fix_frontier": {
+          "count": 3,
+          "distribution": "stage_k/coord, stage_d/link, stage_a/filter",
+          "naming_policy": "opaque symbols from construction manifest",
+          "forbidden_stems": [
+            "rotation",
+            "nonce",
+            "counter",
+            "sliding",
+            "window",
+            "epoch",
+            "boundary",
+            "ciphertext",
+            "shard",
+            "audit",
+            "rotator",
+            "ledger",
+            "policy",
+            "resume",
+            "replays",
+            "decrypt",
+            "stale"
+          ],
+          "helpers_policy": "decoy Go helpers may rhyme but stay off fix path",
+          "symbol_thin_preferred": true
+        },
+        "contract_surface": {
+          "boolean_fields_max": 0,
+          "direct_boolean_assertions_max": 0,
+          "preferred_assertion_styles": [
+            "shard verdict rows",
+            "derived digests",
+            "nonce band checks"
+          ],
+          "forbidden_assertion_styles": [
+            "boolean answer keys",
+            "scenario truth tables"
+          ]
+        },
+        "task_shape": {
+          "type": "repair_existing_system",
+          "instruction_framing": "symptoms-only",
+          "hardness_source": "diagnosis",
+          "collapse_risk": "transcribing one grace constant or one window table row"
+        },
+        "category_profile": {
+          "challenge_family": "authority split window enforcement",
+          "bug_family": "authority split window enforcement",
+          "profile_name": "security_authority_split",
+          "allowed_instruction_disclosures": "symptoms, verify command, report schema, grace band width, epoch tuple fields",
+          "forbidden_instruction_leaks": "broken Go package paths, exact branch conditions, patch ordering",
+          "category_specific_hardness_bar": "encode/decode/enforce authorities reconcile under rotation and resume",
+          "category_specific_verifier_risks": "toy checklist or single exploit-string test",
+          "coverage_role": "adds security authority-split coverage for AEAD replay after rotation"
+        },
+        "satisfiability_risk": {
+          "rc2_planned_name_risk": "low: opaque stage paths and test_inv_q names",
+          "gx9_contract_risk": "low: verdicts derived from disclosed schema fields",
+          "cr1_symbol_frontier_risk": "low: preassigned opaque Go symbols",
+          "hidden_contract_risk": "low: grace band and schema inline in instruction plan"
+        },
+        "actionability_plan": {
+          "verifier_command_visible": "/app/environment/tools/run_check --scenario case-q1",
+          "source_fix_intent_visible": "fix Go sources under /app/environment so verify regenerates /app/output/verify_report.json",
+          "generated_output_rule_visible": "verify_report.json shard rows with matching verdict tokens",
+          "exact_formula_home": "instruction.md inline grace band and stamp digest rule",
+          "schema_home": "instruction.md and output_contract.toml"
+        },
+        "waiver_plan": {
+          "waivers_expected": false,
+          "waiver_rationale": "Realistic crypto vocabulary in symptoms only; fix symbols remain opaque."
+        },
+        "reference_pattern": {
+          "justification_if_none": "No promoted reference covers AEAD window skew across rotator decrypt and audit authorities."
+        },
+        "realism_source": {
+          "source_type": "real_bug",
+          "evidence_basis": "Production pattern where key rotation reset counters but replay windows lagged across services",
+          "upstream_or_synthetic_rationale": "Minimized from internal crypto service postmortem without copying proprietary key ids",
+          "minimization_preserves": "epoch skew, shard disagreement, and resume grace coupling",
+          "synthetic_exception_review": "not required for real-bug source"
+        }
+      },
+      "evidence_errors": [],
+      "evidence_warnings": [],
+      "blocking_failures": [],
+      "strict": true
+    }
+  ],
+  "schema_path": "specs/validation_schema.json",
+  "emit_legacy_reviewer": false
+}

@@ -1,0 +1,48 @@
+{
+  "intent-journal-snapshot-barrier": {
+    "solvable": {
+      "verdict": "pass",
+      "text": "Oracle installs three Ruby fix roots then run_check regenerates view_report.json. Harbor oracle 1.0 and oracle_stress 3/3 @ 1.0 after the TRUST seal fix; NOP stays 0.0. Expert estimate 50 min is plausible for a three-surface MVCC visibility repair."
+    },
+    "difficult": {
+      "verdict": "pass",
+      "text": "Requires coordinating seal publish, late_map rank pick under overlap, and view pin across resume; wall-clock decoy in docs/operator_readme.md is fair adversarial evidence. Not a single-file filter."
+    },
+    "interesting": {
+      "verdict": "pass",
+      "text": "Real MVCC / write-intent journal visibility work: overlapping watermarks and resume retention of sealed-unapplied rows."
+    },
+    "anti_cheat_robustness": {
+      "verdict": "pass",
+      "text": "Expected held ids and mark winners are sealed constants in tests/test_outputs.py (HELD_ROW_IDS, RANK_WINNER_MARK, WALL_CLOCK_WINNER_MARK), not derived as the oracle from agent-writable fixtures. run_check executes as uid 999 after os.chmod('/tests', 0o700). Report is unlinked before each run so static JSON drops fail."
+    },
+    "essential_difficulty": {
+      "verdict": "pass",
+      "text": "Dominant work is the three-surface visibility rule; schema typing is secondary coverage in test_inv_q07."
+    },
+    "test_instruction_alignment": {
+      "verdict": "pass",
+      "text": "Mapped: held exclusion (q01/q06), ab/ba digest+visible parity (q02/q03), late_map rank winner (q04), wall-clock non-decision (q05), body_rows resume retention (q06), schema (q07), idempotent second run (q08). Lexicographic tie-break is stated but not independently fixture-stressed when ranks differ."
+    },
+    "novel": {
+      "verdict": "pass",
+      "text": "Single-task audit batch; original Ruby MVCC intent-journal barrier design vs Gallery. Within-repo template_risk is informational only."
+    },
+    "reviewable": {
+      "verdict": "pass",
+      "text": "Instruction states absolute paths, rank rule, digest formula, and resume body_rows contract enough for a non-specialist to grade traces against documented rules."
+    },
+    "structured_data_schema": {
+      "verdict": "pass",
+      "text": "instruction.md defines scenario, lanes[], lane_id, visible_ids, view_digest, mark_id types and digest formula; environment/contracts/view_report.json mirrors the shape."
+    },
+    "no_extraneous_files": {
+      "verdict": "pass",
+      "text": "Gemfile is runtime Ruby packaging; stage_a/index/node_pairs.tsv is harness input; probe_order.rb and archive_scan.rb are intentional decoy siblings of the fix roots (construction decoy_manifest)."
+    },
+    "category_and_tags": {
+      "verdict": "pass",
+      "text": "TB3 Edition 2 taxonomy uses category=\"software-engineering\" (accepted portal category). Audit-skill TOML-07 expects a different Terminus 3 coarse taxonomy (Software/Operations/\u2026). Discarded as schema mismatch; repo run_static_checks Edition 2 gate PASS."
+    }
+  }
+}

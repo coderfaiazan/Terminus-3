@@ -1,0 +1,66 @@
+# Validation Log: match-pause-spectator-digest
+
+## Attempt 1
+- Derived score: 27 FAILs, 0 WARNs
+- Evidence: specs/.runs/match-pause-spectator-digest/attempt-1-evidence.json
+- Evidence errors:
+  - Schema validation failed at $: 'actionability_plan' is a required property
+  - Schema validation failed at $: 'anti_trivialization_checks' is a required property
+  - Schema validation failed at $: 'attack_path' is a required property
+  - Schema validation failed at $: 'calibration_plan' is a required property
+  - Schema validation failed at $: 'category_profile' is a required property
+  - Schema validation failed at $: 'collapse_audit' is a required property
+  - Schema validation failed at $: 'construction_manifest' is a required property
+  - Schema validation failed at $: 'contract_surface' is a required property
+  - Schema validation failed at $: 'difficulty_mechanism_plan' is a required property
+  - Schema validation failed at $: 'discovery_budget' is a required property
+  - Schema validation failed at $: 'fix_frontier' is a required property
+  - Schema validation failed at $: 'hardness_axes' is a required property
+  - Schema validation failed at $: 'instruction_completeness_test' is a required property
+  - Schema validation failed at $: 'instruction_specificity' is a required property
+  - Schema validation failed at $: 'naming_pass' is a required property
+  - Schema validation failed at $: 'platform_files' is a required property
+  - Schema validation failed at $: 'realism_source' is a required property
+  - Schema validation failed at $: 'rubric_axes' is a required property
+  - Schema validation failed at $: 'satisfiability_risk' is a required property
+  - Schema validation failed at $: 'smallest_plausible_patch' is a required property
+  - Schema validation failed at $: 'subtype_milestone_plan' is a required property
+  - Schema validation failed at $: 'task_files' is a required property
+  - Schema validation failed at $: 'topology_enumeration' is a required property
+  - Schema validation failed at $: 'verifier_scoring_plan' is a required property
+  - Schema validation failed at $: 'waiver_plan' is a required property
+  - Schema validation failed at $: Additional properties are not allowed ('ambiguity_check', 'anti_trivialization', 'category', 'construction_approach', 'decision', 'decision_rationale', 'decoy_plan', 'difficulty_assessment', 'fix_roots', 'flipping_point', 'idea_summary', 'language', 'milestone_plan', 'path_plan', 'portal_alignment', 'rc1_oracle_notes', 'rc1_oracle_solvable', 'rc2_instruction_alone', 'rc2_instruction_notes', 'rc3_tests_match_instruction', 'rc3_tests_notes', 'rc4_no_trivial_shortcut', 'rc4_shortcut_notes', 'schema_version', 'task_name', 'test_plan' were unexpected)
+  - Schema validation failed at $.task_shape: 'repair_existing_system' is not of type 'object'
+- Blocking evidence failures:
+  - Schema validation failed at $: 'actionability_plan' is a required property
+  - Schema validation failed at $: 'anti_trivialization_checks' is a required property
+  - Schema validation failed at $: 'attack_path' is a required property
+  - Schema validation failed at $: 'calibration_plan' is a required property
+  - Schema validation failed at $: 'category_profile' is a required property
+  - Schema validation failed at $: 'collapse_audit' is a required property
+  - Schema validation failed at $: 'construction_manifest' is a required property
+  - Schema validation failed at $: 'contract_surface' is a required property
+  - Schema validation failed at $: 'difficulty_mechanism_plan' is a required property
+  - Schema validation failed at $: 'discovery_budget' is a required property
+  - Schema validation failed at $: 'fix_frontier' is a required property
+  - Schema validation failed at $: 'hardness_axes' is a required property
+  - Schema validation failed at $: 'instruction_completeness_test' is a required property
+  - Schema validation failed at $: 'instruction_specificity' is a required property
+  - Schema validation failed at $: 'naming_pass' is a required property
+  - Schema validation failed at $: 'platform_files' is a required property
+  - Schema validation failed at $: 'realism_source' is a required property
+  - Schema validation failed at $: 'rubric_axes' is a required property
+  - Schema validation failed at $: 'satisfiability_risk' is a required property
+  - Schema validation failed at $: 'smallest_plausible_patch' is a required property
+  - Schema validation failed at $: 'subtype_milestone_plan' is a required property
+  - Schema validation failed at $: 'task_files' is a required property
+  - Schema validation failed at $: 'topology_enumeration' is a required property
+  - Schema validation failed at $: 'verifier_scoring_plan' is a required property
+  - Schema validation failed at $: 'waiver_plan' is a required property
+  - Schema validation failed at $: Additional properties are not allowed ('ambiguity_check', 'anti_trivialization', 'category', 'construction_approach', 'decision', 'decision_rationale', 'decoy_plan', 'difficulty_assessment', 'fix_roots', 'flipping_point', 'idea_summary', 'language', 'milestone_plan', 'path_plan', 'portal_alignment', 'rc1_oracle_notes', 'rc1_oracle_solvable', 'rc2_instruction_alone', 'rc2_instruction_notes', 'rc3_tests_match_instruction', 'rc3_tests_notes', 'rc4_no_trivial_shortcut', 'rc4_shortcut_notes', 'schema_version', 'task_name', 'test_plan' were unexpected)
+  - Schema validation failed at $.task_shape: 'repair_existing_system' is not of type 'object'
+
+## Attempt 2
+- Derived score: 0 FAILs, 0 WARNs
+- Evidence: specs/.runs/match-pause-spectator-digest/attempt-2-evidence.json
+

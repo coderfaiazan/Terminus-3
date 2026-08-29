@@ -1,0 +1,14 @@
+{
+  "scenario": "string",
+  "cycles": [
+    {
+      "cycle_index": "integer",
+      "live_ids": ["string"],
+      "lineage_digest": "64-char lowercase hex"
+    }
+  ],
+  "grace_width": "integer",
+  "body_ok": "boolean",
+  "requeue_tail": ["string"],
+  "contested_epochs": { "<id>": "integer" }
+}

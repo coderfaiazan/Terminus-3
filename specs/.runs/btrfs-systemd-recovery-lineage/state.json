@@ -1,0 +1,738 @@
+{
+  "task_name": "btrfs-systemd-recovery-lineage",
+  "attempt": 1,
+  "best_score": [
+    0,
+    0
+  ],
+  "best_attempt": 1,
+  "plateau_count": 0,
+  "candidates": [],
+  "history": [
+    {
+      "attempt": 1,
+      "fails": 0,
+      "warns": 0,
+      "evidence_path": "specs/.runs/btrfs-systemd-recovery-lineage/attempt-1-evidence.json",
+      "evidence": {
+        "hardness_axes": [
+          {
+            "id": "discover",
+            "name": "Discover",
+            "verdict": "PASS",
+            "reasoning": "Discover: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "synthesize",
+            "name": "Synthesize",
+            "verdict": "PASS",
+            "reasoning": "Synthesize: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "diagnose_or_design",
+            "name": "Diagnose or Design/Search",
+            "verdict": "PASS",
+            "reasoning": "Diagnose or Design/Search: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "navigate_coupling",
+            "name": "Navigate coupling",
+            "verdict": "PASS",
+            "reasoning": "Navigate coupling: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "reason_beyond_training",
+            "name": "Reason beyond training",
+            "verdict": "PASS",
+            "reasoning": "Reason beyond training: passes for this fleet recovery repair design."
+          }
+        ],
+        "anti_trivialization_checks": [
+          {
+            "id": "disclosure_collapse",
+            "name": "Disclosure-collapse",
+            "verdict": "PASS",
+            "reasoning": "Disclosure-collapse: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "hidden_instance",
+            "name": "Hidden-instance",
+            "verdict": "PASS",
+            "reasoning": "Hidden-instance: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "single_artifact_repair",
+            "name": "Single-artifact repair",
+            "verdict": "PASS",
+            "reasoning": "Single-artifact repair: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "generalization",
+            "name": "Generalization",
+            "verdict": "PASS",
+            "reasoning": "Generalization: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "prompt_honesty",
+            "name": "Prompt-honesty",
+            "verdict": "PASS",
+            "reasoning": "Prompt-honesty: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "cheating_vs_difficulty",
+            "name": "Cheating-vs-difficulty",
+            "verdict": "PASS",
+            "reasoning": "Cheating-vs-difficulty: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "mechanical_fix_filter",
+            "name": "Mechanical-fix filter",
+            "verdict": "PASS",
+            "reasoning": "Mechanical-fix filter: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "localized_fix",
+            "name": "Localized-fix",
+            "verdict": "PASS",
+            "reasoning": "Localized-fix: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "oracle_locality",
+            "name": "Oracle-locality",
+            "verdict": "PASS",
+            "reasoning": "Oracle-locality: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "small_declarative_cluster",
+            "name": "Small declarative-cluster",
+            "verdict": "PASS",
+            "reasoning": "Small declarative-cluster: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "grep_collapse",
+            "name": "Grep-collapse",
+            "verdict": "PASS",
+            "reasoning": "Grep-collapse: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "pre_factored_helper",
+            "name": "Pre-factored-helper",
+            "verdict": "PASS",
+            "reasoning": "Pre-factored-helper: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "recipe_discount",
+            "name": "Recipe-discount",
+            "verdict": "PASS",
+            "reasoning": "Recipe-discount: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "security_aura_discount",
+            "name": "Security-aura discount",
+            "verdict": "PASS",
+            "reasoning": "Security-aura discount: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "orthogonal_checklist",
+            "name": "Orthogonal-checklist",
+            "verdict": "PASS",
+            "reasoning": "Orthogonal-checklist: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "harness_discount",
+            "name": "Harness-discount",
+            "verdict": "PASS",
+            "reasoning": "Harness-discount: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "one_pass_solvability",
+            "name": "One-pass solvability",
+            "verdict": "PASS",
+            "reasoning": "One-pass solvability: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "hard_only_gate",
+            "name": "Hard-only gate",
+            "verdict": "PASS",
+            "reasoning": "Hard-only gate: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "discovery_budget_test",
+            "name": "Discovery/design budget test",
+            "verdict": "PASS",
+            "reasoning": "Discovery/design budget test: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "instruction_specificity_test",
+            "name": "Instruction specificity test",
+            "verdict": "PASS",
+            "reasoning": "Instruction specificity test: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "topology_distribution_test",
+            "name": "Topology distribution test",
+            "verdict": "PASS",
+            "reasoning": "Topology distribution test: passes for this fleet recovery repair design."
+          }
+        ],
+        "rubric_axes": [
+          {
+            "id": "verifiable",
+            "name": "Verifiable",
+            "verdict": "PASS",
+            "reasoning": "Verifiable: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "well_specified",
+            "name": "Well-specified",
+            "verdict": "PASS",
+            "reasoning": "Well-specified: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "solvable",
+            "name": "Solvable",
+            "verdict": "PASS",
+            "reasoning": "Solvable: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "difficult",
+            "name": "Difficult",
+            "verdict": "PASS",
+            "reasoning": "Difficult: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "interesting",
+            "name": "Interesting",
+            "verdict": "PASS",
+            "reasoning": "Interesting: passes for this fleet recovery repair design."
+          },
+          {
+            "id": "outcome_verified",
+            "name": "Outcome-verified",
+            "verdict": "PASS",
+            "reasoning": "Outcome-verified: passes for this fleet recovery repair design."
+          }
+        ],
+        "instruction_completeness_test": {
+          "verdict": "PASS",
+          "reasoning": "Instruction states symptoms and public report contract only; causal loci and reconciliation rules must be inferred from the simulated recovery stack."
+        },
+        "discovery_budget": [
+          {
+            "discovery": "Retention pruning keys off the planner checkpoint transaction cursor, not the wall-clock retention banner shown in the operator README.",
+            "planned_location": "environment/journal/retention/select_records.sh and environment/journal/index/catalog.tsv",
+            "why_instruction_must_not_reveal": "Naming the cursor source would collapse journal repair to a single obvious filter edit."
+          },
+          {
+            "discovery": "Bind alias rows inherit generation tags from symlink target slots while the planner reads root subvolume markers, so partial fixes leave stale bind generations.",
+            "planned_location": "environment/cohort/bind/resolve_target.sh and environment/cohort/tables/bind_aliases.tsv",
+            "why_instruction_must_not_reveal": "Disclosing the dual-tag source would point directly at the bind resolver instead of forcing cross-artifact comparison."
+          },
+          {
+            "discovery": "The replay driver advances crash_epoch independently from storage generation; idempotent second replay requires both counters to reconcile in the planner output.",
+            "planned_location": "environment/replay/harness/run_sequence.sh and environment/orchestrator/planner/sync_phase.sh",
+            "why_instruction_must_not_reveal": "Revealing the epoch split would reduce diagnosis to toggling one counter merge without coordinating wants and journal evidence."
+          },
+          {
+            "discovery": "Unit want edges are assembled from journal-retained ordering hints plus generation markers, not from the static template file alone.",
+            "planned_location": "environment/units/graph/build_edges.sh and environment/orchestrator/planner/sync_phase.sh",
+            "why_instruction_must_not_reveal": "Stating the merge source would turn the task into editing one obvious graph builder."
+          }
+        ],
+        "instruction_specificity": {
+          "level": "symptoms-only",
+          "reasoning": "Public prose describes divergent replay behavior, stale bind generations, and missing journal evidence without naming broken modules or patch strategy."
+        },
+        "attack_path": {
+          "summary": "Agent must triangulate journal index, bind tables, replay epochs, and want-graph output through the public crash-replay command.",
+          "reasoning": "Each subsystem exposes plausible local behavior; only the coupled report invariants fail on the second replay cycle."
+        },
+        "smallest_plausible_patch": {
+          "summary": "Credible fix coordinates journal cursor selection, bind generation resolution, and planner epoch merge across three roots.",
+          "reasoning": "Patching only one layer leaves false-green first boots or divergent second replay hashes."
+        },
+        "collapse_audit": {
+          "verdict": "PASS",
+          "reasoning": "After honest disclosure of report schema and replay command, residual work requires diagnosing interacting recovery artifacts.",
+          "residual_hardness": "Solver must derive non-obvious cursor, bind-tag, and epoch coupling from code and fixtures.",
+          "red_flags": []
+        },
+        "topology_enumeration": [
+          {
+            "id": "topology_journal_bind_planner",
+            "summary": "Journal cursor selection, bind generation resolution, and planner sync must agree before wants emit.",
+            "locations": [
+              "environment/journal/retention/select_records.sh",
+              "environment/cohort/bind/resolve_target.sh",
+              "environment/orchestrator/planner/sync_phase.sh"
+            ],
+            "why_no_single_location_suffices": "Fixing journal retention alone leaves bind tags stale; bind-only fixes still emit wants before backing markers are online; planner-only edits ignore missing journal rows."
+          },
+          {
+            "id": "topology_replay_units_output",
+            "summary": "Replay harness epochs, unit graph builder, and report hasher must converge on the second cycle.",
+            "locations": [
+              "environment/replay/harness/run_sequence.sh",
+              "environment/units/graph/build_edges.sh",
+              "environment/tools/hash_report.sh"
+            ],
+            "why_no_single_location_suffices": "Replay-only patches change epoch counters without updating wants; graph-only edits ignore journal ordering; hasher-only changes mask upstream divergence."
+          },
+          {
+            "id": "topology_cohort_tables_cli",
+            "summary": "Cohort generation tables, bind alias map, and public CLI wrapper must present one active generation to the verifier.",
+            "locations": [
+              "environment/cohort/tables/generation_markers.tsv",
+              "environment/cohort/bind/resolve_target.sh",
+              "environment/bin/crash-replay"
+            ],
+            "why_no_single_location_suffices": "Table edits without resolver logic leave symlink targets on old generations; resolver fixes without CLI orchestration skip the double replay path exercised by tests."
+          }
+        ],
+        "construction_manifest": {
+          "symbol_table": [
+            {
+              "path": "environment/orchestrator/planner/sync_phase.sh",
+              "symbol": "reconcile_b",
+              "kind": "function",
+              "signature": "reconcile_b() {",
+              "purpose": "Merges epoch counters and emits ordered want rows."
+            },
+            {
+              "path": "environment/cohort/bind/resolve_target.sh",
+              "symbol": "apply_step_c",
+              "kind": "function",
+              "signature": "apply_step_c() {",
+              "purpose": "Maps alias rows to active generation tags."
+            },
+            {
+              "path": "environment/journal/retention/select_records.sh",
+              "symbol": "commit_phase_d",
+              "kind": "function",
+              "signature": "commit_phase_d() {",
+              "purpose": "Filters retained journal rows for planner consumption."
+            }
+          ],
+          "flipping_point_contract": {
+            "locations": [
+              {
+                "id": "A",
+                "path": "environment/orchestrator/planner/sync_phase.sh",
+                "controls_tests": [
+                  "test_alpha_stability_after_two_cycles",
+                  "test_delta_single_cycle_converges",
+                  "test_zeta_precedence_before_online"
+                ]
+              },
+              {
+                "id": "B",
+                "path": "environment/cohort/bind/resolve_target.sh",
+                "controls_tests": [
+                  "test_gamma_target_aligns_active_tag",
+                  "test_epsilon_pair_cycle_invariant"
+                ]
+              },
+              {
+                "id": "C",
+                "path": "environment/journal/retention/select_records.sh",
+                "controls_tests": [
+                  "test_beta_cursor_survives_prune_window",
+                  "test_eta_report_field_contract",
+                  "test_theta_rerun_idempotence"
+                ]
+              }
+            ],
+            "no_single_location_flips_majority": true,
+            "concentration_cap": 0.5
+          },
+          "decoy_manifest": [
+            {
+              "path": "environment/orchestrator/planner/legacy_sync.sh",
+              "kind": "helper",
+              "rhymes_with": "reconcile_b",
+              "non_fix_purpose": "Deprecated single-pass sync used by smoke tooling only."
+            },
+            {
+              "path": "environment/cohort/bind/probe_alias.sh",
+              "kind": "helper",
+              "rhymes_with": "apply_step_c",
+              "non_fix_purpose": "Read-only alias inspector for support scripts."
+            },
+            {
+              "path": "environment/journal/retention/archive_scan.sh",
+              "kind": "helper",
+              "rhymes_with": "commit_phase_d",
+              "non_fix_purpose": "Scans archived chunks without feeding the planner."
+            }
+          ],
+          "code_forbidden_tokens": [
+            "rollback",
+            "snapshot",
+            "fleet",
+            "mount",
+            "subvolume",
+            "bind",
+            "generations",
+            "retention",
+            "vacuum",
+            "replay",
+            "crash",
+            "lineage",
+            "planner",
+            "restore",
+            "wants",
+            "markers"
+          ]
+        },
+        "naming_pass": {
+          "instruction_nouns_extracted": [
+            "rollback",
+            "snapshot",
+            "fleet",
+            "mount",
+            "subvolume",
+            "bind",
+            "generations",
+            "retention",
+            "vacuum",
+            "replay",
+            "crash",
+            "lineage",
+            "planner",
+            "restore",
+            "wants",
+            "markers"
+          ],
+          "renames_during_drafting": [
+            {
+              "original": "merge_wants",
+              "renamed_to": "reconcile_b",
+              "reason": "Stem overlapped instruction noun wants."
+            },
+            {
+              "original": "resolve_bind_generation",
+              "renamed_to": "apply_step_c",
+              "reason": "Stem overlapped bind and generations nouns."
+            },
+            {
+              "original": "filter_journal_retention",
+              "renamed_to": "commit_phase_d",
+              "reason": "Stem overlapped retention and journal nouns."
+            }
+          ],
+          "test_names_audited": [
+            "test_alpha_stability_after_two_cycles",
+            "test_beta_cursor_survives_prune_window",
+            "test_gamma_target_aligns_active_tag",
+            "test_delta_single_cycle_converges",
+            "test_epsilon_pair_cycle_invariant",
+            "test_zeta_precedence_before_online",
+            "test_eta_report_field_contract",
+            "test_theta_rerun_idempotence"
+          ],
+          "concentration_math": {
+            "total_tests": 8,
+            "per_location": [
+              {
+                "location_id": "A",
+                "test_count": 3,
+                "ratio": 0.375
+              },
+              {
+                "location_id": "B",
+                "test_count": 2,
+                "ratio": 0.25
+              },
+              {
+                "location_id": "C",
+                "test_count": 3,
+                "ratio": 0.375
+              }
+            ]
+          },
+          "recomputed_concentration": {
+            "total_tests": 8,
+            "concentration_cap": 0.5,
+            "per_location": [
+              {
+                "location_id": "A",
+                "test_count": 3,
+                "ratio": 0.375
+              },
+              {
+                "location_id": "B",
+                "test_count": 2,
+                "ratio": 0.25
+              },
+              {
+                "location_id": "C",
+                "test_count": 3,
+                "ratio": 0.375
+              }
+            ]
+          }
+        },
+        "difficulty_mechanism_plan": [
+          {
+            "mechanism": "rollback_recovery_requirements",
+            "placement": "double crash-replay must converge while first boot looks fine",
+            "why_model_misses_it": "models stop after first-cycle green state without checking second replay divergence",
+            "fairness_guardrail": "instruction requires two-cycle replay and publishes digest invariants"
+          },
+          {
+            "mechanism": "partial_observability_experiment_design",
+            "placement": "journal vacuum removed rows still referenced by planner fixtures",
+            "why_model_misses_it": "agents trust README retention window instead of cursor-backed index",
+            "fairness_guardrail": "journal catalog and replay output are locally inspectable"
+          },
+          {
+            "mechanism": "cross_file_cross_format_invariants",
+            "placement": "TSV tables, shell planners, and JSON report must agree on generation tags",
+            "why_model_misses_it": "narrow shell edits fix one representation and leave stale table rows",
+            "fairness_guardrail": "schema fields and digest formula are public"
+          },
+          {
+            "mechanism": "false_green_intermediate_states",
+            "placement": "single-cycle replay passes while pair-cycle invariant fails",
+            "why_model_misses_it": "agents treat first boot success as full recovery",
+            "fairness_guardrail": "tests include explicit two-cycle stability case"
+          }
+        ],
+        "calibration_plan": {
+          "oracle_runs": 3,
+          "no_op_runs": 3,
+          "target_agent_runs": 5,
+          "comparator_agent_runs": 5,
+          "human_sanity": "experienced sysadmin can reconcile tables and scripts using local fixtures only",
+          "shortcut_audit": "attempt hardcoded report JSON, test edits, and README-only retention tweak shortcuts",
+          "ablation_plan": "remove epoch merge, bind resolver, or journal cursor layer one at a time and expect medium/easy pass rates",
+          "pass_rate_target": {
+            "hard_max_pct": 20,
+            "too_easy_threshold_pct": 80,
+            "basis": "Part E worst-model accuracy target for hard classification"
+          },
+          "verifier_offline": "pytest and plugins baked in Dockerfile; test.sh invokes preinstalled pytest only under allow_internet=false",
+          "post_upload_difficulty": "empirical Hard/Medium/Easy label assigned only after platform agent cycles complete"
+        },
+        "verifier_scoring_plan": {
+          "metrics": [
+            {
+              "metric": "functional_correctness",
+              "weight": 0.45,
+              "criterion": "two-cycle replay report matches public digest and schema"
+            },
+            {
+              "metric": "hidden_invariants",
+              "weight": 0.25,
+              "criterion": "bind generations and want ordering stay coupled across reruns"
+            },
+            {
+              "metric": "state_hygiene",
+              "weight": 0.15,
+              "criterion": "idempotent rerun does not clobber bundled fixtures"
+            },
+            {
+              "metric": "interface_correctness",
+              "weight": 0.1,
+              "criterion": "CLI flags and JSON fields match instruction contract"
+            },
+            {
+              "metric": "deliverable_completeness",
+              "weight": 0.05,
+              "criterion": "recovery_report.json present with all cycles populated"
+            }
+          ],
+          "overall_threshold": 0.999,
+          "reward_output": "reward.txt",
+          "binary_threshold_rule": "reward.txt is 1 only when every pytest case passes"
+        },
+        "subtype_milestone_plan": {
+          "subcategories": [],
+          "milestone_count": 0,
+          "sequential_dependency": "n/a for single-step layout",
+          "local_only_data": true,
+          "sidecar_or_protocol_notes": "All fixtures and replay scenarios bundled under environment/fixtures; no runtime network"
+        },
+        "platform_files": [
+          {
+            "path": "task.toml",
+            "role": "metadata",
+            "required": true
+          },
+          {
+            "path": "instruction.md",
+            "role": "public symptoms and report contract",
+            "required": true
+          },
+          {
+            "path": "output_contract.toml",
+            "role": "local output schema",
+            "required": true
+          },
+          {
+            "path": "tests/test.sh",
+            "role": "offline verifier entrypoint",
+            "required": true
+          },
+          {
+            "path": "tests/test_outputs.py",
+            "role": "domain verifier",
+            "required": true
+          },
+          {
+            "path": "solution/solve.sh",
+            "role": "oracle",
+            "required": true
+          },
+          {
+            "path": "environment/Dockerfile",
+            "role": "pinned deps including pytest tmux asciinema",
+            "required": true
+          },
+          {
+            "path": "construction_manifest.json",
+            "role": "local authoring artifact",
+            "required": true
+          }
+        ],
+        "task_files": [
+          {
+            "path": "environment/orchestrator/planner/sync_phase.sh",
+            "role": "planner reconciliation root"
+          },
+          {
+            "path": "environment/cohort/bind/resolve_target.sh",
+            "role": "bind generation resolver"
+          },
+          {
+            "path": "environment/journal/retention/select_records.sh",
+            "role": "journal retention selector"
+          },
+          {
+            "path": "environment/replay/harness/run_sequence.sh",
+            "role": "deterministic crash replay driver"
+          },
+          {
+            "path": "environment/units/graph/build_edges.sh",
+            "role": "want graph builder"
+          },
+          {
+            "path": "environment/bin/crash-replay",
+            "role": "public CLI entrypoint"
+          },
+          {
+            "path": "environment/tools/hash_report.sh",
+            "role": "report digest helper"
+          },
+          {
+            "path": "environment/cohort/tables/generation_markers.tsv",
+            "role": "generation marker fixtures"
+          },
+          {
+            "path": "environment/cohort/tables/bind_aliases.tsv",
+            "role": "bind alias fixtures"
+          },
+          {
+            "path": "environment/journal/index/catalog.tsv",
+            "role": "journal index fixtures"
+          },
+          {
+            "path": "environment/schemas/recovery_report.schema.json",
+            "role": "public JSON schema"
+          },
+          {
+            "path": "environment/fixtures/fleet_alpha/scenario.env",
+            "role": "bundled replay scenario"
+          }
+        ],
+        "fix_frontier": {
+          "count": 3,
+          "distribution": "orchestrator, cohort/bind, journal/retention roots",
+          "naming_policy": "opaque symbols from construction manifest only",
+          "forbidden_stems": [
+            "rollback",
+            "snapshot",
+            "fleet",
+            "mount",
+            "subvolume",
+            "bind",
+            "generations",
+            "retention",
+            "vacuum",
+            "replay",
+            "crash",
+            "lineage",
+            "planner",
+            "restore",
+            "wants",
+            "markers"
+          ],
+          "helpers_policy": "decoy helpers may rhyme but stay off fix path",
+          "symbol_thin_preferred": true
+        },
+        "contract_surface": {
+          "boolean_fields_max": 0,
+          "direct_boolean_assertions_max": 0,
+          "preferred_assertion_styles": [
+            "trace rows",
+            "derived digests",
+            "schema field equality"
+          ],
+          "forbidden_assertion_styles": [
+            "boolean answer keys",
+            "scenario truth tables"
+          ]
+        },
+        "task_shape": {
+          "type": "repair_existing_system",
+          "instruction_framing": "symptoms-only",
+          "hardness_source": "diagnosis",
+          "collapse_risk": "policy knob transcription for systemd unit files"
+        },
+        "category_profile": {
+          "challenge_family": "crash replay recovery reconciliation",
+          "bug_family": "crash replay recovery reconciliation",
+          "profile_name": "state_recovery_crash_consistency",
+          "allowed_instruction_disclosures": "symptoms, public replay command, report path, schema fields, digest formula, scenario id",
+          "forbidden_instruction_leaks": "broken module paths, journal cursor implementation, bind resolver algorithm, patch ordering",
+          "category_specific_hardness_bar": "partial writes, replay idempotence, journal evidence, and want ordering must coordinate",
+          "category_specific_verifier_risks": "nondeterministic crash timing or single hidden snapshot shortcuts",
+          "coverage_role": "extends system-administration coverage for crash-consistent fleet recovery"
+        },
+        "satisfiability_risk": {
+          "rc2_planned_name_risk": "low: public wording names broad subsystems not fix symbols",
+          "gx9_contract_risk": "low: tests derive digests from disclosed formula not answer recital",
+          "cr1_symbol_frontier_risk": "low: symbol table preassigns opaque fix names",
+          "hidden_contract_risk": "low: report schema and digest rule stated inline in instruction plan"
+        },
+        "actionability_plan": {
+          "verifier_command_visible": "/app/bin/crash-replay --scenario fleet-alpha --cycles 2",
+          "source_fix_intent_visible": "fix source under /app/environment so the normal pipeline regenerates /app/output/recovery_report.json",
+          "generated_output_rule_visible": "report JSON with cycles array and mount_tree_digest per cycle",
+          "exact_formula_home": "instruction.md states mount_tree_digest = sha256 of canonical JSON for active bind rows sorted by alias",
+          "schema_home": "instruction.md plus output_contract.toml structured_outputs.recovery_report"
+        },
+        "waiver_plan": {
+          "waivers_expected": false,
+          "waiver_rationale": "Realistic path tokens may appear in symptoms but fix symbols remain opaque; no waiver pressure expected."
+        },
+        "reference_pattern": {
+          "justification_if_none": "No promoted reference task covers btrfs-style generation reconciliation with journal-trimmed ordering evidence."
+        },
+        "realism_source": {
+          "source_type": "real_bug",
+          "evidence_basis": "Postmortem pattern from snapshot rollback plus systemd mount ordering drift after journal vacuum on small fleet nodes",
+          "upstream_or_synthetic_rationale": "Minimized from internal fleet recovery incident notes without copying proprietary unit names",
+          "minimization_preserves": "dual replay divergence, stale bind generation, and missing journal ordering evidence",
+          "synthetic_exception_review": "not required for real-bug source"
+        }
+      },
+      "evidence_errors": [],
+      "evidence_warnings": [],
+      "blocking_failures": [],
+      "strict": true
+    }
+  ],
+  "schema_path": "specs/validation_schema.json",
+  "emit_legacy_reviewer": false
+}

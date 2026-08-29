@@ -1,0 +1,22 @@
+{
+  "live": {
+    "job-a": { "epoch": 5, "pos": 10, "owner": "arm-a", "age": 1 },
+    "job-b": { "epoch": 7, "pos": 12, "owner": "arm-b", "age": 2 },
+    "job-c": { "epoch": 4, "pos": 8, "owner": "arm-a", "age": 0 },
+    "job-d": { "epoch": 6, "pos": 11, "owner": "arm-b", "age": 5 }
+  },
+  "tip": {
+    "job-a": 5,
+    "job-b": 9,
+    "job-c": 4,
+    "job-d": 8
+  },
+  "body": {
+    "job-a": { "epoch": 5, "pos": 10 },
+    "job-b": { "epoch": 7, "pos": 12 },
+    "job-c": { "epoch": 4, "pos": 8 },
+    "job-d": { "epoch": 6, "pos": 11 }
+  },
+  "contested": ["job-b", "job-d"],
+  "requeue_seed": []
+}

@@ -1,0 +1,32 @@
+---
+description: When creating or revising TB3 tasks, open the live Terminus portal via Browser DevTools MCP and apply current Changelog/Docs/category guidance before coding fixes.
+alwaysApply: true
+---
+
+# Terminus portal sync (create / revise)
+
+When the user asks to **create**, **revise**, **fix review feedback**, or **prepare submission** for a TB3 task under `tasks/`:
+
+## Must
+
+1. Use **only** Browser DevTools MCP (`user-serkan-ozal.browser-devtools-mcp-vscode-extension-browser-devtools`). Never Cursor built-in browser.
+2. Confirm CDP Chrome is up (portal tabs or navigate). If CDP fails, tell the user to run Desktop `Start-Terminus-MCP-Chrome.bat` then `~/bin/sync-terminus-mcp-cdp-ip.sh`, then Cursor **Restart Server** for Browser DevTools MCP. Do not use `Browser DevTools MCP: Open Settings` (freezes Cursor).
+3. Before inventing policy from memory, open the live portal (logged-in session):
+
+   | Need | URL |
+   |------|-----|
+   | Home / account | `https://snorkel-ai.github.io/Terminus-EC-Training-stateful/portal` |
+   | Recent policy | `.../portal/changelog` |
+   | Docs | `.../portal/docs` |
+   | Category quotas | `.../portal/category-status` |
+   | Task examples | `.../portal/tasks` |
+
+4. Prefer portal Changelog + Docs over stale local notes when they conflict. Still obey repo gates (`AGENTS.md`, `commands.md`, `docs/TERMINUS_REVIEW_BLOCKERS.md`).
+5. For **revision**: map reviewer comments to portal Changelog/Docs sections, then patch the task; cite which portal page drove each non-obvious fix.
+6. Keep MCP Chrome open for the session so GitHub login stays warm.
+
+## Do not
+
+- Skip portal check because local docs “already say” the same thing.
+- Claim portal-aligned fixes without having opened the relevant page this session.
+- Re-auth in normal Chrome; login must be in the MCP CDP profile.

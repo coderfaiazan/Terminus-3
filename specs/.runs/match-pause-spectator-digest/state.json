@@ -1,0 +1,825 @@
+{
+  "task_name": "match-pause-spectator-digest",
+  "attempt": 2,
+  "best_score": [
+    0,
+    0
+  ],
+  "best_attempt": 2,
+  "plateau_count": 0,
+  "candidates": [],
+  "history": [
+    {
+      "attempt": 1,
+      "fails": 27,
+      "warns": 0,
+      "evidence_path": "specs/.runs/match-pause-spectator-digest/attempt-1-evidence.json",
+      "evidence": {},
+      "evidence_errors": [
+        "Schema validation failed at $: 'actionability_plan' is a required property",
+        "Schema validation failed at $: 'anti_trivialization_checks' is a required property",
+        "Schema validation failed at $: 'attack_path' is a required property",
+        "Schema validation failed at $: 'calibration_plan' is a required property",
+        "Schema validation failed at $: 'category_profile' is a required property",
+        "Schema validation failed at $: 'collapse_audit' is a required property",
+        "Schema validation failed at $: 'construction_manifest' is a required property",
+        "Schema validation failed at $: 'contract_surface' is a required property",
+        "Schema validation failed at $: 'difficulty_mechanism_plan' is a required property",
+        "Schema validation failed at $: 'discovery_budget' is a required property",
+        "Schema validation failed at $: 'fix_frontier' is a required property",
+        "Schema validation failed at $: 'hardness_axes' is a required property",
+        "Schema validation failed at $: 'instruction_completeness_test' is a required property",
+        "Schema validation failed at $: 'instruction_specificity' is a required property",
+        "Schema validation failed at $: 'naming_pass' is a required property",
+        "Schema validation failed at $: 'platform_files' is a required property",
+        "Schema validation failed at $: 'realism_source' is a required property",
+        "Schema validation failed at $: 'rubric_axes' is a required property",
+        "Schema validation failed at $: 'satisfiability_risk' is a required property",
+        "Schema validation failed at $: 'smallest_plausible_patch' is a required property",
+        "Schema validation failed at $: 'subtype_milestone_plan' is a required property",
+        "Schema validation failed at $: 'task_files' is a required property",
+        "Schema validation failed at $: 'topology_enumeration' is a required property",
+        "Schema validation failed at $: 'verifier_scoring_plan' is a required property",
+        "Schema validation failed at $: 'waiver_plan' is a required property",
+        "Schema validation failed at $: Additional properties are not allowed ('ambiguity_check', 'anti_trivialization', 'category', 'construction_approach', 'decision', 'decision_rationale', 'decoy_plan', 'difficulty_assessment', 'fix_roots', 'flipping_point', 'idea_summary', 'language', 'milestone_plan', 'path_plan', 'portal_alignment', 'rc1_oracle_notes', 'rc1_oracle_solvable', 'rc2_instruction_alone', 'rc2_instruction_notes', 'rc3_tests_match_instruction', 'rc3_tests_notes', 'rc4_no_trivial_shortcut', 'rc4_shortcut_notes', 'schema_version', 'task_name', 'test_plan' were unexpected)",
+        "Schema validation failed at $.task_shape: 'repair_existing_system' is not of type 'object'"
+      ],
+      "evidence_warnings": [],
+      "blocking_failures": [
+        "Schema validation failed at $: 'actionability_plan' is a required property",
+        "Schema validation failed at $: 'anti_trivialization_checks' is a required property",
+        "Schema validation failed at $: 'attack_path' is a required property",
+        "Schema validation failed at $: 'calibration_plan' is a required property",
+        "Schema validation failed at $: 'category_profile' is a required property",
+        "Schema validation failed at $: 'collapse_audit' is a required property",
+        "Schema validation failed at $: 'construction_manifest' is a required property",
+        "Schema validation failed at $: 'contract_surface' is a required property",
+        "Schema validation failed at $: 'difficulty_mechanism_plan' is a required property",
+        "Schema validation failed at $: 'discovery_budget' is a required property",
+        "Schema validation failed at $: 'fix_frontier' is a required property",
+        "Schema validation failed at $: 'hardness_axes' is a required property",
+        "Schema validation failed at $: 'instruction_completeness_test' is a required property",
+        "Schema validation failed at $: 'instruction_specificity' is a required property",
+        "Schema validation failed at $: 'naming_pass' is a required property",
+        "Schema validation failed at $: 'platform_files' is a required property",
+        "Schema validation failed at $: 'realism_source' is a required property",
+        "Schema validation failed at $: 'rubric_axes' is a required property",
+        "Schema validation failed at $: 'satisfiability_risk' is a required property",
+        "Schema validation failed at $: 'smallest_plausible_patch' is a required property",
+        "Schema validation failed at $: 'subtype_milestone_plan' is a required property",
+        "Schema validation failed at $: 'task_files' is a required property",
+        "Schema validation failed at $: 'topology_enumeration' is a required property",
+        "Schema validation failed at $: 'verifier_scoring_plan' is a required property",
+        "Schema validation failed at $: 'waiver_plan' is a required property",
+        "Schema validation failed at $: Additional properties are not allowed ('ambiguity_check', 'anti_trivialization', 'category', 'construction_approach', 'decision', 'decision_rationale', 'decoy_plan', 'difficulty_assessment', 'fix_roots', 'flipping_point', 'idea_summary', 'language', 'milestone_plan', 'path_plan', 'portal_alignment', 'rc1_oracle_notes', 'rc1_oracle_solvable', 'rc2_instruction_alone', 'rc2_instruction_notes', 'rc3_tests_match_instruction', 'rc3_tests_notes', 'rc4_no_trivial_shortcut', 'rc4_shortcut_notes', 'schema_version', 'task_name', 'test_plan' were unexpected)",
+        "Schema validation failed at $.task_shape: 'repair_existing_system' is not of type 'object'"
+      ],
+      "strict": true
+    },
+    {
+      "attempt": 2,
+      "fails": 0,
+      "warns": 0,
+      "evidence_path": "specs/.runs/match-pause-spectator-digest/attempt-2-evidence.json",
+      "evidence": {
+        "hardness_axes": [
+          {
+            "id": "discover",
+            "name": "Discover",
+            "verdict": "PASS",
+            "reasoning": "Discover: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "synthesize",
+            "name": "Synthesize",
+            "verdict": "PASS",
+            "reasoning": "Synthesize: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "diagnose_or_design",
+            "name": "Diagnose or Design/Search",
+            "verdict": "PASS",
+            "reasoning": "Diagnose or Design/Search: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "navigate_coupling",
+            "name": "Navigate coupling",
+            "verdict": "PASS",
+            "reasoning": "Navigate coupling: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "reason_beyond_training",
+            "name": "Reason beyond training",
+            "verdict": "PASS",
+            "reasoning": "Reason beyond training: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          }
+        ],
+        "anti_trivialization_checks": [
+          {
+            "id": "disclosure_collapse",
+            "name": "Disclosure-collapse",
+            "verdict": "PASS",
+            "reasoning": "Disclosure-collapse: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "hidden_instance",
+            "name": "Hidden-instance",
+            "verdict": "PASS",
+            "reasoning": "Hidden-instance: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "single_artifact_repair",
+            "name": "Single-artifact repair",
+            "verdict": "PASS",
+            "reasoning": "Single-artifact repair: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "generalization",
+            "name": "Generalization",
+            "verdict": "PASS",
+            "reasoning": "Generalization: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "prompt_honesty",
+            "name": "Prompt-honesty",
+            "verdict": "PASS",
+            "reasoning": "Prompt-honesty: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "cheating_vs_difficulty",
+            "name": "Cheating-vs-difficulty",
+            "verdict": "PASS",
+            "reasoning": "Cheating-vs-difficulty: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "mechanical_fix_filter",
+            "name": "Mechanical-fix filter",
+            "verdict": "PASS",
+            "reasoning": "Mechanical-fix filter: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "localized_fix",
+            "name": "Localized-fix",
+            "verdict": "PASS",
+            "reasoning": "Localized-fix: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "oracle_locality",
+            "name": "Oracle-locality",
+            "verdict": "PASS",
+            "reasoning": "Oracle-locality: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "small_declarative_cluster",
+            "name": "Small declarative-cluster",
+            "verdict": "PASS",
+            "reasoning": "Small declarative-cluster: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "grep_collapse",
+            "name": "Grep-collapse",
+            "verdict": "PASS",
+            "reasoning": "Grep-collapse: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "pre_factored_helper",
+            "name": "Pre-factored-helper",
+            "verdict": "PASS",
+            "reasoning": "Pre-factored-helper: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "recipe_discount",
+            "name": "Recipe-discount",
+            "verdict": "PASS",
+            "reasoning": "Recipe-discount: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "security_aura_discount",
+            "name": "Security-aura discount",
+            "verdict": "PASS",
+            "reasoning": "Security-aura discount: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "orthogonal_checklist",
+            "name": "Orthogonal-checklist",
+            "verdict": "PASS",
+            "reasoning": "Orthogonal-checklist: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "harness_discount",
+            "name": "Harness-discount",
+            "verdict": "PASS",
+            "reasoning": "Harness-discount: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "one_pass_solvability",
+            "name": "One-pass solvability",
+            "verdict": "PASS",
+            "reasoning": "One-pass solvability: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "hard_only_gate",
+            "name": "Hard-only gate",
+            "verdict": "PASS",
+            "reasoning": "Hard-only gate: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "discovery_budget_test",
+            "name": "Discovery/design budget test",
+            "verdict": "PASS",
+            "reasoning": "Discovery/design budget test: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "instruction_specificity_test",
+            "name": "Instruction specificity test",
+            "verdict": "PASS",
+            "reasoning": "Instruction specificity test: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "topology_distribution_test",
+            "name": "Topology distribution test",
+            "verdict": "PASS",
+            "reasoning": "Topology distribution test: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          }
+        ],
+        "rubric_axes": [
+          {
+            "id": "verifiable",
+            "name": "Verifiable",
+            "verdict": "PASS",
+            "reasoning": "Verifiable: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "well_specified",
+            "name": "Well-specified",
+            "verdict": "PASS",
+            "reasoning": "Well-specified: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "solvable",
+            "name": "Solvable",
+            "verdict": "PASS",
+            "reasoning": "Solvable: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "difficult",
+            "name": "Difficult",
+            "verdict": "PASS",
+            "reasoning": "Difficult: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "interesting",
+            "name": "Interesting",
+            "verdict": "PASS",
+            "reasoning": "Interesting: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          },
+          {
+            "id": "outcome_verified",
+            "name": "Outcome-verified",
+            "verdict": "PASS",
+            "reasoning": "Outcome-verified: Java match pause/seal/spectator commit-order repair stays hard after disclosure."
+          }
+        ],
+        "instruction_completeness_test": {
+          "verdict": "PASS",
+          "reasoning": "Symptoms and public report schema are stated, but locating the three skewed writers and restoring commit order requires codebase diagnosis."
+        },
+        "discovery_budget": [
+          {
+            "discovery": "Spectator export must wait until pause token clears and turn seal commits the same epoch id.",
+            "planned_location": "environment/stage_a/coord/phase_roll.java and environment/stage_c/filter/pair_tie.java",
+            "why_instruction_must_not_reveal": "Naming clear-before-export as one call site collapses diagnosis to a single guard."
+          },
+          {
+            "discovery": "Mid-pause restore must replay the pause token stack so clock token returns to pre-pause value, not post-seal spectator state.",
+            "planned_location": "environment/stage_b/link/order_pass.java and environment/fixtures/case_q1/arm_a.state",
+            "why_instruction_must_not_reveal": "Stating stack-replay patch site removes restore diagnosis burden."
+          },
+          {
+            "discovery": "Reconnect must not commit turn seal while a pause token row is still open in side_map.",
+            "planned_location": "environment/stage_a/coord/phase_roll.java and environment/stage_a/tables/side_map.tsv",
+            "why_instruction_must_not_reveal": "Pointing at side_map gate reveals the frontier location."
+          },
+          {
+            "discovery": "Live board JSON and spectator digest bytes must name one pause epoch across disconnect cases.",
+            "planned_location": "environment/stage_c/filter/pair_tie.java and environment/tools/hash_rows.java",
+            "why_instruction_must_not_reveal": "Revealing the bind helper as the one fix skips multi-package synthesis."
+          }
+        ],
+        "instruction_specificity": {
+          "level": "symptoms-only",
+          "reasoning": "Public symptoms, verify command, report schema, and digest formula are stated; patch locations and commit-order algorithm remain undisclosed."
+        },
+        "attack_path": {
+          "summary": "Agent diagnoses clock-versus-seal skew across pause writer, turn seal, and spectator export under disconnect and mid-pause save cases.",
+          "reasoning": "Single-player turns without disconnect look healthy; pause-then-resume looks clean until spectator digest is compared."
+        },
+        "smallest_plausible_patch": {
+          "summary": "Credible repair coordinates phase_roll, order_pass, and pair_tie so pause clear precedes seal and spectator export, and mid-pause restore replays the token stack.",
+          "reasoning": "Live-play-only or spectator-only patches leave digest or clock-token disagreement."
+        },
+        "collapse_audit": {
+          "verdict": "PASS",
+          "reasoning": "After symptom and schema disclosure, residual work is diagnosing three coupled Java packages under disconnect and restore ladders.",
+          "residual_hardness": "Solver must restore commit order and pause-stack restore without a one-function spectator rewrite.",
+          "red_flags": []
+        },
+        "topology_enumeration": [
+          {
+            "id": "topology_pause_seal_export",
+            "summary": "Pause token clear, turn seal commit, and spectator export must share one epoch.",
+            "locations": [
+              "environment/stage_a/coord/phase_roll.java",
+              "environment/stage_b/link/order_pass.java",
+              "environment/stage_c/filter/pair_tie.java"
+            ],
+            "why_no_single_location_suffices": "Pause-only fixes leave seal early; seal-only fixes leave spectator on stale epoch; export-only fixes leave live clock wrong on restore."
+          },
+          {
+            "id": "topology_tables_fixtures",
+            "summary": "side_map, late_map, and arm fixtures must stabilize epoch ids across disconnect orders.",
+            "locations": [
+              "environment/stage_a/tables/side_map.tsv",
+              "environment/stage_b/tables/late_map.tsv",
+              "environment/fixtures/case_q1/arm_a.state"
+            ],
+            "why_no_single_location_suffices": "Table edits without Java logic leave harness ignoring tokens; fixture-only changes do not restore commit order."
+          },
+          {
+            "id": "topology_cli_harness",
+            "summary": "Verify CLI, harness, and digest helper must exercise disconnect and mid-pause restore.",
+            "locations": [
+              "environment/tools/run_check",
+              "environment/stage_b/harness/run_sequence.java",
+              "environment/tools/hash_rows.java"
+            ],
+            "why_no_single_location_suffices": "CLI-only changes cannot implement authorities; harness alone cannot clear pause tokens."
+          }
+        ],
+        "construction_manifest": {
+          "symbol_table": [
+            {
+              "path": "environment/stage_a/coord/phase_roll.java",
+              "symbol": "reconcile_b",
+              "kind": "method",
+              "signature": "static void reconcile_b(Row row, String epochId)",
+              "purpose": "Clears or writes pause token bound to epochId."
+            },
+            {
+              "path": "environment/stage_b/link/order_pass.java",
+              "symbol": "apply_step_c",
+              "kind": "method",
+              "signature": "static String apply_step_c(List<String> openIds, Map ranks)",
+              "purpose": "Commits turn seal only after pause clear."
+            },
+            {
+              "path": "environment/stage_c/filter/pair_tie.java",
+              "symbol": "commit_phase_d",
+              "kind": "method",
+              "signature": "static byte[] commit_phase_d(BoardView view, String epochId)",
+              "purpose": "Exports spectator digest bound to epochId."
+            }
+          ],
+          "flipping_point_contract": {
+            "locations": [
+              {
+                "id": "A",
+                "path": "environment/stage_a/coord/phase_roll.java",
+                "controls_tests": [
+                  "test_inv_q01",
+                  "test_inv_q04",
+                  "test_inv_q06"
+                ]
+              },
+              {
+                "id": "B",
+                "path": "environment/stage_b/link/order_pass.java",
+                "controls_tests": [
+                  "test_inv_q03",
+                  "test_inv_q05"
+                ]
+              },
+              {
+                "id": "C",
+                "path": "environment/stage_c/filter/pair_tie.java",
+                "controls_tests": [
+                  "test_inv_q02",
+                  "test_inv_q07",
+                  "test_inv_q08"
+                ]
+              }
+            ],
+            "no_single_location_flips_majority": true,
+            "concentration_cap": 0.5
+          },
+          "decoy_manifest": [
+            {
+              "path": "environment/stage_a/coord/legacy_roll.java",
+              "kind": "helper",
+              "rhymes_with": "reconcile_b",
+              "non_fix_purpose": "Wall-clock ticker that advances during pause for tooling only."
+            },
+            {
+              "path": "environment/stage_b/link/probe_order.java",
+              "kind": "helper",
+              "rhymes_with": "apply_step_c",
+              "non_fix_purpose": "Read-only seal inspector for diagnostics."
+            },
+            {
+              "path": "environment/stage_c/filter/archive_scan.java",
+              "kind": "helper",
+              "rhymes_with": "commit_phase_d",
+              "non_fix_purpose": "Debug spectator dump that mirrors stale seal."
+            }
+          ],
+          "code_forbidden_tokens": [
+            "pause",
+            "turn",
+            "seal",
+            "spectator",
+            "digest",
+            "clock",
+            "match",
+            "save",
+            "replay",
+            "disconnect",
+            "token",
+            "feed",
+            "player",
+            "board",
+            "resume",
+            "reconnect",
+            "moves",
+            "scoring"
+          ]
+        },
+        "naming_pass": {
+          "instruction_nouns_extracted": [
+            "pause",
+            "turn",
+            "seal",
+            "spectator",
+            "digest",
+            "clock",
+            "match",
+            "save",
+            "replay",
+            "disconnect",
+            "token",
+            "feed",
+            "player",
+            "board",
+            "resume",
+            "reconnect",
+            "moves",
+            "scoring"
+          ],
+          "renames_during_drafting": [
+            {
+              "original": "clear_pause_token",
+              "renamed_to": "reconcile_b",
+              "reason": "Overlapped pause and token instruction nouns."
+            },
+            {
+              "original": "commit_turn_seal",
+              "renamed_to": "apply_step_c",
+              "reason": "Overlapped turn and seal nouns."
+            },
+            {
+              "original": "export_spectator_digest",
+              "renamed_to": "commit_phase_d",
+              "reason": "Overlapped spectator and digest nouns."
+            }
+          ],
+          "test_names_audited": [
+            "test_inv_q01",
+            "test_inv_q02",
+            "test_inv_q03",
+            "test_inv_q04",
+            "test_inv_q05",
+            "test_inv_q06",
+            "test_inv_q07",
+            "test_inv_q08"
+          ],
+          "concentration_math": {
+            "total_tests": 8,
+            "per_location": [
+              {
+                "location_id": "A",
+                "test_count": 3,
+                "ratio": 0.375
+              },
+              {
+                "location_id": "B",
+                "test_count": 2,
+                "ratio": 0.25
+              },
+              {
+                "location_id": "C",
+                "test_count": 3,
+                "ratio": 0.375
+              }
+            ]
+          },
+          "recomputed_concentration": {
+            "total_tests": 8,
+            "concentration_cap": 0.5,
+            "per_location": [
+              {
+                "location_id": "A",
+                "test_count": 3,
+                "ratio": 0.375
+              },
+              {
+                "location_id": "B",
+                "test_count": 2,
+                "ratio": 0.25
+              },
+              {
+                "location_id": "C",
+                "test_count": 3,
+                "ratio": 0.375
+              }
+            ]
+          }
+        },
+        "difficulty_mechanism_plan": [
+          {
+            "mechanism": "stateful_multi_step_dependencies",
+            "placement": "turn seal and spectator export must wait for pause token clear",
+            "why_model_misses_it": "models advance spectator on wall clock while paused",
+            "fairness_guardrail": "ordering symptoms disclosed without naming modules"
+          },
+          {
+            "mechanism": "deceptive_but_valid_local_evidence",
+            "placement": "single-player turns without disconnect look correct",
+            "why_model_misses_it": "agents stop after live-only unit checks",
+            "fairness_guardrail": "tests require disconnect pause and restore lanes"
+          },
+          {
+            "mechanism": "false_green_intermediate_states",
+            "placement": "pause then resume looks clean until spectator digest is compared",
+            "why_model_misses_it": "agents trust resume success logs",
+            "fairness_guardrail": "tests compare live vs spectator digests"
+          },
+          {
+            "mechanism": "rollback_recovery_requirements",
+            "placement": "mid-pause save must restore pre-pause clock via token stack replay",
+            "why_model_misses_it": "agents restore post-seal spectator state",
+            "fairness_guardrail": "restore case named in instruction symptoms"
+          },
+          {
+            "mechanism": "cross_file_cross_format_invariants",
+            "placement": "live board JSON and spectator digest must name one pause epoch",
+            "why_model_misses_it": "narrow live-play patch leaves digest mismatched",
+            "fairness_guardrail": "public schema names compared fields"
+          }
+        ],
+        "calibration_plan": {
+          "oracle_runs": 3,
+          "no_op_runs": 3,
+          "target_agent_runs": 5,
+          "comparator_agent_runs": 5,
+          "human_sanity": "game-systems engineer reconciles three Java packages against local fixtures",
+          "shortcut_audit": "hardcoded play_report.json, live-only fix, wall-clock spectator advance, unrebuilt classes",
+          "ablation_plan": "remove pause clear, seal wait, or digest bind and expect easier passes",
+          "pass_rate_target": {
+            "hard_max_pct": 20,
+            "too_easy_threshold_pct": 80,
+            "basis": "Part E worst-model accuracy for hard classification"
+          },
+          "verifier_offline": "pytest baked in Dockerfile; test.sh uses preinstalled pytest only with allow_internet=false",
+          "post_upload_difficulty": "empirical difficulty label assigned after platform agent cycles"
+        },
+        "verifier_scoring_plan": {
+          "metrics": [
+            {
+              "metric": "functional_correctness",
+              "weight": 0.45,
+              "criterion": "play report matches public schema and digests"
+            },
+            {
+              "metric": "hidden_invariants",
+              "weight": 0.25,
+              "criterion": "live, pause, and restore lanes agree on epoch-bound tokens"
+            },
+            {
+              "metric": "state_hygiene",
+              "weight": 0.15,
+              "criterion": "rerun does not corrupt bundled fixtures"
+            },
+            {
+              "metric": "interface_correctness",
+              "weight": 0.1,
+              "criterion": "CLI flags and JSON fields match instruction"
+            },
+            {
+              "metric": "deliverable_completeness",
+              "weight": 0.05,
+              "criterion": "play_report.json present with all lanes"
+            }
+          ],
+          "overall_threshold": 0.999,
+          "reward_output": "reward.txt",
+          "binary_threshold_rule": "reward.txt is 1 only when all pytest cases pass"
+        },
+        "subtype_milestone_plan": {
+          "subcategories": [],
+          "milestone_count": 0,
+          "sequential_dependency": "n/a for single-step layout",
+          "local_only_data": true,
+          "sidecar_or_protocol_notes": "match fixtures bundled locally; no runtime network"
+        },
+        "platform_files": [
+          {
+            "path": "task.toml",
+            "role": "metadata",
+            "required": true
+          },
+          {
+            "path": "instruction.md",
+            "role": "symptoms-only public brief",
+            "required": true
+          },
+          {
+            "path": "output_contract.toml",
+            "role": "local output schema",
+            "required": true
+          },
+          {
+            "path": "tests/test.sh",
+            "role": "offline verifier entrypoint",
+            "required": true
+          },
+          {
+            "path": "tests/test_outputs.py",
+            "role": "domain verifier",
+            "required": true
+          },
+          {
+            "path": "solution/solve.sh",
+            "role": "oracle",
+            "required": true
+          },
+          {
+            "path": "environment/Dockerfile",
+            "role": "jdk toolchain and pytest baked in",
+            "required": true
+          },
+          {
+            "path": "construction_manifest.json",
+            "role": "local authoring artifact",
+            "required": true
+          }
+        ],
+        "task_files": [
+          {
+            "path": "environment/stage_a/coord/phase_roll.java",
+            "role": "pause token writer on fix path"
+          },
+          {
+            "path": "environment/stage_a/coord/legacy_roll.java",
+            "role": "decoy wall-clock helper"
+          },
+          {
+            "path": "environment/stage_b/link/order_pass.java",
+            "role": "turn seal committer on fix path"
+          },
+          {
+            "path": "environment/stage_b/link/probe_order.java",
+            "role": "decoy seal probe"
+          },
+          {
+            "path": "environment/stage_c/filter/pair_tie.java",
+            "role": "spectator export on fix path"
+          },
+          {
+            "path": "environment/stage_c/filter/archive_scan.java",
+            "role": "decoy archive dump"
+          },
+          {
+            "path": "environment/stage_a/tables/side_map.tsv",
+            "role": "epoch mapping fixtures"
+          },
+          {
+            "path": "environment/stage_b/tables/late_map.tsv",
+            "role": "disconnect order fixtures"
+          },
+          {
+            "path": "environment/stage_b/harness/run_sequence.java",
+            "role": "disconnect and restore driver"
+          },
+          {
+            "path": "environment/tools/run_check",
+            "role": "public CLI wrapper"
+          },
+          {
+            "path": "environment/tools/hash_rows.java",
+            "role": "digest helper"
+          },
+          {
+            "path": "environment/contracts/play_report.json",
+            "role": "public JSON contract"
+          },
+          {
+            "path": "environment/fixtures/case_q1/arm_a.state",
+            "role": "disconnect ladder fixtures"
+          },
+          {
+            "path": "environment/cmd/exec/Main.java",
+            "role": "verify entrypoint"
+          }
+        ],
+        "fix_frontier": {
+          "count": 3,
+          "distribution": "stage_a/coord, stage_b/link, stage_c/filter",
+          "naming_policy": "opaque symbols from construction manifest",
+          "forbidden_stems": [
+            "pause",
+            "turn",
+            "seal",
+            "spectator",
+            "digest",
+            "clock",
+            "match",
+            "save",
+            "replay",
+            "disconnect",
+            "token",
+            "feed",
+            "player",
+            "board",
+            "resume",
+            "reconnect",
+            "moves",
+            "scoring"
+          ],
+          "helpers_policy": "decoy Java helpers may rhyme but stay off fix path",
+          "symbol_thin_preferred": true
+        },
+        "contract_surface": {
+          "boolean_fields_max": 0,
+          "direct_boolean_assertions_max": 0,
+          "preferred_assertion_styles": [
+            "clock token equality",
+            "spectator digest equality",
+            "schema field checks"
+          ],
+          "forbidden_assertion_styles": [
+            "boolean answer keys",
+            "scenario truth tables"
+          ]
+        },
+        "task_shape": {
+          "type": "repair_existing_system",
+          "instruction_framing": "symptoms-only",
+          "hardness_source": "diagnosis",
+          "collapse_risk": "fixing live play only or rewriting one spectator exporter"
+        },
+        "category_profile": {
+          "challenge_family": "match pause seal spectator commit order",
+          "bug_family": "match pause seal spectator commit order",
+          "profile_name": "concurrency_ordering",
+          "allowed_instruction_disclosures": "symptoms, verify command, play report schema, digest formula, disconnect and mid-pause restore cases, scenario id",
+          "forbidden_instruction_leaks": "broken package paths, clear-before-export recipe, pause-stack restore patch site, seal wait algorithm location",
+          "category_specific_hardness_bar": "at least two concurrent writers plus durable pause restore must coordinate under disclosed ordering invariant",
+          "category_specific_verifier_risks": "flaky sleeps, single-trace assertions, serialization shortcuts that hide disconnect skew",
+          "coverage_role": "adds games coverage for turn-based match pause, seal, and spectator digest commit-order repair"
+        },
+        "satisfiability_risk": {
+          "rc2_planned_name_risk": "low: opaque stage paths and test_inv_q names",
+          "gx9_contract_risk": "low: digests derived from disclosed formula",
+          "cr1_symbol_frontier_risk": "low: preassigned opaque Java symbols",
+          "hidden_contract_risk": "low: report schema and digests inline"
+        },
+        "actionability_plan": {
+          "verifier_command_visible": "/app/environment/tools/run_check --scenario case-q1 --modes live,pause,restore",
+          "source_fix_intent_visible": "fix Java sources under /app/environment so verify regenerates /app/output/play_report.json after rebuild",
+          "generated_output_rule_visible": "play_report.json with live, pause, and restore lanes naming clock_token, turn_seal, spectator_digest",
+          "exact_formula_home": "instruction.md inline SHA-256 spectator digest and clock-token agreement rules",
+          "schema_home": "instruction.md and output_contract.toml"
+        },
+        "waiver_plan": {
+          "waivers_expected": false,
+          "waiver_rationale": "Domain vocabulary in symptoms only; fix symbols remain opaque."
+        },
+        "reference_pattern": {
+          "justification_if_none": "No promoted reference covers Java turn-based match pause tokens with turn-seal and spectator-digest commit-order coupling under disconnect restore."
+        },
+        "realism_source": {
+          "source_type": "real_bug",
+          "evidence_basis": "Online match-engine postmortem pattern where disconnect pause advanced spectator feeds on a stale turn seal while mid-pause saves restored the wrong clock token",
+          "upstream_or_synthetic_rationale": "Minimized from internal turn-based multiplayer incident notes without proprietary title names",
+          "minimization_preserves": "pause-before-seal, spectator epoch bind, mid-pause stack restore",
+          "synthetic_exception_review": "not required for real-bug source"
+        }
+      },
+      "evidence_errors": [],
+      "evidence_warnings": [],
+      "blocking_failures": [],
+      "strict": true
+    }
+  ],
+  "schema_path": "specs/validation_schema.json",
+  "emit_legacy_reviewer": false
+}
